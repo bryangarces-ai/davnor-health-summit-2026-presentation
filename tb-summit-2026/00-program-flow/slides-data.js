@@ -199,14 +199,7 @@
     "category": "1ST ENTRANCE · PROVINCIAL LEADERSHIP",
     "subtitle": "Provincial Health Office · Department of Health Team",
     "categoryTag": "PROVINCIAL TEAM",
-    "citations": [
-      "Dr. Alfredo A. Lacerona — Provincial Health Officer II",
-      "Dr. Josephine Therese P. Parreñas — Provincial NTP Medical Coordinator",
-      "Ms. Glomerlina A. Laag, RN — Provincial NTP Nurse Coordinator",
-      "Ms. Ruby D. Rosal, RMT — Provincial NTP Med Tech Coordinator",
-      "Dr. Vergel Jay T. Bautista, MD, MPM — Provincial Health Team Leader",
-      "Engr. Lorena M. Orilla, MPA · Jennifer D. Hinggo, MPA · Ian Patrick M. Vidal, RMT · Darlene Dorothy C. Aramasa, RMT — Development Management Officers"
-    ]
+    "notes": "Dr. Alfredo A. Lacerona · Dr. Josephine Therese P. Parreñas · Ms. Glomerlina A. Laag, RN · Ms. Ruby D. Rosal, RMT · Dr. Vergel Jay T. Bautista, MD, MPM · Engr. Lorena M. Orilla, MPA · Jennifer D. Hinggo, MPA · Ian Patrick M. Vidal, RMT · Darlene Dorothy C. Aramasa, RMT"
   },
   {
     "id": 10,
