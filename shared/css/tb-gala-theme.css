@@ -55,6 +55,54 @@ html, body { background-color: #050506; color: var(--navy-text); }
 }
 .award-card::before { border: 1px solid rgba(192, 196, 204, 0.35); }
 
+/* Borderless & transparent panel mode (toggleable via body.no-panel or .award-card--no-panel) */
+/* Deck 00 (program flow) centers vertically; Awarding decks (01-11) stay at the upper LED wall so stage awardees don't block text */
+body.no-panel.deck-center .slide {
+  align-items: center;
+  justify-content: center;
+}
+body.no-panel:not(.deck-center) .slide {
+  align-items: flex-start;
+  justify-content: center;
+}
+body.no-panel .award-card,
+.award-card--no-panel {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  min-height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding-top: clamp(1rem, 2vh, 2rem);
+  padding-bottom: clamp(1rem, 2vh, 2rem);
+}
+body.no-panel.deck-center .award-card {
+  justify-content: center;
+}
+body.no-panel:not(.deck-center) .award-card {
+  justify-content: flex-start;
+}
+body.no-panel .award-card::before,
+.award-card--no-panel::before {
+  display: none !important;
+}
+body.no-panel .section-title,
+body.no-panel .awardee-name,
+body.no-panel .title-main,
+body.no-panel .closing-title,
+.award-card--no-panel .section-title,
+.award-card--no-panel .awardee-name {
+  text-shadow: 0 4px 28px rgba(0, 0, 0, 0.92), 0 0 40px rgba(0, 0, 0, 0.78);
+}
+body.no-panel .awardee-subtitle,
+body.no-panel .title-citation,
+body.no-panel .title-event-header,
+body.no-panel .closing-sub {
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.92), 0 0 24px rgba(0, 0, 0, 0.8);
+}
+
 .official-logo-img { filter: drop-shadow(0 4px 14px rgba(0, 0, 0, 0.6)); }
 
 /* Names in silver-to-white, headings in gold foil */
@@ -163,7 +211,11 @@ html, body { background-color: #050506; color: var(--navy-text); }
 .award-card--slideshow .awardee-category-tag {
   margin-bottom: 0.3rem;
 }
-.award-card--video .awardee-name,
+.award-card--video .awardee-name {
+  font-size: clamp(1.55rem, 2.5vw, 2.4rem);
+  line-height: 1.15;
+  margin-bottom: 0.2rem;
+}
 .award-card--slideshow .awardee-name {
   font-size: clamp(1.2rem, 1.95vw, 1.9rem);
   line-height: 1.15;
@@ -178,7 +230,7 @@ html, body { background-color: #050506; color: var(--navy-text); }
 .awardee-video-frame {
   width: 100%;
   max-width: min(1120px, 86vw);
-  max-height: clamp(260px, 48vh, 520px);
+  max-height: clamp(250px, 46vh, 500px);
   margin: clamp(0.3rem, 0.6vh, 0.6rem) auto 0;
   border-radius: 14px;
   overflow: hidden;
@@ -191,7 +243,7 @@ html, body { background-color: #050506; color: var(--navy-text); }
 }
 .awardee-video-player {
   width: 100%;
-  max-height: clamp(260px, 48vh, 520px);
+  max-height: clamp(250px, 46vh, 500px);
   object-fit: contain;
   display: block;
 }

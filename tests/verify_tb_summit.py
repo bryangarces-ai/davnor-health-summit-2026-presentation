@@ -31,7 +31,7 @@ def test_tb_summit_suite():
 
     # 3. Verify Decks
     expected_decks = [
-        ("00-program-flow", 30),
+        ("00-program-flow", 31),
         ("01-special-awards", 18),
         ("02-referring-facilities", 27),
         ("03-individual-awards", 24),
@@ -105,7 +105,7 @@ def test_tb_summit_suite():
     if "DR. ALFREDO A. LACERONA" not in d00_text:
         errors.append("Deck 00 missing Dr. Lacerona welcome remarks")
     # Verify Dr. Lacerona welcome remarks has no image (NAME ONLY – NO PICTURES)
-    match_lac = re.search(r'\{\s*"id":\s*18,.*?\}', d00_text, re.DOTALL)
+    match_lac = re.search(r'\{\s*"id":\s*17,.*?\}', d00_text, re.DOTALL)
     if match_lac and '"image":' in match_lac.group(0):
         errors.append("Deck 00 Dr. Lacerona slide violated rule: must be NAME ONLY – NO PICTURES")
     else:

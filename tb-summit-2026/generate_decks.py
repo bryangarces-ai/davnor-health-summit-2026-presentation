@@ -3,6 +3,9 @@ import json
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
+# Set to True for borderless/transparent slide panels by default; False to restore card borders
+TB_DEFAULT_NO_PANEL = True
+
 def get_preprogram_slideshow():
     folder = os.path.join(BASE_DIR, "assets", "slideshow")
     if not os.path.isdir(folder):
@@ -70,12 +73,13 @@ DECKS_CONFIG = [
                 "id": 5,
                 "type": "section",
                 "title": "DAVAO DEL NORTE TB TEAMS",
+                "noPanel": True,
                 "categoryTag": "GRAND RED-CARPET PARADE"
             },
             {
                 "id": 6,
                 "type": "awardee",
-                "title": "TB TEAM OF THE MUNICIPALITY OF ASUNCION",
+                "title": "MUNICIPALITY OF ASUNCION",
                 "number": 6,
                 "category": "GRAND RED-CARPET PARADE",
                 "notes": "Dr. John Batacan (MHO) · Dr. Justin Louie Ryan Yumang (TB Medical Coordinator)",
@@ -85,7 +89,7 @@ DECKS_CONFIG = [
             {
                 "id": 7,
                 "type": "awardee",
-                "title": "TB TEAM OF THE MUNICIPALITY OF NEW CORELLA",
+                "title": "MUNICIPALITY OF NEW CORELLA",
                 "number": 7,
                 "category": "GRAND RED-CARPET PARADE",
                 "notes": "Dr. Nancy O. Cacayorin (MHO) · Dr. Julius Cloyde Jala (TB Medical Coordinator)",
@@ -95,7 +99,7 @@ DECKS_CONFIG = [
             {
                 "id": 8,
                 "type": "awardee",
-                "title": "TB TEAM OF THE MUNICIPALITY OF TALAINGOD",
+                "title": "MUNICIPALITY OF TALAINGOD",
                 "number": 8,
                 "category": "GRAND RED-CARPET PARADE",
                 "notes": "Dr. Ricar Apas (Municipal Health Officer / TB Medical Coordinator)",
@@ -105,7 +109,7 @@ DECKS_CONFIG = [
             {
                 "id": 9,
                 "type": "awardee",
-                "title": "TB TEAM OF THE MUNICIPALITY OF BRAULIO E. DUJALI",
+                "title": "MUNICIPALITY OF BRAULIO E. DUJALI",
                 "number": 9,
                 "category": "GRAND RED-CARPET PARADE",
                 "notes": "Dr. Cherry Demaala (MHO) · Partner Facility: Davao Penal Prison Infirmary (DAPECOL) Dr. Galileo Mascariña, Jr.",
@@ -115,7 +119,7 @@ DECKS_CONFIG = [
             {
                 "id": 10,
                 "type": "awardee",
-                "title": "TB TEAM OF THE MUNICIPALITY OF CARMEN",
+                "title": "MUNICIPALITY OF CARMEN",
                 "number": 10,
                 "category": "GRAND RED-CARPET PARADE",
                 "notes": "Dr. Hannah Katrina Sevilla (MHO) · Dr. Thompson Uy (TB Consultant) · DDNH Carmen (Dr. Ruchille Arrocena) & Carmen Medical Clinic",
@@ -125,7 +129,7 @@ DECKS_CONFIG = [
             {
                 "id": 11,
                 "type": "awardee",
-                "title": "TB TEAM OF THE MUNICIPALITY OF KAPALONG",
+                "title": "MUNICIPALITY OF KAPALONG",
                 "number": 11,
                 "category": "GRAND RED-CARPET PARADE",
                 "notes": "Dr. Louelyn Exala (MHO) · DDNH Kapalong (Dr. Jessie Belga) & JA Alegre Medical Clinic",
@@ -135,7 +139,7 @@ DECKS_CONFIG = [
             {
                 "id": 12,
                 "type": "awardee",
-                "title": "TB TEAM OF THE MUNICIPALITY OF SAWATA",
+                "title": "MUNICIPALITY OF SAWATA",
                 "number": 12,
                 "category": "GRAND RED-CARPET PARADE",
                 "notes": "Dr. Mercy Asuncion Macasero (MHO) · Partner Facility: DRMC Ward Extension Infirmary",
@@ -145,7 +149,7 @@ DECKS_CONFIG = [
             {
                 "id": 13,
                 "type": "awardee",
-                "title": "TB TEAM OF THE MUNICIPALITY OF STO. TOMAS",
+                "title": "MUNICIPALITY OF STO. TOMAS",
                 "number": 13,
                 "category": "GRAND RED-CARPET PARADE",
                 "notes": "Dr. June P. Lim (MHO) · Bungabong-Sanico, Estela Medical & Pharmacy, Rivera Primary Care, Matutes, Metropolitan Polymedic",
@@ -155,7 +159,7 @@ DECKS_CONFIG = [
             {
                 "id": 14,
                 "type": "awardee",
-                "title": "TB TEAM OF THE ISLAND GARDEN CITY OF SAMAL",
+                "title": "ISLAND GARDEN CITY OF SAMAL",
                 "number": 14,
                 "category": "GRAND RED-CARPET PARADE",
                 "notes": "Dr. Dennis Carlos D. Flores (CHO) · Dr. Yap, Dr. Llanos, Dr. Parreño, Dr. Llovers · DDNH Samal (Dr. Valera) & Samal City Jail",
@@ -165,7 +169,7 @@ DECKS_CONFIG = [
             {
                 "id": 15,
                 "type": "awardee",
-                "title": "TB TEAM OF PANABO CITY",
+                "title": "PANABO CITY",
                 "number": 15,
                 "category": "GRAND RED-CARPET PARADE",
                 "notes": "Dr. Algae Rose S. Hechanova (CHO) · Dr. Ryan Jae A. Deocampo · Panabo Polymedic, Rivera Medical, Cainglet, Good Shepherd, TADECO Hospital, Panabo City Jail",
@@ -175,7 +179,7 @@ DECKS_CONFIG = [
             {
                 "id": 16,
                 "type": "awardee",
-                "title": "TB TEAM OF TAGUM CITY",
+                "title": "TAGUM CITY",
                 "number": 16,
                 "category": "GRAND RED-CARPET PARADE",
                 "notes": "Dr. Arnel D. Florendo (CHO) · Dr. Muhammad Hisham Mackno · DRMC, Tagum Doctors, Tagum Medical City, Aquino, Christ the King, MMG, Tagum Global, United Doctors, PTSI, Tagum City Jail, DavNor Provincial Jail",
@@ -185,81 +189,70 @@ DECKS_CONFIG = [
             {
                 "id": 17,
                 "type": "awardee",
-                "title": "ACKNOWLEDGMENT OF DISTINGUISHED GUESTS & VIPS",
-                "number": 17,
-                "category": "RECOGNITION OF DIGNITARIES",
-                "categoryTag": "ACKNOWLEDGMENT"
-            },
-            {
-                "id": 18,
-                "type": "awardee",
                 "title": "DR. ALFREDO A. LACERONA",
-                "number": 18,
+                "number": 17,
                 "category": "WELCOME REMARKS",
                 "subtitle": "Provincial Health Officer II · Province of Davao del Norte",
                 "categoryTag": "WELCOME ADDRESS"
             },
             {
-                "id": 19,
+                "id": 18,
                 "type": "awardee",
                 "title": "HON. EDWIN I. JUBAHIB & HON. CLARICE T. JUBAHIB",
-                "number": 19,
+                "number": 18,
                 "category": "INSPIRATIONAL MESSAGE",
                 "subtitle": "Provincial Governor & Provincial Vice-Governor · Province of Davao del Norte",
-                "categoryTag": "PROVINCIAL LEADERSHIP",
-                "image": "../../shared/assets/speakers/edwin jubahib.png"
+                "categoryTag": "PROVINCIAL LEADERSHIP"
+            },
+            {
+                "id": 19,
+                "type": "awardee",
+                "title": "DR. JOSEPHINE THERESE P. PARREÑAS",
+                "number": 19,
+                "category": "RATIONALE OF THE SUMMIT",
+                "categoryTag": "RATIONALE"
             },
             {
                 "id": 20,
                 "type": "awardee",
-                "title": "DR. JOSEPHINE THERESE P. PARREÑAS",
-                "number": 20,
-                "category": "RATIONALE OF THE SUMMIT",
-                "categoryTag": "RATIONALE",
-                "image": "../../shared/assets/speakers/JOSEPHINE THERESE P. PARREÑAS.png"
-            },
-            {
-                "id": 21,
-                "type": "awardee",
                 "title": "HON. LOU C. SUAYBAGUIO, REE, RN",
-                "number": 21,
+                "number": 20,
                 "category": "MESSAGE OF SUPPORT",
                 "subtitle": "Board Member District 1 · Chairperson – Committee on Health, Davao del Norte",
                 "categoryTag": "MESSAGE OF SUPPORT"
             },
             {
-                "id": 22,
+                "id": 21,
                 "type": "awardee",
                 "title": "PHOENIXES DANCE CREW",
-                "number": 22,
+                "number": 21,
                 "category": "INTERMISSION NUMBER",
-                "subtitle": "Celebratory Performance · Davao del Norte END TB Summit 2026",
                 "categoryTag": "INTERMISSION NUMBER"
             },
             {
-                "id": 23,
+                "id": 22,
                 "type": "awardee",
                 "title": "DIR. ELLENIETA HMV N. GAMOLO, MD, MPH, CESO IV",
-                "number": 23,
+                "number": 22,
                 "category": "KEYNOTE MESSAGE",
                 "subtitle": "OIC-Regional Director · DOH Davao Center for Health Development (DCHD XI)",
                 "categoryTag": "KEYNOTE SPEAKER",
                 "citation": "TB Investment for END TB Strategy Roadmap"
             },
             {
-                "id": 24,
+                "id": 23,
                 "type": "awardee",
                 "title": "COMMITMENT TOWARDS A TB-FREE DAVAO DEL NORTE",
-                "number": 24,
+                "number": 23,
                 "category": "COMMITMENT CEREMONY",
                 "subtitle": "Ms. Glomerlina A. Laag, RN · Provincial NTP Nurse Coordinator",
                 "categoryTag": "CALL TO ACTION"
             },
             {
-                "id": 25,
+                "id": 24,
                 "type": "pledge",
                 "title": "PLEDGE OF COMMITMENT",
-                "number": 25,
+                "number": 24,
                 "category": "CEREMONIAL SIGNING & RECITATION",
                 "subtitle": "Towards a TB-Free Davao del Norte and a TB-Free Philippines",
                 "categoryTag": "ONE PROVINCE. ONE MISSION. ONE COMMITMENT: END TB.",
@@ -280,39 +273,52 @@ DECKS_CONFIG = [
                 ]
             },
             {
+                "id": 25,
+                "type": "awardee",
+                "title": "HEAD TURNER OF THE NIGHT",
+                "number": 25,
+                "category": "STYLE SPOTLIGHT AWARDS",
+                "largeTitle": True,
+                "categoryTag": "STYLE SPOTLIGHT"
+            },
+            {
                 "id": 26,
                 "type": "awardee",
-                "title": "STYLE SPOTLIGHT AWARDS",
+                "title": "RED CARPET ROYALTY OF THE NIGHT",
                 "number": 26,
-                "category": "SPECIAL RECOGNITION",
-                "subtitle": "Shining, Shimmering Black, Gold, and Silver Gala Theme",
-                "categoryTag": "STYLE SPOTLIGHT",
-                "citations": [
-                    "HEAD TURNER OF THE NIGHT (Lady & Gent)",
-                    "RED CARPET ROYALTY OF THE NIGHT (Lady & Gent)",
-                    "STAR OF THE NIGHT (Lady & Gent)"
-                ]
+                "category": "STYLE SPOTLIGHT AWARDS",
+                "largeTitle": True,
+                "categoryTag": "STYLE SPOTLIGHT"
             },
             {
                 "id": 27,
                 "type": "awardee",
-                "title": "RUBY D. ROSAL, RMT",
+                "title": "STAR OF THE NIGHT",
                 "number": 27,
+                "category": "STYLE SPOTLIGHT AWARDS",
+                "largeTitle": True,
+                "categoryTag": "STYLE SPOTLIGHT"
+            },
+            {
+                "id": 28,
+                "type": "awardee",
+                "title": "RUBY D. ROSAL, RMT",
+                "number": 28,
                 "category": "CLOSING REMARKS",
                 "subtitle": "Medical Technologist II · Provincial NTP Med Tech Coordinator",
                 "categoryTag": "CLOSING REMARKS"
             },
             {
-                "id": 28,
+                "id": 29,
                 "type": "awardee",
                 "title": "OFFICIAL CLOSING PHOTO OPPORTUNITY",
-                "number": 28,
+                "number": 29,
                 "category": "PHOTO OPPORTUNITY",
                 "subtitle": "Davao del Norte END TB Summit 2026 · All Delegates and Partners",
                 "categoryTag": "COMMEMORATIVE PHOTO"
             },
             {
-                "id": 29,
+                "id": 30,
                 "type": "closing",
                 "title": "TOGETHER, WE CAN END TB!",
                 "subtitle": "ONE PROVINCE. ONE MISSION. ONE COMMITMENT: END TB."
@@ -2307,6 +2313,12 @@ def make_index_html(cfg):
         </svg>
       </a>
 
+      <button class="control-btn" onclick="window.PresentationEngine.togglePanelBorder()" title="Toggle Card Border (B)" aria-label="Toggle Border">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <rect x="3" y="3" width="18" height="18" rx="3" stroke-dasharray="4 3"></rect>
+        </svg>
+      </button>
+
       <a href="../index.html" class="control-btn" title="Return to TB Summit Hub" style="text-decoration: none;" aria-label="Ceremony Hub">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
           <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
@@ -2344,6 +2356,7 @@ def make_index_html(cfg):
     ];
     window.PARTICLE_STYLE = 'glitter';
     window.THEME_CONFETTI = ['#D4AF37', '#F7E7A1', '#B8912A', '#C0C4CC', '#F2F3F5', '#7D828C'];
+    window.DEFAULT_NO_PANEL = {'true' if TB_DEFAULT_NO_PANEL else 'false'};
   </script>
   <script src="slides-data.js"></script>
   <script src="../../shared/js/cloud-sync.js"></script>

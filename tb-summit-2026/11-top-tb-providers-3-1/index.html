@@ -69,6 +69,12 @@
         </svg>
       </a>
 
+      <button class="control-btn" onclick="window.PresentationEngine.togglePanelBorder()" title="Toggle Card Border (B)" aria-label="Toggle Border">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+          <rect x="3" y="3" width="18" height="18" rx="3" stroke-dasharray="4 3"></rect>
+        </svg>
+      </button>
+
       <a href="../index.html" class="control-btn" title="Return to TB Summit Hub" style="text-decoration: none;" aria-label="Ceremony Hub">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
           <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
@@ -106,6 +112,7 @@
     ];
     window.PARTICLE_STYLE = 'glitter';
     window.THEME_CONFETTI = ['#D4AF37', '#F7E7A1', '#B8912A', '#C0C4CC', '#F2F3F5', '#7D828C'];
+    window.DEFAULT_NO_PANEL = true;
   </script>
   <script src="slides-data.js"></script>
   <script src="../../shared/js/cloud-sync.js"></script>

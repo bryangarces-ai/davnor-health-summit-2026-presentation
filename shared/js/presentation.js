@@ -460,7 +460,7 @@
 
       html = [
         '<div class="slide active">',
-        '  <div class="award-card section-card">',
+        '  <div class="award-card section-card' + (s.noPanel ? ' award-card--no-panel' : '') + '">',
         logosHtml,
         s.categoryTag ? '<div class="section-badge">' + escapeHtml(s.categoryTag) + '</div>' : '',
         '    <h1 class="section-title"><span>' + escapeHtml(s.title) + '</span></h1>',
@@ -837,6 +837,7 @@
                       (hasSlideshow ? ' award-card--slideshow' : '') +
                       (hasLargeVideo ? ' award-card--video' : '') +
                       (s.largeTitle ? ' award-card--hero-title' : '') +
+                      (s.noPanel ? ' award-card--no-panel' : '') +
                       (isMany ? ' award-card--multi-awards' : (hasPills ? ' award-card--few-awards' : ''));
       var gridClass = 'citations-grid ' + (isMany ? 'citations-grid--2col' : 'citations-grid--1col');
       var categoryTag = s.category ? '<div class="awardee-category-tag">' + escapeHtml(s.category) + '</div>' : '';
@@ -1449,6 +1450,11 @@
           e.preventDefault();
           toggleControls();
           break;
+        case 'b':
+        case 'B':
+          e.preventDefault();
+          togglePanelBorder();
+          break;
       }
     });
 
@@ -1690,6 +1696,29 @@
     init();
   }
 
+  function togglePanelBorder() {
+    if (!document.body) return;
+    var isNoPanel = document.body.classList.toggle('no-panel');
+    try {
+      localStorage.setItem('tb_no_panel', isNoPanel ? 'true' : 'false');
+    } catch (e) {}
+  }
+
+  (function initPanelBorder() {
+    if (!document.body) return;
+    if (getDeckKey() === 'tb-00-program-flow') {
+      document.body.classList.add('deck-center');
+    }
+    var saved = null;
+    try { saved = localStorage.getItem('tb_no_panel'); } catch (e) {}
+    var useNoPanel = saved !== null ? (saved === 'true') : !!window.DEFAULT_NO_PANEL;
+    if (useNoPanel) {
+      document.body.classList.add('no-panel');
+    } else {
+      document.body.classList.remove('no-panel');
+    }
+  })();
+
   window.PresentationEngine = {
     isProjectorMode: isProjectorMode,
     getCurrentIndex: getCurrentIndex,
@@ -1703,6 +1732,7 @@
     toggleSound: toggleSound,
     triggerConfetti: triggerConfetti,
     toggleControls: toggleControls,
+    togglePanelBorder: togglePanelBorder,
     reloadSlides: function () {
       slides = loadSlides();
       renderCurrentSlide();
