@@ -5,6 +5,7 @@ COMMUNITY HEALTH WORKERS 2026/
 *.docx
 *.xlsx
 *.mp4
+!tb-summit-2026/assets/videos/*.mp4
 *.m4v
 *.mov
 *.HEIC

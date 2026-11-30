@@ -142,7 +142,7 @@ DECKS_CONFIG = [
                 "category": "RED-CARPET ENTRANCE · LGU TEAM",
                 "notes": "Dr. Nancy O. Cacayorin (MHO) · Dr. Julius Cloyde Jala (TB Medical Coordinator)",
                 "categoryTag": "MUNICIPALITY OF NEW CORELLA",
-                "video": "../assets/videos/new_corella.m4v"
+                "video": "../assets/videos/new_corella.mp4"
             },
             {
                 "id": 12,
@@ -152,7 +152,7 @@ DECKS_CONFIG = [
                 "category": "RED-CARPET ENTRANCE · LGU TEAM",
                 "notes": "Dr. Ricar Apas (Municipal Health Officer / TB Medical Coordinator)",
                 "categoryTag": "MUNICIPALITY OF TALAINGOD",
-                "video": "../assets/videos/talaingod.m4v"
+                "video": "../assets/videos/talaingod.mp4"
             },
             {
                 "id": 13,
@@ -162,7 +162,7 @@ DECKS_CONFIG = [
                 "category": "RED-CARPET ENTRANCE · LGU TEAM",
                 "notes": "Dr. Cherry Demaala (MHO) · Partner Facility: Davao Penal Prison Infirmary (DAPECOL) Dr. Galileo Mascariña, Jr.",
                 "categoryTag": "MUNICIPALITY OF B.E. DUJALI",
-                "video": "../assets/videos/b__e__dujali.m4v"
+                "video": "../assets/videos/b__e__dujali.mp4"
             },
             {
                 "id": 14,
@@ -192,7 +192,7 @@ DECKS_CONFIG = [
                 "category": "RED-CARPET ENTRANCE · LGU TEAM",
                 "notes": "Dr. Mercy Asuncion Macasero (MHO) · Partner Facility: DRMC Ward Extension Infirmary",
                 "categoryTag": "MUNICIPALITY OF SAWATA",
-                "video": "../assets/videos/sawata.m4v"
+                "video": "../assets/videos/sawata.mp4"
             },
             {
                 "id": 17,
