@@ -17,7 +17,8 @@
     "number": 1,
     "category": "SPECIAL AWARD",
     "subtitle": "RO XI",
-    "categoryTag": "SPECIAL AWARD"
+    "categoryTag": "SPECIAL AWARD",
+    "notes": "Regional Director Ellenieta HMV Gamolo — If the Reg'l. Director is not present, Ms. Evelyn U. Gelito will receive the award."
   },
   {
     "id": 2,
@@ -26,7 +27,8 @@
     "number": 2,
     "category": "SPECIAL AWARD",
     "subtitle": "Head - Infectious Cluster · DOH-DCHD XI",
-    "categoryTag": "SPECIAL AWARD"
+    "categoryTag": "SPECIAL AWARD",
+    "notes": "Note: Cannot attend the event (per Emcee Program Guide)."
   },
   {
     "id": 3,
@@ -171,24 +173,6 @@
   },
   {
     "id": 17,
-    "type": "awardee",
-    "title": "SHARIFF AMILOARI S. MANIBPEL, MD, FPCP",
-    "number": 17,
-    "category": "HIGHEST REFERRALS FOR TB MANDATORY NOTIFICATION",
-    "subtitle": "Internal Medicine / Pulmonologist · Tagum City",
-    "categoryTag": "SPECIAL AWARD"
-  },
-  {
-    "id": 18,
-    "type": "awardee",
-    "title": "ERLYN D. LOPEZ, MD, FPCR, FPCCP",
-    "number": 18,
-    "category": "HIGHEST REFERRALS FOR TB MANDATORY NOTIFICATION",
-    "subtitle": "Pulmonologist · Panabo City",
-    "categoryTag": "SPECIAL AWARD"
-  },
-  {
-    "id": 19,
     "type": "closing",
     "title": "CONGRATULATIONS TO ALL SPECIAL AWARDEES",
     "subtitle": "DAVNOR TB SUMMIT 2026",

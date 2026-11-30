@@ -3,6 +3,14 @@ import json
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 
+def get_preprogram_slideshow():
+    folder = os.path.join(BASE_DIR, "assets", "slideshow")
+    if not os.path.isdir(folder):
+        return []
+    exts = (".jpg", ".jpeg", ".png", ".webp")
+    files = sorted(f for f in os.listdir(folder) if f.lower().endswith(exts))
+    return [f"../assets/slideshow/{f}" for f in files]
+
 DECKS_CONFIG = [
     # -------------------------------------------------------------------------
     # DECK 00: Program & Opening Ceremonies (Cue Guide Table 0 & Closing Flow)
@@ -36,19 +44,16 @@ DECKS_CONFIG = [
                     "Distribution of Event Kits & ID Credentials",
                     "Photo Opportunity at Red Carpet Media Wall",
                     "Seating of LGU Delegations, Partner Facilities & VIPs"
-                ],
-                "citation": "Welcome to the Davao del Norte END TB Summit 2026! Please register and proceed to your assigned tables."
+                ]
             },
             {
                 "id": 2,
                 "type": "awardee",
-                "title": "PRE-PROGRAM PRESENTATION",
+                "title": "Davao del Norte Tuberculosis Prevention & Control Program",
                 "number": 2,
-                "category": "AUDIO-VISUAL PRESENTATION",
-                "subtitle": "Davao del Norte Tuberculosis Prevention & Control Program",
                 "categoryTag": "AVP SHOWCASE",
-                "video": "../assets/videos/led_wall_loop.mp4",
-                "citation": "A showcase of TB Program accomplishments, frontline milestones, and community healthcare initiatives across the province."
+                "slideshow": get_preprogram_slideshow(),
+                "video": "../assets/videos/led_wall_loop.mp4"
             },
             {
                 "id": 3,
@@ -57,8 +62,7 @@ DECKS_CONFIG = [
                 "number": 3,
                 "category": "CALL TO ORDER",
                 "subtitle": "Please be seated and prepare for the commencement of ceremonies",
-                "categoryTag": "CALL TO SETTLE",
-                "citation": "All delegates, participants, and distinguished guests are cordially requested to take their designated seats."
+                "categoryTag": "CALL TO SETTLE"
             },
             {
                 "id": 4,
@@ -67,8 +71,7 @@ DECKS_CONFIG = [
                 "number": 4,
                 "category": "OFFICIAL COMMENCEMENT",
                 "subtitle": "“Together, We Can. One Province. One Mission. One Commitment: END TB.”",
-                "categoryTag": "OPENING SPIEL",
-                "citation": "Mabuhay at malugod na pagbati sa lahat ng ating mga katuwang sa pagtatapos ng Tuberkulosis sa Lalawigan ng Davao del Norte!"
+                "categoryTag": "OPENING SPIEL"
             },
             {
                 "id": 5,
@@ -77,8 +80,7 @@ DECKS_CONFIG = [
                 "number": 5,
                 "category": "ECUMENICAL INVOCATION & PRAYER",
                 "subtitle": "NTP Nurse Coordinator · Municipality of Sto. Tomas, Davao del Norte",
-                "categoryTag": "INVOCATION",
-                "citation": "Let us bow our heads, open our hearts, and invite the guidance, wisdom, and blessings of the Almighty upon this momentous summit."
+                "categoryTag": "INVOCATION"
             },
             {
                 "id": 6,
@@ -87,8 +89,7 @@ DECKS_CONFIG = [
                 "number": 6,
                 "category": "PHILIPPINE NATIONAL ANTHEM",
                 "subtitle": "Audio-Visual Presentation · Everyone is requested to rise",
-                "categoryTag": "NATIONAL ANTHEM",
-                "citation": "Bayang Magiliw, Perlas ng Silanganan... Ang mamatay nang dahil sa iyo."
+                "categoryTag": "NATIONAL ANTHEM"
             },
             {
                 "id": 7,
@@ -97,8 +98,7 @@ DECKS_CONFIG = [
                 "number": 7,
                 "category": "OPENING SALVO",
                 "subtitle": "High-Energy Choreographed Performance",
-                "categoryTag": "DANCE SALVO",
-                "citation": "An energetic cultural performance opening our grand celebration of healthcare heroes in tuberculosis elimination."
+                "categoryTag": "DANCE SALVO"
             },
             {
                 "id": 8,
@@ -130,11 +130,9 @@ DECKS_CONFIG = [
                 "title": "TB TEAM OF THE MUNICIPALITY OF ASUNCION",
                 "number": 10,
                 "category": "RED-CARPET ENTRANCE · LGU TEAM",
-                "subtitle": "Dr. John Batacan (MHO) · Dr. Justin Louie Ryan Yumang (TB Medical Coordinator)",
+                "notes": "Dr. John Batacan (MHO) · Dr. Justin Louie Ryan Yumang (TB Medical Coordinator)",
                 "categoryTag": "MUNICIPALITY OF ASUNCION",
-                "image": "../../shared/assets/lgu-logos/asuncion.png",
-                "video": "../assets/videos/asuncion.mp4",
-                "isLogo": True
+                "video": "../assets/videos/asuncion.mp4"
             },
             {
                 "id": 11,
@@ -142,11 +140,9 @@ DECKS_CONFIG = [
                 "title": "TB TEAM OF THE MUNICIPALITY OF NEW CORELLA",
                 "number": 11,
                 "category": "RED-CARPET ENTRANCE · LGU TEAM",
-                "subtitle": "Dr. Nancy O. Cacayorin (MHO) · Dr. Julius Cloyde Jala (TB Medical Coordinator)",
+                "notes": "Dr. Nancy O. Cacayorin (MHO) · Dr. Julius Cloyde Jala (TB Medical Coordinator)",
                 "categoryTag": "MUNICIPALITY OF NEW CORELLA",
-                "image": "../../shared/assets/lgu-logos/new-corella.png",
-                "video": "../assets/videos/new_corella.m4v",
-                "isLogo": True
+                "video": "../assets/videos/new_corella.m4v"
             },
             {
                 "id": 12,
@@ -154,11 +150,9 @@ DECKS_CONFIG = [
                 "title": "TB TEAM OF THE MUNICIPALITY OF TALAINGOD",
                 "number": 12,
                 "category": "RED-CARPET ENTRANCE · LGU TEAM",
-                "subtitle": "Dr. Ricar Apas (Municipal Health Officer / TB Medical Coordinator)",
+                "notes": "Dr. Ricar Apas (Municipal Health Officer / TB Medical Coordinator)",
                 "categoryTag": "MUNICIPALITY OF TALAINGOD",
-                "image": "../../shared/assets/lgu-logos/talaingod.png",
-                "video": "../assets/videos/talaingod.m4v",
-                "isLogo": True
+                "video": "../assets/videos/talaingod.m4v"
             },
             {
                 "id": 13,
@@ -166,11 +160,9 @@ DECKS_CONFIG = [
                 "title": "TB TEAM OF THE MUNICIPALITY OF BRAULIO E. DUJALI",
                 "number": 13,
                 "category": "RED-CARPET ENTRANCE · LGU TEAM",
-                "subtitle": "Dr. Cherry Demaala (MHO) · Partner Facility: Davao Penal Prison Infirmary (DAPECOL) Dr. Galileo Mascariña, Jr.",
+                "notes": "Dr. Cherry Demaala (MHO) · Partner Facility: Davao Penal Prison Infirmary (DAPECOL) Dr. Galileo Mascariña, Jr.",
                 "categoryTag": "MUNICIPALITY OF B.E. DUJALI",
-                "image": "../../shared/assets/lgu-logos/dujali.png",
-                "video": "../assets/videos/b__e__dujali.m4v",
-                "isLogo": True
+                "video": "../assets/videos/b__e__dujali.m4v"
             },
             {
                 "id": 14,
@@ -178,11 +170,9 @@ DECKS_CONFIG = [
                 "title": "TB TEAM OF THE MUNICIPALITY OF CARMEN",
                 "number": 14,
                 "category": "RED-CARPET ENTRANCE · LGU TEAM",
-                "subtitle": "Dr. Hannah Katrina Sevilla (MHO) · Dr. Thompson Uy (TB Consultant) · DDNH Carmen (Dr. Ruchille Arrocena) & Carmen Medical Clinic",
+                "notes": "Dr. Hannah Katrina Sevilla (MHO) · Dr. Thompson Uy (TB Consultant) · DDNH Carmen (Dr. Ruchille Arrocena) & Carmen Medical Clinic",
                 "categoryTag": "MUNICIPALITY OF CARMEN",
-                "image": "../../shared/assets/lgu-logos/carmen.png",
-                "video": "../assets/videos/carmen.mp4",
-                "isLogo": True
+                "video": "../assets/videos/carmen.mp4"
             },
             {
                 "id": 15,
@@ -190,11 +180,9 @@ DECKS_CONFIG = [
                 "title": "TB TEAM OF THE MUNICIPALITY OF KAPALONG",
                 "number": 15,
                 "category": "RED-CARPET ENTRANCE · LGU TEAM",
-                "subtitle": "Dr. Louelyn Exala (MHO) · DDNH Kapalong (Dr. Jessie Belga) & JA Alegre Medical Clinic",
+                "notes": "Dr. Louelyn Exala (MHO) · DDNH Kapalong (Dr. Jessie Belga) & JA Alegre Medical Clinic",
                 "categoryTag": "MUNICIPALITY OF KAPALONG",
-                "image": "../../shared/assets/lgu-logos/kapalong.png",
-                "video": "../assets/videos/kapalong.mp4",
-                "isLogo": True
+                "video": "../assets/videos/kapalong.mp4"
             },
             {
                 "id": 16,
@@ -202,11 +190,9 @@ DECKS_CONFIG = [
                 "title": "TB TEAM OF THE MUNICIPALITY OF SAWATA",
                 "number": 16,
                 "category": "RED-CARPET ENTRANCE · LGU TEAM",
-                "subtitle": "Dr. Mercy Asuncion Macasero (MHO) · Partner Facility: DRMC Ward Extension Infirmary",
+                "notes": "Dr. Mercy Asuncion Macasero (MHO) · Partner Facility: DRMC Ward Extension Infirmary",
                 "categoryTag": "MUNICIPALITY OF SAWATA",
-                "image": "../../shared/assets/lgu-logos/sawata.png",
-                "video": "../assets/videos/sawata.m4v",
-                "isLogo": True
+                "video": "../assets/videos/sawata.m4v"
             },
             {
                 "id": 17,
@@ -214,11 +200,9 @@ DECKS_CONFIG = [
                 "title": "TB TEAM OF THE MUNICIPALITY OF STO. TOMAS",
                 "number": 17,
                 "category": "RED-CARPET ENTRANCE · LGU TEAM",
-                "subtitle": "Dr. June P. Lim (MHO) · Bungabong-Sanico, Estela Medical & Pharmacy, Rivera Primary Care, Matutes, Metropolitan Polymedic",
+                "notes": "Dr. June P. Lim (MHO) · Bungabong-Sanico, Estela Medical & Pharmacy, Rivera Primary Care, Matutes, Metropolitan Polymedic",
                 "categoryTag": "MUNICIPALITY OF STO. TOMAS",
-                "image": "../../shared/assets/lgu-logos/sto-tomas.png",
-                "video": "../assets/videos/sto__tomas.mp4",
-                "isLogo": True
+                "video": "../assets/videos/sto__tomas.mp4"
             },
             {
                 "id": 18,
@@ -226,11 +210,9 @@ DECKS_CONFIG = [
                 "title": "TB TEAM OF THE ISLAND GARDEN CITY OF SAMAL",
                 "number": 18,
                 "category": "RED-CARPET ENTRANCE · LGU TEAM",
-                "subtitle": "Dr. Dennis Carlos D. Flores (CHO) · Dr. Yap, Dr. Llanos, Dr. Parreño, Dr. Llovers · DDNH Samal (Dr. Valera) & Samal City Jail",
+                "notes": "Dr. Dennis Carlos D. Flores (CHO) · Dr. Yap, Dr. Llanos, Dr. Parreño, Dr. Llovers · DDNH Samal (Dr. Valera) & Samal City Jail",
                 "categoryTag": "ISLAND GARDEN CITY OF SAMAL",
-                "image": "../../shared/assets/lgu-logos/igacos.png",
-                "video": "../assets/videos/kaputian_video.mp4",
-                "isLogo": True
+                "video": "../assets/videos/kaputian_video.mp4"
             },
             {
                 "id": 19,
@@ -238,11 +220,9 @@ DECKS_CONFIG = [
                 "title": "TB TEAM OF PANABO CITY",
                 "number": 19,
                 "category": "RED-CARPET ENTRANCE · LGU TEAM",
-                "subtitle": "Dr. Algae Rose S. Hechanova (CHO) · Dr. Ryan Jae A. Deocampo · Panabo Polymedic, Rivera Medical, Cainglet, Good Shepherd, TADECO Hospital, Panabo City Jail",
+                "notes": "Dr. Algae Rose S. Hechanova (CHO) · Dr. Ryan Jae A. Deocampo · Panabo Polymedic, Rivera Medical, Cainglet, Good Shepherd, TADECO Hospital, Panabo City Jail",
                 "categoryTag": "CITY OF PANABO",
-                "image": "../../shared/assets/lgu-logos/panabo.png",
-                "video": "../assets/videos/panabo_city.mp4",
-                "isLogo": True
+                "video": "../assets/videos/panabo_city.mp4"
             },
             {
                 "id": 20,
@@ -250,10 +230,9 @@ DECKS_CONFIG = [
                 "title": "TB TEAM OF TAGUM CITY",
                 "number": 20,
                 "category": "RED-CARPET ENTRANCE · LGU TEAM",
-                "subtitle": "Dr. Arnel D. Florendo (CHO) · Dr. Muhammad Hisham Mackno · DRMC, Tagum Doctors, Tagum Medical City, Aquino, Christ the King, MMG, Tagum Global, United Doctors, PTSI, Tagum City Jail, DavNor Provincial Jail",
+                "notes": "Dr. Arnel D. Florendo (CHO) · Dr. Muhammad Hisham Mackno · DRMC, Tagum Doctors, Tagum Medical City, Aquino, Christ the King, MMG, Tagum Global, United Doctors, PTSI, Tagum City Jail, DavNor Provincial Jail",
                 "categoryTag": "CITY OF TAGUM",
-                "image": "../../shared/assets/lgu-logos/tagum.png",
-                "isLogo": True
+                "video": "../assets/videos/tagum_city.mp4"
             },
             {
                 "id": 21,
@@ -262,8 +241,7 @@ DECKS_CONFIG = [
                 "number": 21,
                 "category": "RECOGNITION OF DIGNITARIES",
                 "subtitle": "Provincial Officials, DOH Leaders, Municipal Mayors, Health Officers, Hospital Directors & Partners",
-                "categoryTag": "ACKNOWLEDGMENT",
-                "citation": "A heartfelt welcome to all our honored guests and partners joining us today in solidarity for a TB-free Davao del Norte."
+                "categoryTag": "ACKNOWLEDGMENT"
             },
             {
                 "id": 22,
@@ -272,8 +250,7 @@ DECKS_CONFIG = [
                 "number": 22,
                 "category": "WELCOME REMARKS",
                 "subtitle": "Provincial Health Officer II · Province of Davao del Norte",
-                "categoryTag": "WELCOME ADDRESS",
-                "citation": "Delivering the official Welcome Address to all participants, healthcare workers, and partners of the Davao del Norte END TB Summit 2026."
+                "categoryTag": "WELCOME ADDRESS"
             },
             {
                 "id": 23,
@@ -283,8 +260,7 @@ DECKS_CONFIG = [
                 "category": "INSPIRATIONAL MESSAGE",
                 "subtitle": "Provincial Governor & Provincial Vice-Governor · Province of Davao del Norte",
                 "categoryTag": "PROVINCIAL LEADERSHIP",
-                "image": "../../shared/assets/speakers/edwin jubahib.png",
-                "citation": "Reaffirming the unwavering commitment, strategic leadership, and strong support of the Provincial Government of Davao del Norte in the elimination of Tuberculosis."
+                "image": "../../shared/assets/speakers/edwin jubahib.png"
             },
             {
                 "id": 24,
@@ -294,8 +270,7 @@ DECKS_CONFIG = [
                 "category": "RATIONALE OF THE SUMMIT",
                 "subtitle": "Provincial Health Officer I / Provincial NTP Medical Coordinator",
                 "categoryTag": "RATIONALE",
-                "image": "../../shared/assets/speakers/JOSEPHINE THERESE P. PARREÑAS.png",
-                "citation": "Presenting the rationale, strategic direction, and significance of the Davao del Norte END TB Summit 2026."
+                "image": "../../shared/assets/speakers/JOSEPHINE THERESE P. PARREÑAS.png"
             },
             {
                 "id": 25,
@@ -304,8 +279,7 @@ DECKS_CONFIG = [
                 "number": 25,
                 "category": "MESSAGE OF SUPPORT",
                 "subtitle": "Board Member District 1 · Chairperson – Committee on Health, Davao del Norte",
-                "categoryTag": "MESSAGE OF SUPPORT",
-                "citation": "Pledging the legislative support, resource allocation, and health advocacy of the Sangguniang Panlalawigan for provincial TB control programs."
+                "categoryTag": "MESSAGE OF SUPPORT"
             },
             {
                 "id": 26,
@@ -314,8 +288,7 @@ DECKS_CONFIG = [
                 "number": 26,
                 "category": "INTERMISSION NUMBER",
                 "subtitle": "Celebratory Performance · Davao del Norte END TB Summit 2026",
-                "categoryTag": "INTERMISSION NUMBER",
-                "citation": "A captivating musical and dance performance celebrating the resilience, passion, and spirit of our TB health heroes."
+                "categoryTag": "INTERMISSION NUMBER"
             },
             {
                 "id": 27,
@@ -325,7 +298,7 @@ DECKS_CONFIG = [
                 "category": "KEYNOTE MESSAGE",
                 "subtitle": "OIC-Regional Director · DOH Davao Center for Health Development (DCHD XI)",
                 "categoryTag": "KEYNOTE SPEAKER",
-                "citation": "“TB Investment for END TB Strategy Roadmap” — Driving regional commitment, resources, and innovation toward eliminating tuberculosis."
+                "citation": "TB Investment for END TB Strategy Roadmap"
             },
             {
                 "id": 28,
@@ -334,8 +307,7 @@ DECKS_CONFIG = [
                 "number": 28,
                 "category": "COMMITMENT CEREMONY",
                 "subtitle": "Ms. Glomerlina A. Laag, RN · Provincial NTP Nurse Coordinator",
-                "categoryTag": "CALL TO ACTION",
-                "citation": "Leading the call to action, unity, and shared responsibility in the fight to END TB across our province."
+                "categoryTag": "CALL TO ACTION"
             },
             {
                 "id": 29,
@@ -375,8 +347,7 @@ DECKS_CONFIG = [
                 "number": 31,
                 "category": "CLOSING REMARKS",
                 "subtitle": "Medical Technologist II · Provincial NTP Med Tech Coordinator",
-                "categoryTag": "CLOSING REMARKS",
-                "citation": "Expressing heartfelt appreciation to all partners, healthcare workers, and stakeholders for a magnificent summit."
+                "categoryTag": "CLOSING REMARKS"
             },
             {
                 "id": 32,
@@ -385,15 +356,13 @@ DECKS_CONFIG = [
                 "number": 32,
                 "category": "PHOTO OPPORTUNITY",
                 "subtitle": "Davao del Norte END TB Summit 2026 · All Delegates and Partners",
-                "categoryTag": "COMMEMORATIVE PHOTO",
-                "citation": "Inviting all officials, guests, awardees, and health teams to the stage for the official commemorative photo."
+                "categoryTag": "COMMEMORATIVE PHOTO"
             },
             {
                 "id": 33,
                 "type": "closing",
                 "title": "TOGETHER, WE CAN END TB!",
-                "subtitle": "ONE PROVINCE. ONE MISSION. ONE COMMITMENT: END TB.",
-                "citation": "Thank you for your tireless dedication, compassionate service, and unwavering partnership in building a healthier, TB-free Davao del Norte."
+                "subtitle": "ONE PROVINCE. ONE MISSION. ONE COMMITMENT: END TB."
             }
         ]
     },
@@ -424,7 +393,8 @@ DECKS_CONFIG = [
                 "number": 1,
                 "category": "SPECIAL AWARD",
                 "subtitle": "RO XI",
-                "categoryTag": "SPECIAL AWARD"
+                "categoryTag": "SPECIAL AWARD",
+                "notes": "Regional Director Ellenieta HMV Gamolo — If the Reg'l. Director is not present, Ms. Evelyn U. Gelito will receive the award."
             },
             {
                 "id": 2,
@@ -433,7 +403,8 @@ DECKS_CONFIG = [
                 "number": 2,
                 "category": "SPECIAL AWARD",
                 "subtitle": "Head - Infectious Cluster · DOH-DCHD XI",
-                "categoryTag": "SPECIAL AWARD"
+                "categoryTag": "SPECIAL AWARD",
+                "notes": "Note: Cannot attend the event (per Emcee Program Guide)."
             },
             {
                 "id": 3,
@@ -578,24 +549,6 @@ DECKS_CONFIG = [
             },
             {
                 "id": 17,
-                "type": "awardee",
-                "title": "SHARIFF AMILOARI S. MANIBPEL, MD, FPCP",
-                "number": 17,
-                "category": "HIGHEST REFERRALS FOR TB MANDATORY NOTIFICATION",
-                "subtitle": "Internal Medicine / Pulmonologist · Tagum City",
-                "categoryTag": "SPECIAL AWARD"
-            },
-            {
-                "id": 18,
-                "type": "awardee",
-                "title": "ERLYN D. LOPEZ, MD, FPCR, FPCCP",
-                "number": 18,
-                "category": "HIGHEST REFERRALS FOR TB MANDATORY NOTIFICATION",
-                "subtitle": "Pulmonologist · Panabo City",
-                "categoryTag": "SPECIAL AWARD"
-            },
-            {
-                "id": 19,
                 "type": "closing",
                 "title": "CONGRATULATIONS TO ALL SPECIAL AWARDEES",
                 "subtitle": "DAVNOR TB SUMMIT 2026",
@@ -629,7 +582,7 @@ DECKS_CONFIG = [
                 "title": "DAVAO DEL NORTE HOSPITAL — CARMEN ZONE",
                 "number": 1,
                 "category": "REFERRING HOSPITAL",
-                "subtitle": "Dr. Ruchille Arrocena · OIC-Chief of Hospital II",
+                "subtitle": "Carmen, Davao del Norte",
                 "categoryTag": "REFERRING FACILITY"
             },
             {
@@ -638,7 +591,7 @@ DECKS_CONFIG = [
                 "title": "DAVAO DEL NORTE HOSPITAL — KAPALONG ZONE",
                 "number": 2,
                 "category": "REFERRING HOSPITAL",
-                "subtitle": "Dr. Jessie Belga · Chief of Hospital II",
+                "subtitle": "Kapalong, Davao del Norte",
                 "categoryTag": "REFERRING FACILITY"
             },
             {
@@ -792,6 +745,7 @@ DECKS_CONFIG = [
                 "number": 19,
                 "category": "DETENTION FACILITY",
                 "subtitle": "PS Tristan C. Agag, RN · Provincial Rehabilitation Center",
+                "image": "../assets/photos/jail_davnor_prc.jpg",
                 "categoryTag": "JAILS & CORRECTIONS"
             },
             {
@@ -836,6 +790,24 @@ DECKS_CONFIG = [
             },
             {
                 "id": 24,
+                "type": "awardee",
+                "title": "SHARIFF AMILOARI S. MANIBPEL, MD, FPCP",
+                "number": 24,
+                "category": "TB MANDATORY NOTIFICATION",
+                "subtitle": "Internal Medicine / Pulmonologist · Tagum City",
+                "categoryTag": "TB MANDATORY NOTIFICATION"
+            },
+            {
+                "id": 25,
+                "type": "awardee",
+                "title": "ERLYN D. LOPEZ, MD, FPCR, FPCCP",
+                "number": 25,
+                "category": "TB MANDATORY NOTIFICATION",
+                "subtitle": "Pulmonologist · Panabo City",
+                "categoryTag": "TB MANDATORY NOTIFICATION"
+            },
+            {
+                "id": 26,
                 "type": "closing",
                 "title": "SALUTE TO ALL REFERRING HOSPITALS & DETENTION FACILITIES",
                 "subtitle": "DAVNOR TB SUMMIT 2026",
@@ -986,7 +958,6 @@ DECKS_CONFIG = [
                 "title": "JENRY KEN VINCENT I. MIBATO, RMT, MSMT, MLS(ASCPI)cm",
                 "number": 14,
                 "category": "GENEXPERT TECHNICIAN",
-                "subtitle": "Tagum City RTDL",
                 "categoryTag": "GENEXPERT TECH"
             },
             {
@@ -995,7 +966,6 @@ DECKS_CONFIG = [
                 "title": "CRISTINA TIARA A. FERNANDEZ, RMT",
                 "number": 15,
                 "category": "GENEXPERT TECHNICIAN",
-                "subtitle": "Tagum City RTDL",
                 "categoryTag": "GENEXPERT TECH"
             },
             {
@@ -1004,7 +974,6 @@ DECKS_CONFIG = [
                 "title": "LEONA S. OLILA, RMT",
                 "number": 16,
                 "category": "GENEXPERT TECHNICIAN",
-                "subtitle": "Tagum City RTDL",
                 "categoryTag": "GENEXPERT TECH"
             },
             {
@@ -1013,7 +982,6 @@ DECKS_CONFIG = [
                 "title": "NADINE GEMMA S. EUSTAQUIO, RMT",
                 "number": 17,
                 "category": "GENEXPERT TECHNICIAN",
-                "subtitle": "Panabo City RTDL",
                 "categoryTag": "GENEXPERT TECH"
             },
             {
@@ -1022,7 +990,6 @@ DECKS_CONFIG = [
                 "title": "ALLEN GLENN B. SORIANO, RMT",
                 "number": 18,
                 "category": "GENEXPERT TECHNICIAN",
-                "subtitle": "Panabo City RTDL",
                 "categoryTag": "GENEXPERT TECH"
             },
             {
@@ -1031,7 +998,6 @@ DECKS_CONFIG = [
                 "title": "CHRISTINE DENNISE P. OLAYAN, RMT",
                 "number": 19,
                 "category": "GENEXPERT TECHNICIAN",
-                "subtitle": "Talaingod RTDL",
                 "categoryTag": "GENEXPERT TECH"
             },
             {
@@ -1040,7 +1006,6 @@ DECKS_CONFIG = [
                 "title": "SHARON ROSE B. LACORDA, RMT",
                 "number": 20,
                 "category": "GENEXPERT TECHNICIAN",
-                "subtitle": "Braulio E. Dujali RTDL",
                 "categoryTag": "GENEXPERT TECH"
             },
             {
@@ -1049,7 +1014,6 @@ DECKS_CONFIG = [
                 "title": "ANNALOU O. OLANDRIA, RMT",
                 "number": 21,
                 "category": "GENEXPERT TECHNICIAN",
-                "subtitle": "Sto. Tomas RTDL",
                 "categoryTag": "GENEXPERT TECH"
             },
             {
@@ -1058,7 +1022,6 @@ DECKS_CONFIG = [
                 "title": "JENNIFER R. BRECIO, RMT",
                 "number": 22,
                 "category": "GENEXPERT TECHNICIAN",
-                "subtitle": "Carmen RTDL",
                 "categoryTag": "GENEXPERT TECH"
             },
             {
@@ -1124,6 +1087,7 @@ DECKS_CONFIG = [
                 "number": 4,
                 "category": "DOTS PROVIDING FACILITY",
                 "subtitle": "DAPECOL · B.E. Dujali / Panabo City",
+                "image": "../assets/photos/jail_dapecol.jpg",
                 "categoryTag": "TB PROVIDING FACILITY"
             },
             {
@@ -1316,7 +1280,6 @@ DECKS_CONFIG = [
                 "number": 13,
                 "category": "TOP PERFORMING RAPID TB DIAGNOSTIC LABORATORY (RTDL) IN DAVAO DEL NORTE",
                 "subtitle": "3,389 Presumptive TB Patients Tested in 2025 · High-Volume Diagnostic Hub",
-                "image": "../assets/photos/rtdl_top1_tagum.jpg",
                 "categoryTag": "INDICATOR AWARD 13"
             },
             {
@@ -1360,86 +1323,68 @@ DECKS_CONFIG = [
             {
                 "id": 1,
                 "type": "awardee",
-                "title": "DISTINCTION AWARDEES (RANK 10TH TO 4TH)",
-                "number": 1,
-                "category": "TOP 10 BARANGAY HEALTH WORKERS",
-                "subtitle": "Honoring Ranks 10 through 4 · Exemplary Frontline Service",
-                "categoryTag": "DISTINCTION OVERVIEW",
-                "citations": [
-                    "MELROSE S. MEDIDA — Macgum, New Corella (Rank 10)",
-                    "JENNIFE C. ROVIRA — San Jose, Sto. Tomas (Rank 9)",
-                    "MARY JANE B. CARGO — New Casay, B. E. Dujali (Rank 8)",
-                    "LORENA G. RUZ — New Visayas, Panabo City (Rank 7)",
-                    "HELEN B. FERNANDEZ — Mamangan, Sawata (Rank 6)",
-                    "ESABETH SAMPAG — Gupitan, Kapalong (Rank 5)",
-                    "AZENITH M. PAYBANO — San Miguel, Tagum City (Rank 4)"
-                ]
-            },
-            {
-                "id": 2,
-                "type": "awardee",
                 "title": "MELROSE S. MEDIDA",
-                "number": 2,
+                "number": 1,
                 "category": "RANK 10 · DISTINCTION AWARD",
                 "subtitle": "Barangay Macgum · Municipality of New Corella",
                 "categoryTag": "10TH PLACE"
             },
             {
-                "id": 3,
+                "id": 2,
                 "type": "awardee",
                 "title": "JENNIFE C. ROVIRA",
-                "number": 3,
+                "number": 2,
                 "category": "RANK 9 · DISTINCTION AWARD",
                 "subtitle": "Barangay San Jose · Municipality of Sto. Tomas",
                 "categoryTag": "9TH PLACE"
             },
             {
-                "id": 4,
+                "id": 3,
                 "type": "awardee",
                 "title": "MARY JANE B. CARGO",
-                "number": 4,
+                "number": 3,
                 "category": "RANK 8 · DISTINCTION AWARD",
                 "subtitle": "Barangay New Casay · Municipality of Braulio E. Dujali",
                 "categoryTag": "8TH PLACE"
             },
             {
-                "id": 5,
+                "id": 4,
                 "type": "awardee",
                 "title": "LORENA G. RUZ",
-                "number": 5,
+                "number": 4,
                 "category": "RANK 7 · DISTINCTION AWARD",
                 "subtitle": "Barangay New Visayas · City of Panabo",
                 "categoryTag": "7TH PLACE"
             },
             {
-                "id": 6,
+                "id": 5,
                 "type": "awardee",
                 "title": "HELEN B. FERNANDEZ",
-                "number": 6,
+                "number": 5,
                 "category": "RANK 6 · DISTINCTION AWARD",
                 "subtitle": "Barangay Mamangan · Municipality of Sawata",
                 "categoryTag": "6TH PLACE"
             },
             {
-                "id": 7,
+                "id": 6,
                 "type": "awardee",
                 "title": "ESABETH SAMPAG",
-                "number": 7,
+                "number": 6,
                 "category": "RANK 5 · DISTINCTION AWARD",
                 "subtitle": "Barangay Gupitan · Municipality of Kapalong",
                 "categoryTag": "5TH PLACE"
             },
             {
-                "id": 8,
+                "id": 7,
                 "type": "awardee",
                 "title": "AZENITH M. PAYBANO",
-                "number": 8,
+                "number": 7,
                 "category": "RANK 4 · DISTINCTION AWARD",
                 "subtitle": "Barangay San Miguel · City of Tagum",
                 "categoryTag": "4TH PLACE"
             },
             {
-                "id": 9,
+                "id": 8,
                 "type": "closing",
                 "title": "MABUHAY ANG ATING MGA BARANGAY HEALTH WORKERS!",
                 "subtitle": "DAVNOR TB SUMMIT 2026",
@@ -1470,86 +1415,68 @@ DECKS_CONFIG = [
             {
                 "id": 1,
                 "type": "awardee",
-                "title": "DISTINCTION AWARDEES (RANK 10TH TO 4TH)",
-                "number": 1,
-                "category": "TOP 10 BARANGAY HEALTH STATIONS",
-                "subtitle": "Honoring Ranks 10 through 4 · Community TB Cascade Excellence",
-                "categoryTag": "DISTINCTION OVERVIEW",
-                "citations": [
-                    "BHS – SINDATON, PANABO CITY · B/Capt. Eduardo O. Bernaldez (Rank 10)",
-                    "BHS – SAN MIGUEL, TAGUM CITY · B/Capt. Maximo D. Suico (Rank 9)",
-                    "BHS – CEBULANO, CARMEN · B/Capt. Jerson R. Tacmoy (Rank 8)",
-                    "BHS – MAMANGAN, SAWATA · B/Capt. Joel F. Hernandez (Rank 7)",
-                    "BHS – MAGDUM, TAGUM CITY · B/Capt. Clarita B. Rey (Rank 6)",
-                    "BHS – LIMBAAN, NEW CORELLA · B/Capt. Orbestondo P. Palen (Rank 5)",
-                    "BHS – PAG-ASA, KAPALONG · B/Capt. Ricardo B. Maymay (Rank 4)"
-                ]
-            },
-            {
-                "id": 2,
-                "type": "awardee",
                 "title": "BHS — SINDATON, PANABO CITY",
-                "number": 2,
+                "number": 1,
                 "category": "RANK 10 · DISTINCTION AWARD",
                 "subtitle": "Punong Barangay: Hon. Eduardo O. Bernaldez · City of Panabo",
                 "categoryTag": "10TH PLACE"
             },
             {
-                "id": 3,
+                "id": 2,
                 "type": "awardee",
                 "title": "BHS — SAN MIGUEL, TAGUM CITY",
-                "number": 3,
+                "number": 2,
                 "category": "RANK 9 · DISTINCTION AWARD",
                 "subtitle": "Punong Barangay: Hon. Maximo D. Suico · City of Tagum",
                 "categoryTag": "9TH PLACE"
             },
             {
-                "id": 4,
+                "id": 3,
                 "type": "awardee",
                 "title": "BHS — CEBULANO, CARMEN",
-                "number": 4,
+                "number": 3,
                 "category": "RANK 8 · DISTINCTION AWARD",
                 "subtitle": "Punong Barangay: Hon. Jerson R. Tacmoy · Municipality of Carmen",
                 "categoryTag": "8TH PLACE"
             },
             {
-                "id": 5,
+                "id": 4,
                 "type": "awardee",
                 "title": "BHS — MAMANGAN, SAWATA",
-                "number": 5,
+                "number": 4,
                 "category": "RANK 7 · DISTINCTION AWARD",
                 "subtitle": "Punong Barangay: Hon. Joel F. Hernandez · Municipality of Sawata",
                 "categoryTag": "7TH PLACE"
             },
             {
-                "id": 6,
+                "id": 5,
                 "type": "awardee",
                 "title": "BHS — MAGDUM, TAGUM CITY",
-                "number": 6,
+                "number": 5,
                 "category": "RANK 6 · DISTINCTION AWARD",
                 "subtitle": "Punong Barangay: Hon. Clarita B. Rey · City of Tagum",
                 "categoryTag": "6TH PLACE"
             },
             {
-                "id": 7,
+                "id": 6,
                 "type": "awardee",
                 "title": "BHS — LIMBAAN, NEW CORELLA",
-                "number": 7,
+                "number": 6,
                 "category": "RANK 5 · DISTINCTION AWARD",
                 "subtitle": "Punong Barangay: Hon. Orbestondo P. Palen · Municipality of New Corella",
                 "categoryTag": "5TH PLACE"
             },
             {
-                "id": 8,
+                "id": 7,
                 "type": "awardee",
                 "title": "BHS — PAG-ASA, KAPALONG",
-                "number": 8,
+                "number": 7,
                 "category": "RANK 4 · DISTINCTION AWARD",
                 "subtitle": "Punong Barangay: Hon. Ricardo B. Maymay · Municipality of Kapalong",
                 "categoryTag": "4TH PLACE"
             },
             {
-                "id": 9,
+                "id": 8,
                 "type": "closing",
                 "title": "CONGRATULATIONS TO OUR CHAMPION BARANGAYS",
                 "subtitle": "DAVNOR TB SUMMIT 2026",
@@ -1580,29 +1507,8 @@ DECKS_CONFIG = [
             {
                 "id": 1,
                 "type": "awardee",
-                "title": "DISTINCTION AWARDEES (RANK 13TH TO 4TH)",
-                "number": 1,
-                "category": "TOP TB PROVIDING HEALTH CENTER FACILITIES",
-                "subtitle": "Official Overall Performance Scores",
-                "categoryTag": "DISTINCTION OVERVIEW",
-                "citations": [
-                    "MUNICIPAL HEALTH OFFICE OF TALAINGOD — 29.48% (Rank 13)",
-                    "DISTRICT HEALTH OFFICE OF KAPUTIAN, IGACOS — 32.69% (Rank 12)",
-                    "DISTRICT HEALTH OFFICE OF BABAK, IGACOS — 34.77% (Rank 11)",
-                    "MUNICIPAL HEALTH OFFICE OF BRAULIO E. DUJALI — 37.96% (Rank 10)",
-                    "MUNICIPAL HEALTH OFFICE OF ASUNCION — 41.66% (Rank 9)",
-                    "DISTRICT HEALTH OFFICE OF SAMAL, IGACOS — 41.79% (Rank 8)",
-                    "MUNICIPAL HEALTH OFFICE OF NEW CORELLA — 47.74% (Rank 7)",
-                    "MUNICIPAL HEALTH OFFICE OF SAWATA — 50.43% (Rank 6)",
-                    "PANABO CITY HEALTH OFFICE — 57.33% (Rank 5)",
-                    "MUNICIPAL HEALTH OFFICE OF CARMEN — 60.92% (Rank 4)"
-                ]
-            },
-            {
-                "id": 2,
-                "type": "awardee",
                 "title": "MUNICIPAL HEALTH OFFICE OF TALAINGOD",
-                "number": 2,
+                "number": 1,
                 "category": "RANK 13 · DISTINCTION AWARD",
                 "subtitle": "Municipality of Talaingod · Overall Score: 29.48%",
                 "citations": [
@@ -1616,10 +1522,10 @@ DECKS_CONFIG = [
                 "categoryTag": "13TH PLACE"
             },
             {
-                "id": 3,
+                "id": 2,
                 "type": "awardee",
                 "title": "DISTRICT HEALTH OFFICE OF KAPUTIAN",
-                "number": 3,
+                "number": 2,
                 "category": "RANK 12 · DISTINCTION AWARD",
                 "subtitle": "Island Garden City of Samal · Overall Score: 32.69%",
                 "citations": [
@@ -1634,10 +1540,10 @@ DECKS_CONFIG = [
                 "categoryTag": "12TH PLACE"
             },
             {
-                "id": 4,
+                "id": 3,
                 "type": "awardee",
                 "title": "DISTRICT HEALTH OFFICE OF BABAK",
-                "number": 4,
+                "number": 3,
                 "category": "RANK 11 · DISTINCTION AWARD",
                 "subtitle": "Island Garden City of Samal · Overall Score: 34.77%",
                 "citations": [
@@ -1651,10 +1557,10 @@ DECKS_CONFIG = [
                 "categoryTag": "11TH PLACE"
             },
             {
-                "id": 5,
+                "id": 4,
                 "type": "awardee",
                 "title": "MUNICIPAL HEALTH OFFICE OF BRAULIO E. DUJALI",
-                "number": 5,
+                "number": 4,
                 "category": "RANK 10 · DISTINCTION AWARD",
                 "subtitle": "Municipality of Braulio E. Dujali · Overall Score: 37.96%",
                 "citations": [
@@ -1668,10 +1574,10 @@ DECKS_CONFIG = [
                 "categoryTag": "10TH PLACE"
             },
             {
-                "id": 6,
+                "id": 5,
                 "type": "awardee",
                 "title": "MUNICIPAL HEALTH OFFICE OF ASUNCION",
-                "number": 6,
+                "number": 5,
                 "category": "RANK 9 · DISTINCTION AWARD",
                 "subtitle": "Municipality of Asuncion · Overall Score: 41.66%",
                 "citations": [
@@ -1685,10 +1591,10 @@ DECKS_CONFIG = [
                 "categoryTag": "9TH PLACE"
             },
             {
-                "id": 7,
+                "id": 6,
                 "type": "awardee",
                 "title": "DISTRICT HEALTH OFFICE OF SAMAL",
-                "number": 7,
+                "number": 6,
                 "category": "RANK 8 · DISTINCTION AWARD",
                 "subtitle": "Island Garden City of Samal · Overall Score: 41.79%",
                 "citations": [
@@ -1701,10 +1607,10 @@ DECKS_CONFIG = [
                 "categoryTag": "8TH PLACE"
             },
             {
-                "id": 8,
+                "id": 7,
                 "type": "awardee",
                 "title": "MUNICIPAL HEALTH OFFICE OF NEW CORELLA",
-                "number": 8,
+                "number": 7,
                 "category": "RANK 7 · DISTINCTION AWARD",
                 "subtitle": "Municipality of New Corella · Overall Score: 47.74%",
                 "citations": [
@@ -1718,10 +1624,10 @@ DECKS_CONFIG = [
                 "categoryTag": "7TH PLACE"
             },
             {
-                "id": 9,
+                "id": 8,
                 "type": "awardee",
                 "title": "MUNICIPAL HEALTH OFFICE OF SAWATA",
-                "number": 9,
+                "number": 8,
                 "category": "RANK 6 · DISTINCTION AWARD",
                 "subtitle": "Municipality of Sawata · Overall Score: 50.43%",
                 "citations": [
@@ -1735,10 +1641,10 @@ DECKS_CONFIG = [
                 "categoryTag": "6TH PLACE"
             },
             {
-                "id": 10,
+                "id": 9,
                 "type": "awardee",
                 "title": "CITY HEALTH OFFICE OF PANABO",
-                "number": 10,
+                "number": 9,
                 "category": "RANK 5 · DISTINCTION AWARD",
                 "subtitle": "City of Panabo · Overall Score: 57.33%",
                 "citations": [
@@ -1752,10 +1658,10 @@ DECKS_CONFIG = [
                 "categoryTag": "5TH PLACE"
             },
             {
-                "id": 11,
+                "id": 10,
                 "type": "awardee",
                 "title": "MUNICIPAL HEALTH OFFICE OF CARMEN",
-                "number": 11,
+                "number": 10,
                 "category": "RANK 4 · DISTINCTION AWARD",
                 "subtitle": "Municipality of Carmen · Overall Score: 60.92%",
                 "citations": [
@@ -1769,7 +1675,7 @@ DECKS_CONFIG = [
                 "categoryTag": "4TH PLACE"
             },
             {
-                "id": 12,
+                "id": 11,
                 "type": "closing",
                 "title": "SALUTE TO ALL DISTINCTION TB PROVIDING FACILITIES",
                 "subtitle": "DAVNOR TB SUMMIT 2026",
@@ -1799,36 +1705,151 @@ DECKS_CONFIG = [
             },
             {
                 "id": 1,
-                "type": "awardee",
-                "title": "LUZVIMINDA C. MELLEJOR",
-                "number": 1,
-                "category": "TOP 3 OUTSTANDING BARANGAY HEALTH WORKER",
-                "subtitle": "Barangay Ising · Municipality of Carmen · Overall Score: 73/100",
-                "image": "../assets/photos/bhw_top3_mellejor.jpg",
-                "categoryTag": "🥉 3RD PLACE"
+                "type": "podium_showcase",
+                "title": "TOP 3 OUTSTANDING BARANGAY HEALTH WORKERS",
+                "category": "THE TOP 3 FINALISTS",
+                "categoryTag": "TOP 3 FINALISTS",
+                "contenders": [
+                    {
+                        "name": "EVELYN M. ECHALAS",
+                        "subtitle": "Cambanogoy, Asuncion",
+                        "image": "../assets/photos/bhw_top2_echalas.jpg"
+                    },
+                    {
+                        "name": "MIGUELITA C. AQUINO",
+                        "subtitle": "Madaum, Tagum City",
+                        "image": "../assets/photos/bhw_top1_aquino.jpg"
+                    },
+                    {
+                        "name": "LUZVIMINDA C. MELLEJOR",
+                        "subtitle": "Ising, Carmen",
+                        "image": "../assets/photos/bhw_top3_mellejor.jpg"
+                    }
+                ]
             },
             {
                 "id": 2,
-                "type": "awardee",
-                "title": "EVELYN M. ECHALAS",
-                "number": 2,
-                "category": "TOP 2 OUTSTANDING BARANGAY HEALTH WORKER",
-                "subtitle": "Barangay Cambanogoy · Municipality of Asuncion · Overall Score: 74/100",
-                "image": "../assets/photos/bhw_top2_echalas.jpg",
-                "categoryTag": "🥈 2ND PLACE"
+                "type": "podium_showcase",
+                "title": "REVEALING TOP 3...",
+                "category": "WHO IS OUR 3RD PLACE WINNER?",
+                "categoryTag": "SHUFFLING TOP 3",
+                "shuffle": True,
+                "countdown": 5,
+                "autoAdvance": True,
+                "contenders": [
+                    {
+                        "name": "EVELYN M. ECHALAS",
+                        "subtitle": "Cambanogoy, Asuncion",
+                        "image": "../assets/photos/bhw_top2_echalas.jpg"
+                    },
+                    {
+                        "name": "MIGUELITA C. AQUINO",
+                        "subtitle": "Madaum, Tagum City",
+                        "image": "../assets/photos/bhw_top1_aquino.jpg"
+                    },
+                    {
+                        "name": "LUZVIMINDA C. MELLEJOR",
+                        "subtitle": "Ising, Carmen",
+                        "image": "../assets/photos/bhw_top3_mellejor.jpg"
+                    }
+                ]
             },
             {
                 "id": 3,
                 "type": "awardee",
-                "title": "MIGUELITA C. AQUINO",
+                "title": "LUZVIMINDA C. MELLEJOR",
                 "number": 3,
-                "category": "TOP 1 OUTSTANDING BARANGAY HEALTH WORKER",
-                "subtitle": "Barangay Madaum · City of Tagum · Overall Score: 78/100",
-                "image": "../assets/photos/bhw_top1_aquino.jpg",
-                "categoryTag": "🥇 GRAND CHAMPION"
+                "category": "TOP 3 OUTSTANDING BARANGAY HEALTH WORKER",
+                "subtitle": "Barangay Ising · Municipality of Carmen · Overall Score: 73/100",
+                "image": "../assets/photos/bhw_top3_mellejor.jpg",
+                "autoConfetti": True,
+                "categoryTag": "🥉 3RD PLACE"
             },
             {
                 "id": 4,
+                "type": "podium_showcase",
+                "title": "TWO FINALISTS REMAINING",
+                "category": "REVEALING TOP 2...",
+                "categoryTag": "SHUFFLING TOP 2",
+                "shuffle": True,
+                "countdown": 5,
+                "autoAdvance": True,
+                "contenders": [
+                    {
+                        "name": "EVELYN M. ECHALAS",
+                        "subtitle": "Cambanogoy, Asuncion",
+                        "image": "../assets/photos/bhw_top2_echalas.jpg"
+                    },
+                    {
+                        "name": "MIGUELITA C. AQUINO",
+                        "subtitle": "Madaum, Tagum City",
+                        "image": "../assets/photos/bhw_top1_aquino.jpg"
+                    },
+                    {
+                        "name": "LUZVIMINDA C. MELLEJOR",
+                        "subtitle": "Ising, Carmen",
+                        "image": "../assets/photos/bhw_top3_mellejor.jpg",
+                        "faded": True,
+                        "justEliminated": True,
+                        "rankLabel": "🥉 3RD PLACE"
+                    }
+                ]
+            },
+            {
+                "id": 5,
+                "type": "awardee",
+                "title": "EVELYN M. ECHALAS",
+                "number": 5,
+                "category": "TOP 2 OUTSTANDING BARANGAY HEALTH WORKER",
+                "subtitle": "Barangay Cambanogoy · Municipality of Asuncion · Overall Score: 74/100",
+                "image": "../assets/photos/bhw_top2_echalas.jpg",
+                "autoConfetti": True,
+                "categoryTag": "🥈 2ND PLACE"
+            },
+            {
+                "id": 6,
+                "type": "podium_showcase",
+                "title": "AND OUR GRAND CHAMPION IS...",
+                "category": "FINAL REVEAL",
+                "categoryTag": "CHAMPION REVEAL",
+                "countdown": 5,
+                "autoAdvance": True,
+                "contenders": [
+                    {
+                        "name": "EVELYN M. ECHALAS",
+                        "subtitle": "Cambanogoy, Asuncion",
+                        "image": "../assets/photos/bhw_top2_echalas.jpg",
+                        "faded": True,
+                        "justEliminated": True,
+                        "rankLabel": "🥈 2ND PLACE"
+                    },
+                    {
+                        "name": "MIGUELITA C. AQUINO",
+                        "subtitle": "Madaum, Tagum City",
+                        "image": "../assets/photos/bhw_top1_aquino.jpg"
+                    },
+                    {
+                        "name": "LUZVIMINDA C. MELLEJOR",
+                        "subtitle": "Ising, Carmen",
+                        "image": "../assets/photos/bhw_top3_mellejor.jpg",
+                        "faded": True,
+                        "rankLabel": "🥉 3RD PLACE"
+                    }
+                ]
+            },
+            {
+                "id": 7,
+                "type": "awardee",
+                "title": "MIGUELITA C. AQUINO",
+                "number": 7,
+                "category": "TOP 1 OUTSTANDING BARANGAY HEALTH WORKER",
+                "subtitle": "Barangay Madaum · City of Tagum · Overall Score: 78/100",
+                "image": "../assets/photos/bhw_top1_aquino.jpg",
+                "autoConfetti": "grand",
+                "categoryTag": "🥇 GRAND CHAMPION"
+            },
+            {
+                "id": 8,
                 "type": "closing",
                 "title": "MABUHAY ANG ATING MGA BARANGAY HEALTH WORKERS!",
                 "subtitle": "DAVNOR TB SUMMIT 2026",
@@ -1858,36 +1879,151 @@ DECKS_CONFIG = [
             },
             {
                 "id": 1,
-                "type": "awardee",
-                "title": "BHS — MADAUM 1, TAGUM CITY",
-                "number": 1,
-                "category": "TOP 3 OUTSTANDING BARANGAY HEALTH STATION",
-                "subtitle": "Punong Barangay: Hon. Leo C. Uy · Overall Score: 74/100",
-                "image": "../assets/photos/bhs_top3_madaum_tagum.jpg",
-                "categoryTag": "🥉 3RD PLACE"
+                "type": "podium_showcase",
+                "title": "TOP 3 OUTSTANDING BARANGAY HEALTH STATIONS",
+                "category": "THE TOP 3 FINALISTS",
+                "categoryTag": "TOP 3 FINALISTS",
+                "contenders": [
+                    {
+                        "name": "BHS — CAPUNGAGAN, KAPALONG",
+                        "subtitle": "Hon. Sergio A. Acquiatan",
+                        "image": "../assets/photos/bhs_top2_capungagan_kapalong.jpg"
+                    },
+                    {
+                        "name": "BHS — GUPITAN, KAPALONG",
+                        "subtitle": "Hon. Marco Antonio O. Pupa",
+                        "image": "../assets/photos/bhs_top1_gupitan_kapalong.jpg"
+                    },
+                    {
+                        "name": "BHS — MADAUM 1, TAGUM CITY",
+                        "subtitle": "Hon. Leo C. Uy",
+                        "image": "../assets/photos/bhs_top3_madaum_tagum.jpg"
+                    }
+                ]
             },
             {
                 "id": 2,
-                "type": "awardee",
-                "title": "BHS — CAPUNGAGAN, KAPALONG",
-                "number": 2,
-                "category": "TOP 2 OUTSTANDING BARANGAY HEALTH STATION",
-                "subtitle": "Punong Barangay: Hon. Sergio A. Acquiatan · Overall Score: 76/100",
-                "image": "../assets/photos/bhs_top2_capungagan_kapalong.jpg",
-                "categoryTag": "🥈 2ND PLACE"
+                "type": "podium_showcase",
+                "title": "REVEALING TOP 3...",
+                "category": "WHO IS OUR 3RD PLACE WINNER?",
+                "categoryTag": "SHUFFLING TOP 3",
+                "shuffle": True,
+                "countdown": 5,
+                "autoAdvance": True,
+                "contenders": [
+                    {
+                        "name": "BHS — CAPUNGAGAN, KAPALONG",
+                        "subtitle": "Hon. Sergio A. Acquiatan",
+                        "image": "../assets/photos/bhs_top2_capungagan_kapalong.jpg"
+                    },
+                    {
+                        "name": "BHS — GUPITAN, KAPALONG",
+                        "subtitle": "Hon. Marco Antonio O. Pupa",
+                        "image": "../assets/photos/bhs_top1_gupitan_kapalong.jpg"
+                    },
+                    {
+                        "name": "BHS — MADAUM 1, TAGUM CITY",
+                        "subtitle": "Hon. Leo C. Uy",
+                        "image": "../assets/photos/bhs_top3_madaum_tagum.jpg"
+                    }
+                ]
             },
             {
                 "id": 3,
                 "type": "awardee",
-                "title": "BHS — GUPITAN, KAPALONG",
+                "title": "BHS — MADAUM 1, TAGUM CITY",
                 "number": 3,
-                "category": "TOP 1 OUTSTANDING BARANGAY HEALTH STATION",
-                "subtitle": "Punong Barangay: Hon. Marco Antonio O. Pupa · Overall Score: 79/100",
-                "image": "../assets/photos/bhs_top1_gupitan_kapalong.jpg",
-                "categoryTag": "🥇 GRAND CHAMPION"
+                "category": "TOP 3 OUTSTANDING BARANGAY HEALTH STATION",
+                "subtitle": "Punong Barangay: Hon. Leo C. Uy · Overall Score: 74/100",
+                "image": "../assets/photos/bhs_top3_madaum_tagum.jpg",
+                "autoConfetti": True,
+                "categoryTag": "🥉 3RD PLACE"
             },
             {
                 "id": 4,
+                "type": "podium_showcase",
+                "title": "TWO FINALISTS REMAINING",
+                "category": "REVEALING TOP 2...",
+                "categoryTag": "SHUFFLING TOP 2",
+                "shuffle": True,
+                "countdown": 5,
+                "autoAdvance": True,
+                "contenders": [
+                    {
+                        "name": "BHS — CAPUNGAGAN, KAPALONG",
+                        "subtitle": "Hon. Sergio A. Acquiatan",
+                        "image": "../assets/photos/bhs_top2_capungagan_kapalong.jpg"
+                    },
+                    {
+                        "name": "BHS — GUPITAN, KAPALONG",
+                        "subtitle": "Hon. Marco Antonio O. Pupa",
+                        "image": "../assets/photos/bhs_top1_gupitan_kapalong.jpg"
+                    },
+                    {
+                        "name": "BHS — MADAUM 1, TAGUM CITY",
+                        "subtitle": "Hon. Leo C. Uy",
+                        "image": "../assets/photos/bhs_top3_madaum_tagum.jpg",
+                        "faded": True,
+                        "justEliminated": True,
+                        "rankLabel": "🥉 3RD PLACE"
+                    }
+                ]
+            },
+            {
+                "id": 5,
+                "type": "awardee",
+                "title": "BHS — CAPUNGAGAN, KAPALONG",
+                "number": 5,
+                "category": "TOP 2 OUTSTANDING BARANGAY HEALTH STATION",
+                "subtitle": "Punong Barangay: Hon. Sergio A. Acquiatan · Overall Score: 76/100",
+                "image": "../assets/photos/bhs_top2_capungagan_kapalong.jpg",
+                "autoConfetti": True,
+                "categoryTag": "🥈 2ND PLACE"
+            },
+            {
+                "id": 6,
+                "type": "podium_showcase",
+                "title": "AND OUR GRAND CHAMPION IS...",
+                "category": "FINAL REVEAL",
+                "categoryTag": "CHAMPION REVEAL",
+                "countdown": 5,
+                "autoAdvance": True,
+                "contenders": [
+                    {
+                        "name": "BHS — CAPUNGAGAN, KAPALONG",
+                        "subtitle": "Hon. Sergio A. Acquiatan",
+                        "image": "../assets/photos/bhs_top2_capungagan_kapalong.jpg",
+                        "faded": True,
+                        "justEliminated": True,
+                        "rankLabel": "🥈 2ND PLACE"
+                    },
+                    {
+                        "name": "BHS — GUPITAN, KAPALONG",
+                        "subtitle": "Hon. Marco Antonio O. Pupa",
+                        "image": "../assets/photos/bhs_top1_gupitan_kapalong.jpg"
+                    },
+                    {
+                        "name": "BHS — MADAUM 1, TAGUM CITY",
+                        "subtitle": "Hon. Leo C. Uy",
+                        "image": "../assets/photos/bhs_top3_madaum_tagum.jpg",
+                        "faded": True,
+                        "rankLabel": "🥉 3RD PLACE"
+                    }
+                ]
+            },
+            {
+                "id": 7,
+                "type": "awardee",
+                "title": "BHS — GUPITAN, KAPALONG",
+                "number": 7,
+                "category": "TOP 1 OUTSTANDING BARANGAY HEALTH STATION",
+                "subtitle": "Punong Barangay: Hon. Marco Antonio O. Pupa · Overall Score: 79/100",
+                "image": "../assets/photos/bhs_top1_gupitan_kapalong.jpg",
+                "autoConfetti": "grand",
+                "categoryTag": "🥇 GRAND CHAMPION"
+            },
+            {
+                "id": 8,
                 "type": "closing",
                 "title": "CONGRATULATIONS TO OUR CHAMPION BARANGAYS!",
                 "subtitle": "DAVNOR TB SUMMIT 2026",
@@ -1917,19 +2053,71 @@ DECKS_CONFIG = [
             },
             {
                 "id": 1,
-                "type": "awardee",
-                "title": "MUNICIPAL HEALTH OFFICE OF STO. TOMAS",
-                "number": 1,
-                "category": "3RD PLACE — TOP TB PROVIDING HEALTH CENTER FACILITY",
-                "subtitle": "Municipality of Sto. Tomas · Overall Score: 63.00%",
-                "image": "../assets/photos/provider_top3_sto_tomas.jpg",
-                "categoryTag": "🥉 3RD PLACE · BRONZE"
+                "type": "podium_showcase",
+                "title": "TOP 3 PERFORMING TB PROVIDING FACILITIES",
+                "category": "THE TOP 3 FINALISTS",
+                "categoryTag": "TOP 3 FINALISTS",
+                "contenders": [
+                    {
+                        "name": "CITY HEALTH OFFICE OF TAGUM",
+                        "subtitle": "City of Tagum",
+                        "image": "../assets/photos/provider_top2_tagum.jpg"
+                    },
+                    {
+                        "name": "MUNICIPAL HEALTH OFFICE OF KAPALONG",
+                        "subtitle": "Municipality of Kapalong",
+                        "image": "../assets/photos/provider_top1_kapalong.png"
+                    },
+                    {
+                        "name": "MUNICIPAL HEALTH OFFICE OF STO. TOMAS",
+                        "subtitle": "Municipality of Sto. Tomas",
+                        "image": "../assets/photos/provider_top3_sto_tomas.jpg"
+                    }
+                ]
             },
             {
                 "id": 2,
+                "type": "podium_showcase",
+                "title": "REVEALING TOP 3...",
+                "category": "WHO IS OUR 3RD PLACE WINNER?",
+                "categoryTag": "SHUFFLING TOP 3",
+                "shuffle": True,
+                "countdown": 5,
+                "autoAdvance": True,
+                "contenders": [
+                    {
+                        "name": "CITY HEALTH OFFICE OF TAGUM",
+                        "subtitle": "City of Tagum",
+                        "image": "../assets/photos/provider_top2_tagum.jpg"
+                    },
+                    {
+                        "name": "MUNICIPAL HEALTH OFFICE OF KAPALONG",
+                        "subtitle": "Municipality of Kapalong",
+                        "image": "../assets/photos/provider_top1_kapalong.png"
+                    },
+                    {
+                        "name": "MUNICIPAL HEALTH OFFICE OF STO. TOMAS",
+                        "subtitle": "Municipality of Sto. Tomas",
+                        "image": "../assets/photos/provider_top3_sto_tomas.jpg"
+                    }
+                ]
+            },
+            {
+                "id": 3,
+                "type": "awardee",
+                "title": "MUNICIPAL HEALTH OFFICE OF STO. TOMAS",
+                "number": 3,
+                "category": "3RD PLACE — TOP TB PROVIDING HEALTH CENTER FACILITY",
+                "subtitle": "Municipality of Sto. Tomas · Overall Score: 63.00%",
+                "image": "../assets/photos/provider_top3_sto_tomas.jpg",
+                "autoConfetti": True,
+                "categoryTag": "🥉 3RD PLACE · BRONZE"
+            },
+            {
+                "id": 4,
                 "type": "awardee",
                 "title": "MHO STO. TOMAS — HEALTHCARE TEAM & VOLUNTEERS",
-                "number": 2,
+                "number": 4,
                 "category": "HEALTHCARE TEAM RECOGNITION",
                 "subtitle": "Municipality of Sto. Tomas · Bronze Podium Finalist",
                 "citations": [
@@ -1943,20 +2131,51 @@ DECKS_CONFIG = [
                 "categoryTag": "3RD PLACE TEAM"
             },
             {
-                "id": 3,
+                "id": 5,
+                "type": "podium_showcase",
+                "title": "TWO FINALISTS REMAINING",
+                "category": "REVEALING TOP 2...",
+                "categoryTag": "SHUFFLING TOP 2",
+                "shuffle": True,
+                "countdown": 5,
+                "autoAdvance": True,
+                "contenders": [
+                    {
+                        "name": "CITY HEALTH OFFICE OF TAGUM",
+                        "subtitle": "City of Tagum",
+                        "image": "../assets/photos/provider_top2_tagum.jpg"
+                    },
+                    {
+                        "name": "MUNICIPAL HEALTH OFFICE OF KAPALONG",
+                        "subtitle": "Municipality of Kapalong",
+                        "image": "../assets/photos/provider_top1_kapalong.png"
+                    },
+                    {
+                        "name": "MUNICIPAL HEALTH OFFICE OF STO. TOMAS",
+                        "subtitle": "Municipality of Sto. Tomas",
+                        "image": "../assets/photos/provider_top3_sto_tomas.jpg",
+                        "faded": True,
+                        "justEliminated": True,
+                        "rankLabel": "🥉 3RD PLACE"
+                    }
+                ]
+            },
+            {
+                "id": 6,
                 "type": "awardee",
                 "title": "CITY HEALTH OFFICE OF TAGUM",
-                "number": 3,
+                "number": 6,
                 "category": "2ND PLACE — TOP TB PROVIDING HEALTH CENTER FACILITY",
                 "subtitle": "City of Tagum · Overall Score: 66.28%",
                 "image": "../assets/photos/provider_top2_tagum.jpg",
+                "autoConfetti": True,
                 "categoryTag": "🥈 2ND PLACE · SILVER"
             },
             {
-                "id": 4,
+                "id": 7,
                 "type": "awardee",
                 "title": "CHO TAGUM — HEALTHCARE LEADERSHIP & TECHNICAL TEAM",
-                "number": 4,
+                "number": 7,
                 "category": "LEADERSHIP & TECHNICAL TEAM",
                 "subtitle": "City of Tagum · Silver Podium Finalist",
                 "citations": [
@@ -1971,10 +2190,10 @@ DECKS_CONFIG = [
                 "categoryTag": "2ND PLACE LEADERSHIP"
             },
             {
-                "id": 5,
+                "id": 8,
                 "type": "awardee",
                 "title": "CHO TAGUM — COMMUNITY HEALTH WORKERS & VOLUNTEERS",
-                "number": 5,
+                "number": 8,
                 "category": "FRONTLINE WORKFORCE RECOGNITION",
                 "subtitle": "City of Tagum · Frontline Community Health Workers",
                 "citations": [
@@ -1991,20 +2210,52 @@ DECKS_CONFIG = [
                 "categoryTag": "2ND PLACE CHWS"
             },
             {
-                "id": 6,
+                "id": 9,
+                "type": "podium_showcase",
+                "title": "AND OUR GRAND CHAMPION IS...",
+                "category": "FINAL REVEAL",
+                "categoryTag": "CHAMPION REVEAL",
+                "countdown": 5,
+                "autoAdvance": True,
+                "contenders": [
+                    {
+                        "name": "CITY HEALTH OFFICE OF TAGUM",
+                        "subtitle": "City of Tagum",
+                        "image": "../assets/photos/provider_top2_tagum.jpg",
+                        "faded": True,
+                        "justEliminated": True,
+                        "rankLabel": "🥈 2ND PLACE"
+                    },
+                    {
+                        "name": "MUNICIPAL HEALTH OFFICE OF KAPALONG",
+                        "subtitle": "Municipality of Kapalong",
+                        "image": "../assets/photos/provider_top1_kapalong.png"
+                    },
+                    {
+                        "name": "MUNICIPAL HEALTH OFFICE OF STO. TOMAS",
+                        "subtitle": "Municipality of Sto. Tomas",
+                        "image": "../assets/photos/provider_top3_sto_tomas.jpg",
+                        "faded": True,
+                        "rankLabel": "🥉 3RD PLACE"
+                    }
+                ]
+            },
+            {
+                "id": 10,
                 "type": "awardee",
                 "title": "MUNICIPAL HEALTH OFFICE OF KAPALONG",
-                "number": 6,
+                "number": 10,
                 "category": "1ST PLACE — TOP TB PROVIDING HEALTH CENTER FACILITY",
                 "subtitle": "Municipality of Kapalong · Overall Score: 80.19%",
                 "image": "../assets/photos/provider_top1_kapalong.png",
+                "autoConfetti": "grand",
                 "categoryTag": "🥇 1ST PLACE · GRAND CHAMPION"
             },
             {
-                "id": 7,
+                "id": 11,
                 "type": "awardee",
                 "title": "MHO KAPALONG — CHAMPION HEALTHCARE & FRONTLINE TEAM",
-                "number": 7,
+                "number": 11,
                 "category": "CHAMPION HEALTHCARE TEAM",
                 "subtitle": "Municipality of Kapalong · Grand Champion Team",
                 "citations": [
@@ -2021,7 +2272,7 @@ DECKS_CONFIG = [
                 "categoryTag": "1ST PLACE TEAM"
             },
             {
-                "id": 8,
+                "id": 12,
                 "type": "closing",
                 "title": "CONGRATULATIONS TO OUR PODIUM CHAMPIONS!",
                 "subtitle": "DAVNOR TB SUMMIT 2026",
@@ -2040,7 +2291,7 @@ def make_index_html(cfg):
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DAVNOR TB Summit 2026 — {cfg['title']}</title>
   <link rel="stylesheet" href="../../shared/css/floral-theme.css">
-  <link rel="stylesheet" href="../../shared/css/tb-gala-theme.css">
+  <link rel="stylesheet" href="../../shared/css/tb-gala-theme.css?v=20261130">
 </head>
 <body>
 
@@ -2143,7 +2394,7 @@ def make_index_html(cfg):
   </script>
   <script src="slides-data.js"></script>
   <script src="../../shared/js/cloud-sync.js"></script>
-  <script src="../../shared/js/presentation.js"></script>
+  <script src="../../shared/js/presentation.js?v=20261130"></script>
 </body>
 </html>
 """

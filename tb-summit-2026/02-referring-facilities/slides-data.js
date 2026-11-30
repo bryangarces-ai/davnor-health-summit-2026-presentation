@@ -16,7 +16,7 @@
     "title": "DAVAO DEL NORTE HOSPITAL — CARMEN ZONE",
     "number": 1,
     "category": "REFERRING HOSPITAL",
-    "subtitle": "Dr. Ruchille Arrocena · OIC-Chief of Hospital II",
+    "subtitle": "Carmen, Davao del Norte",
     "categoryTag": "REFERRING FACILITY"
   },
   {
@@ -25,7 +25,7 @@
     "title": "DAVAO DEL NORTE HOSPITAL — KAPALONG ZONE",
     "number": 2,
     "category": "REFERRING HOSPITAL",
-    "subtitle": "Dr. Jessie Belga · Chief of Hospital II",
+    "subtitle": "Kapalong, Davao del Norte",
     "categoryTag": "REFERRING FACILITY"
   },
   {
@@ -179,6 +179,7 @@
     "number": 19,
     "category": "DETENTION FACILITY",
     "subtitle": "PS Tristan C. Agag, RN · Provincial Rehabilitation Center",
+    "image": "../assets/photos/jail_davnor_prc.jpg",
     "categoryTag": "JAILS & CORRECTIONS"
   },
   {
@@ -223,6 +224,24 @@
   },
   {
     "id": 24,
+    "type": "awardee",
+    "title": "SHARIFF AMILOARI S. MANIBPEL, MD, FPCP",
+    "number": 24,
+    "category": "TB MANDATORY NOTIFICATION",
+    "subtitle": "Internal Medicine / Pulmonologist · Tagum City",
+    "categoryTag": "TB MANDATORY NOTIFICATION"
+  },
+  {
+    "id": 25,
+    "type": "awardee",
+    "title": "ERLYN D. LOPEZ, MD, FPCR, FPCCP",
+    "number": 25,
+    "category": "TB MANDATORY NOTIFICATION",
+    "subtitle": "Pulmonologist · Panabo City",
+    "categoryTag": "TB MANDATORY NOTIFICATION"
+  },
+  {
+    "id": 26,
     "type": "closing",
     "title": "SALUTE TO ALL REFERRING HOSPITALS & DETENTION FACILITIES",
     "subtitle": "DAVNOR TB SUMMIT 2026",

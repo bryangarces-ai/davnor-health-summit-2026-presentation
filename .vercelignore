@@ -1,0 +1,17 @@
+# Exclude raw/source asset dumps and office documents from Vercel deployments
+tb-summit-2026/assets/TB SUMMIT 2026/
+COMMUNITY HEALTH WORKERS 2026/
+*.pptx
+*.docx
+*.xlsx
+*.mp4
+*.m4v
+*.mov
+*.HEIC
+.superpowers/
+__pycache__/
+tests/
+tools/
+docs/
+cue_guide_dump.txt
+emcee_guide_dump.txt

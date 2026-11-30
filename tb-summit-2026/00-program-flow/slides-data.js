@@ -23,19 +23,121 @@
       "Distribution of Event Kits & ID Credentials",
       "Photo Opportunity at Red Carpet Media Wall",
       "Seating of LGU Delegations, Partner Facilities & VIPs"
-    ],
-    "citation": "Welcome to the Davao del Norte END TB Summit 2026! Please register and proceed to your assigned tables."
+    ]
   },
   {
     "id": 2,
     "type": "awardee",
-    "title": "PRE-PROGRAM PRESENTATION",
+    "title": "Davao del Norte Tuberculosis Prevention & Control Program",
     "number": 2,
-    "category": "AUDIO-VISUAL PRESENTATION",
-    "subtitle": "Davao del Norte Tuberculosis Prevention & Control Program",
     "categoryTag": "AVP SHOWCASE",
-    "video": "../assets/videos/led_wall_loop.mp4",
-    "citation": "A showcase of TB Program accomplishments, frontline milestones, and community healthcare initiatives across the province."
+    "slideshow": [
+      "../assets/slideshow/slide_001.jpg",
+      "../assets/slideshow/slide_002.jpg",
+      "../assets/slideshow/slide_003.jpg",
+      "../assets/slideshow/slide_004.jpg",
+      "../assets/slideshow/slide_005.jpg",
+      "../assets/slideshow/slide_006.jpg",
+      "../assets/slideshow/slide_007.jpg",
+      "../assets/slideshow/slide_008.jpg",
+      "../assets/slideshow/slide_009.jpg",
+      "../assets/slideshow/slide_010.jpg",
+      "../assets/slideshow/slide_011.jpg",
+      "../assets/slideshow/slide_012.jpg",
+      "../assets/slideshow/slide_013.jpg",
+      "../assets/slideshow/slide_014.jpg",
+      "../assets/slideshow/slide_015.jpg",
+      "../assets/slideshow/slide_016.jpg",
+      "../assets/slideshow/slide_017.jpg",
+      "../assets/slideshow/slide_018.jpg",
+      "../assets/slideshow/slide_019.jpg",
+      "../assets/slideshow/slide_020.jpg",
+      "../assets/slideshow/slide_021.jpg",
+      "../assets/slideshow/slide_022.jpg",
+      "../assets/slideshow/slide_023.jpg",
+      "../assets/slideshow/slide_024.jpg",
+      "../assets/slideshow/slide_025.jpg",
+      "../assets/slideshow/slide_026.jpg",
+      "../assets/slideshow/slide_027.jpg",
+      "../assets/slideshow/slide_028.jpg",
+      "../assets/slideshow/slide_029.jpg",
+      "../assets/slideshow/slide_030.jpg",
+      "../assets/slideshow/slide_031.jpg",
+      "../assets/slideshow/slide_032.jpg",
+      "../assets/slideshow/slide_033.jpg",
+      "../assets/slideshow/slide_034.jpg",
+      "../assets/slideshow/slide_035.jpg",
+      "../assets/slideshow/slide_036.jpg",
+      "../assets/slideshow/slide_037.jpg",
+      "../assets/slideshow/slide_038.jpg",
+      "../assets/slideshow/slide_039.jpg",
+      "../assets/slideshow/slide_040.jpg",
+      "../assets/slideshow/slide_041.jpg",
+      "../assets/slideshow/slide_042.jpg",
+      "../assets/slideshow/slide_043.jpg",
+      "../assets/slideshow/slide_044.jpg",
+      "../assets/slideshow/slide_045.jpg",
+      "../assets/slideshow/slide_046.jpg",
+      "../assets/slideshow/slide_047.jpg",
+      "../assets/slideshow/slide_048.jpg",
+      "../assets/slideshow/slide_049.jpg",
+      "../assets/slideshow/slide_050.jpg",
+      "../assets/slideshow/slide_051.jpg",
+      "../assets/slideshow/slide_052.jpg",
+      "../assets/slideshow/slide_053.jpg",
+      "../assets/slideshow/slide_054.jpg",
+      "../assets/slideshow/slide_055.jpg",
+      "../assets/slideshow/slide_056.jpg",
+      "../assets/slideshow/slide_057.jpg",
+      "../assets/slideshow/slide_058.jpg",
+      "../assets/slideshow/slide_059.jpg",
+      "../assets/slideshow/slide_060.jpg",
+      "../assets/slideshow/slide_061.jpg",
+      "../assets/slideshow/slide_062.jpg",
+      "../assets/slideshow/slide_063.jpg",
+      "../assets/slideshow/slide_064.jpg",
+      "../assets/slideshow/slide_065.jpg",
+      "../assets/slideshow/slide_066.jpg",
+      "../assets/slideshow/slide_067.jpg",
+      "../assets/slideshow/slide_068.jpg",
+      "../assets/slideshow/slide_069.jpg",
+      "../assets/slideshow/slide_070.jpg",
+      "../assets/slideshow/slide_071.jpg",
+      "../assets/slideshow/slide_072.jpg",
+      "../assets/slideshow/slide_073.jpg",
+      "../assets/slideshow/slide_074.jpg",
+      "../assets/slideshow/slide_075.jpg",
+      "../assets/slideshow/slide_076.jpg",
+      "../assets/slideshow/slide_077.jpg",
+      "../assets/slideshow/slide_078.jpg",
+      "../assets/slideshow/slide_079.jpg",
+      "../assets/slideshow/slide_080.jpg",
+      "../assets/slideshow/slide_081.jpg",
+      "../assets/slideshow/slide_082.jpg",
+      "../assets/slideshow/slide_083.jpg",
+      "../assets/slideshow/slide_084.jpg",
+      "../assets/slideshow/slide_085.jpg",
+      "../assets/slideshow/slide_086.jpg",
+      "../assets/slideshow/slide_087.jpg",
+      "../assets/slideshow/slide_088.jpg",
+      "../assets/slideshow/slide_089.jpg",
+      "../assets/slideshow/slide_090.jpg",
+      "../assets/slideshow/slide_091.jpg",
+      "../assets/slideshow/slide_092.jpg",
+      "../assets/slideshow/slide_093.jpg",
+      "../assets/slideshow/slide_094.jpg",
+      "../assets/slideshow/slide_095.jpg",
+      "../assets/slideshow/slide_096.jpg",
+      "../assets/slideshow/slide_097.jpg",
+      "../assets/slideshow/slide_098.jpg",
+      "../assets/slideshow/slide_099.jpg",
+      "../assets/slideshow/slide_100.jpg",
+      "../assets/slideshow/slide_101.jpg",
+      "../assets/slideshow/slide_102.jpg",
+      "../assets/slideshow/slide_103.jpg",
+      "../assets/slideshow/slide_104.jpg"
+    ],
+    "video": "../assets/videos/led_wall_loop.mp4"
   },
   {
     "id": 3,
@@ -44,8 +146,7 @@
     "number": 3,
     "category": "CALL TO ORDER",
     "subtitle": "Please be seated and prepare for the commencement of ceremonies",
-    "categoryTag": "CALL TO SETTLE",
-    "citation": "All delegates, participants, and distinguished guests are cordially requested to take their designated seats."
+    "categoryTag": "CALL TO SETTLE"
   },
   {
     "id": 4,
@@ -54,8 +155,7 @@
     "number": 4,
     "category": "OFFICIAL COMMENCEMENT",
     "subtitle": "“Together, We Can. One Province. One Mission. One Commitment: END TB.”",
-    "categoryTag": "OPENING SPIEL",
-    "citation": "Mabuhay at malugod na pagbati sa lahat ng ating mga katuwang sa pagtatapos ng Tuberkulosis sa Lalawigan ng Davao del Norte!"
+    "categoryTag": "OPENING SPIEL"
   },
   {
     "id": 5,
@@ -64,8 +164,7 @@
     "number": 5,
     "category": "ECUMENICAL INVOCATION & PRAYER",
     "subtitle": "NTP Nurse Coordinator · Municipality of Sto. Tomas, Davao del Norte",
-    "categoryTag": "INVOCATION",
-    "citation": "Let us bow our heads, open our hearts, and invite the guidance, wisdom, and blessings of the Almighty upon this momentous summit."
+    "categoryTag": "INVOCATION"
   },
   {
     "id": 6,
@@ -74,8 +173,7 @@
     "number": 6,
     "category": "PHILIPPINE NATIONAL ANTHEM",
     "subtitle": "Audio-Visual Presentation · Everyone is requested to rise",
-    "categoryTag": "NATIONAL ANTHEM",
-    "citation": "Bayang Magiliw, Perlas ng Silanganan... Ang mamatay nang dahil sa iyo."
+    "categoryTag": "NATIONAL ANTHEM"
   },
   {
     "id": 7,
@@ -84,8 +182,7 @@
     "number": 7,
     "category": "OPENING SALVO",
     "subtitle": "High-Energy Choreographed Performance",
-    "categoryTag": "DANCE SALVO",
-    "citation": "An energetic cultural performance opening our grand celebration of healthcare heroes in tuberculosis elimination."
+    "categoryTag": "DANCE SALVO"
   },
   {
     "id": 8,
@@ -117,11 +214,9 @@
     "title": "TB TEAM OF THE MUNICIPALITY OF ASUNCION",
     "number": 10,
     "category": "RED-CARPET ENTRANCE · LGU TEAM",
-    "subtitle": "Dr. John Batacan (MHO) · Dr. Justin Louie Ryan Yumang (TB Medical Coordinator)",
+    "notes": "Dr. John Batacan (MHO) · Dr. Justin Louie Ryan Yumang (TB Medical Coordinator)",
     "categoryTag": "MUNICIPALITY OF ASUNCION",
-    "image": "../../shared/assets/lgu-logos/asuncion.png",
-    "video": "../assets/videos/asuncion.mp4",
-    "isLogo": true
+    "video": "../assets/videos/asuncion.mp4"
   },
   {
     "id": 11,
@@ -129,11 +224,9 @@
     "title": "TB TEAM OF THE MUNICIPALITY OF NEW CORELLA",
     "number": 11,
     "category": "RED-CARPET ENTRANCE · LGU TEAM",
-    "subtitle": "Dr. Nancy O. Cacayorin (MHO) · Dr. Julius Cloyde Jala (TB Medical Coordinator)",
+    "notes": "Dr. Nancy O. Cacayorin (MHO) · Dr. Julius Cloyde Jala (TB Medical Coordinator)",
     "categoryTag": "MUNICIPALITY OF NEW CORELLA",
-    "image": "../../shared/assets/lgu-logos/new-corella.png",
-    "video": "../assets/videos/new_corella.m4v",
-    "isLogo": true
+    "video": "../assets/videos/new_corella.m4v"
   },
   {
     "id": 12,
@@ -141,11 +234,9 @@
     "title": "TB TEAM OF THE MUNICIPALITY OF TALAINGOD",
     "number": 12,
     "category": "RED-CARPET ENTRANCE · LGU TEAM",
-    "subtitle": "Dr. Ricar Apas (Municipal Health Officer / TB Medical Coordinator)",
+    "notes": "Dr. Ricar Apas (Municipal Health Officer / TB Medical Coordinator)",
     "categoryTag": "MUNICIPALITY OF TALAINGOD",
-    "image": "../../shared/assets/lgu-logos/talaingod.png",
-    "video": "../assets/videos/talaingod.m4v",
-    "isLogo": true
+    "video": "../assets/videos/talaingod.m4v"
   },
   {
     "id": 13,
@@ -153,11 +244,9 @@
     "title": "TB TEAM OF THE MUNICIPALITY OF BRAULIO E. DUJALI",
     "number": 13,
     "category": "RED-CARPET ENTRANCE · LGU TEAM",
-    "subtitle": "Dr. Cherry Demaala (MHO) · Partner Facility: Davao Penal Prison Infirmary (DAPECOL) Dr. Galileo Mascariña, Jr.",
+    "notes": "Dr. Cherry Demaala (MHO) · Partner Facility: Davao Penal Prison Infirmary (DAPECOL) Dr. Galileo Mascariña, Jr.",
     "categoryTag": "MUNICIPALITY OF B.E. DUJALI",
-    "image": "../../shared/assets/lgu-logos/dujali.png",
-    "video": "../assets/videos/b__e__dujali.m4v",
-    "isLogo": true
+    "video": "../assets/videos/b__e__dujali.m4v"
   },
   {
     "id": 14,
@@ -165,11 +254,9 @@
     "title": "TB TEAM OF THE MUNICIPALITY OF CARMEN",
     "number": 14,
     "category": "RED-CARPET ENTRANCE · LGU TEAM",
-    "subtitle": "Dr. Hannah Katrina Sevilla (MHO) · Dr. Thompson Uy (TB Consultant) · DDNH Carmen (Dr. Ruchille Arrocena) & Carmen Medical Clinic",
+    "notes": "Dr. Hannah Katrina Sevilla (MHO) · Dr. Thompson Uy (TB Consultant) · DDNH Carmen (Dr. Ruchille Arrocena) & Carmen Medical Clinic",
     "categoryTag": "MUNICIPALITY OF CARMEN",
-    "image": "../../shared/assets/lgu-logos/carmen.png",
-    "video": "../assets/videos/carmen.mp4",
-    "isLogo": true
+    "video": "../assets/videos/carmen.mp4"
   },
   {
     "id": 15,
@@ -177,11 +264,9 @@
     "title": "TB TEAM OF THE MUNICIPALITY OF KAPALONG",
     "number": 15,
     "category": "RED-CARPET ENTRANCE · LGU TEAM",
-    "subtitle": "Dr. Louelyn Exala (MHO) · DDNH Kapalong (Dr. Jessie Belga) & JA Alegre Medical Clinic",
+    "notes": "Dr. Louelyn Exala (MHO) · DDNH Kapalong (Dr. Jessie Belga) & JA Alegre Medical Clinic",
     "categoryTag": "MUNICIPALITY OF KAPALONG",
-    "image": "../../shared/assets/lgu-logos/kapalong.png",
-    "video": "../assets/videos/kapalong.mp4",
-    "isLogo": true
+    "video": "../assets/videos/kapalong.mp4"
   },
   {
     "id": 16,
@@ -189,11 +274,9 @@
     "title": "TB TEAM OF THE MUNICIPALITY OF SAWATA",
     "number": 16,
     "category": "RED-CARPET ENTRANCE · LGU TEAM",
-    "subtitle": "Dr. Mercy Asuncion Macasero (MHO) · Partner Facility: DRMC Ward Extension Infirmary",
+    "notes": "Dr. Mercy Asuncion Macasero (MHO) · Partner Facility: DRMC Ward Extension Infirmary",
     "categoryTag": "MUNICIPALITY OF SAWATA",
-    "image": "../../shared/assets/lgu-logos/sawata.png",
-    "video": "../assets/videos/sawata.m4v",
-    "isLogo": true
+    "video": "../assets/videos/sawata.m4v"
   },
   {
     "id": 17,
@@ -201,11 +284,9 @@
     "title": "TB TEAM OF THE MUNICIPALITY OF STO. TOMAS",
     "number": 17,
     "category": "RED-CARPET ENTRANCE · LGU TEAM",
-    "subtitle": "Dr. June P. Lim (MHO) · Bungabong-Sanico, Estela Medical & Pharmacy, Rivera Primary Care, Matutes, Metropolitan Polymedic",
+    "notes": "Dr. June P. Lim (MHO) · Bungabong-Sanico, Estela Medical & Pharmacy, Rivera Primary Care, Matutes, Metropolitan Polymedic",
     "categoryTag": "MUNICIPALITY OF STO. TOMAS",
-    "image": "../../shared/assets/lgu-logos/sto-tomas.png",
-    "video": "../assets/videos/sto__tomas.mp4",
-    "isLogo": true
+    "video": "../assets/videos/sto__tomas.mp4"
   },
   {
     "id": 18,
@@ -213,11 +294,9 @@
     "title": "TB TEAM OF THE ISLAND GARDEN CITY OF SAMAL",
     "number": 18,
     "category": "RED-CARPET ENTRANCE · LGU TEAM",
-    "subtitle": "Dr. Dennis Carlos D. Flores (CHO) · Dr. Yap, Dr. Llanos, Dr. Parreño, Dr. Llovers · DDNH Samal (Dr. Valera) & Samal City Jail",
+    "notes": "Dr. Dennis Carlos D. Flores (CHO) · Dr. Yap, Dr. Llanos, Dr. Parreño, Dr. Llovers · DDNH Samal (Dr. Valera) & Samal City Jail",
     "categoryTag": "ISLAND GARDEN CITY OF SAMAL",
-    "image": "../../shared/assets/lgu-logos/igacos.png",
-    "video": "../assets/videos/kaputian_video.mp4",
-    "isLogo": true
+    "video": "../assets/videos/kaputian_video.mp4"
   },
   {
     "id": 19,
@@ -225,11 +304,9 @@
     "title": "TB TEAM OF PANABO CITY",
     "number": 19,
     "category": "RED-CARPET ENTRANCE · LGU TEAM",
-    "subtitle": "Dr. Algae Rose S. Hechanova (CHO) · Dr. Ryan Jae A. Deocampo · Panabo Polymedic, Rivera Medical, Cainglet, Good Shepherd, TADECO Hospital, Panabo City Jail",
+    "notes": "Dr. Algae Rose S. Hechanova (CHO) · Dr. Ryan Jae A. Deocampo · Panabo Polymedic, Rivera Medical, Cainglet, Good Shepherd, TADECO Hospital, Panabo City Jail",
     "categoryTag": "CITY OF PANABO",
-    "image": "../../shared/assets/lgu-logos/panabo.png",
-    "video": "../assets/videos/panabo_city.mp4",
-    "isLogo": true
+    "video": "../assets/videos/panabo_city.mp4"
   },
   {
     "id": 20,
@@ -237,10 +314,9 @@
     "title": "TB TEAM OF TAGUM CITY",
     "number": 20,
     "category": "RED-CARPET ENTRANCE · LGU TEAM",
-    "subtitle": "Dr. Arnel D. Florendo (CHO) · Dr. Muhammad Hisham Mackno · DRMC, Tagum Doctors, Tagum Medical City, Aquino, Christ the King, MMG, Tagum Global, United Doctors, PTSI, Tagum City Jail, DavNor Provincial Jail",
+    "notes": "Dr. Arnel D. Florendo (CHO) · Dr. Muhammad Hisham Mackno · DRMC, Tagum Doctors, Tagum Medical City, Aquino, Christ the King, MMG, Tagum Global, United Doctors, PTSI, Tagum City Jail, DavNor Provincial Jail",
     "categoryTag": "CITY OF TAGUM",
-    "image": "../../shared/assets/lgu-logos/tagum.png",
-    "isLogo": true
+    "video": "../assets/videos/tagum_city.mp4"
   },
   {
     "id": 21,
@@ -249,8 +325,7 @@
     "number": 21,
     "category": "RECOGNITION OF DIGNITARIES",
     "subtitle": "Provincial Officials, DOH Leaders, Municipal Mayors, Health Officers, Hospital Directors & Partners",
-    "categoryTag": "ACKNOWLEDGMENT",
-    "citation": "A heartfelt welcome to all our honored guests and partners joining us today in solidarity for a TB-free Davao del Norte."
+    "categoryTag": "ACKNOWLEDGMENT"
   },
   {
     "id": 22,
@@ -259,8 +334,7 @@
     "number": 22,
     "category": "WELCOME REMARKS",
     "subtitle": "Provincial Health Officer II · Province of Davao del Norte",
-    "categoryTag": "WELCOME ADDRESS",
-    "citation": "Delivering the official Welcome Address to all participants, healthcare workers, and partners of the Davao del Norte END TB Summit 2026."
+    "categoryTag": "WELCOME ADDRESS"
   },
   {
     "id": 23,
@@ -270,8 +344,7 @@
     "category": "INSPIRATIONAL MESSAGE",
     "subtitle": "Provincial Governor & Provincial Vice-Governor · Province of Davao del Norte",
     "categoryTag": "PROVINCIAL LEADERSHIP",
-    "image": "../../shared/assets/speakers/edwin jubahib.png",
-    "citation": "Reaffirming the unwavering commitment, strategic leadership, and strong support of the Provincial Government of Davao del Norte in the elimination of Tuberculosis."
+    "image": "../../shared/assets/speakers/edwin jubahib.png"
   },
   {
     "id": 24,
@@ -281,8 +354,7 @@
     "category": "RATIONALE OF THE SUMMIT",
     "subtitle": "Provincial Health Officer I / Provincial NTP Medical Coordinator",
     "categoryTag": "RATIONALE",
-    "image": "../../shared/assets/speakers/JOSEPHINE THERESE P. PARREÑAS.png",
-    "citation": "Presenting the rationale, strategic direction, and significance of the Davao del Norte END TB Summit 2026."
+    "image": "../../shared/assets/speakers/JOSEPHINE THERESE P. PARREÑAS.png"
   },
   {
     "id": 25,
@@ -291,8 +363,7 @@
     "number": 25,
     "category": "MESSAGE OF SUPPORT",
     "subtitle": "Board Member District 1 · Chairperson – Committee on Health, Davao del Norte",
-    "categoryTag": "MESSAGE OF SUPPORT",
-    "citation": "Pledging the legislative support, resource allocation, and health advocacy of the Sangguniang Panlalawigan for provincial TB control programs."
+    "categoryTag": "MESSAGE OF SUPPORT"
   },
   {
     "id": 26,
@@ -301,8 +372,7 @@
     "number": 26,
     "category": "INTERMISSION NUMBER",
     "subtitle": "Celebratory Performance · Davao del Norte END TB Summit 2026",
-    "categoryTag": "INTERMISSION NUMBER",
-    "citation": "A captivating musical and dance performance celebrating the resilience, passion, and spirit of our TB health heroes."
+    "categoryTag": "INTERMISSION NUMBER"
   },
   {
     "id": 27,
@@ -312,7 +382,7 @@
     "category": "KEYNOTE MESSAGE",
     "subtitle": "OIC-Regional Director · DOH Davao Center for Health Development (DCHD XI)",
     "categoryTag": "KEYNOTE SPEAKER",
-    "citation": "“TB Investment for END TB Strategy Roadmap” — Driving regional commitment, resources, and innovation toward eliminating tuberculosis."
+    "citation": "TB Investment for END TB Strategy Roadmap"
   },
   {
     "id": 28,
@@ -321,8 +391,7 @@
     "number": 28,
     "category": "COMMITMENT CEREMONY",
     "subtitle": "Ms. Glomerlina A. Laag, RN · Provincial NTP Nurse Coordinator",
-    "categoryTag": "CALL TO ACTION",
-    "citation": "Leading the call to action, unity, and shared responsibility in the fight to END TB across our province."
+    "categoryTag": "CALL TO ACTION"
   },
   {
     "id": 29,
@@ -362,8 +431,7 @@
     "number": 31,
     "category": "CLOSING REMARKS",
     "subtitle": "Medical Technologist II · Provincial NTP Med Tech Coordinator",
-    "categoryTag": "CLOSING REMARKS",
-    "citation": "Expressing heartfelt appreciation to all partners, healthcare workers, and stakeholders for a magnificent summit."
+    "categoryTag": "CLOSING REMARKS"
   },
   {
     "id": 32,
@@ -372,15 +440,13 @@
     "number": 32,
     "category": "PHOTO OPPORTUNITY",
     "subtitle": "Davao del Norte END TB Summit 2026 · All Delegates and Partners",
-    "categoryTag": "COMMEMORATIVE PHOTO",
-    "citation": "Inviting all officials, guests, awardees, and health teams to the stage for the official commemorative photo."
+    "categoryTag": "COMMEMORATIVE PHOTO"
   },
   {
     "id": 33,
     "type": "closing",
     "title": "TOGETHER, WE CAN END TB!",
-    "subtitle": "ONE PROVINCE. ONE MISSION. ONE COMMITMENT: END TB.",
-    "citation": "Thank you for your tireless dedication, compassionate service, and unwavering partnership in building a healthier, TB-free Davao del Norte."
+    "subtitle": "ONE PROVINCE. ONE MISSION. ONE COMMITMENT: END TB."
   }
 ];
 

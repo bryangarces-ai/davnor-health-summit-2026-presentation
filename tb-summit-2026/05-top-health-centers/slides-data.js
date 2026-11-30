@@ -125,7 +125,6 @@
     "number": 13,
     "category": "TOP PERFORMING RAPID TB DIAGNOSTIC LABORATORY (RTDL) IN DAVAO DEL NORTE",
     "subtitle": "3,389 Presumptive TB Patients Tested in 2025 · High-Volume Diagnostic Hub",
-    "image": "../assets/photos/rtdl_top1_tagum.jpg",
     "categoryTag": "INDICATOR AWARD 13"
   },
   {

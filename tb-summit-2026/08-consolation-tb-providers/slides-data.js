@@ -13,29 +13,8 @@
   {
     "id": 1,
     "type": "awardee",
-    "title": "DISTINCTION AWARDEES (RANK 13TH TO 4TH)",
-    "number": 1,
-    "category": "TOP TB PROVIDING HEALTH CENTER FACILITIES",
-    "subtitle": "Official Overall Performance Scores",
-    "categoryTag": "DISTINCTION OVERVIEW",
-    "citations": [
-      "MUNICIPAL HEALTH OFFICE OF TALAINGOD — 29.48% (Rank 13)",
-      "DISTRICT HEALTH OFFICE OF KAPUTIAN, IGACOS — 32.69% (Rank 12)",
-      "DISTRICT HEALTH OFFICE OF BABAK, IGACOS — 34.77% (Rank 11)",
-      "MUNICIPAL HEALTH OFFICE OF BRAULIO E. DUJALI — 37.96% (Rank 10)",
-      "MUNICIPAL HEALTH OFFICE OF ASUNCION — 41.66% (Rank 9)",
-      "DISTRICT HEALTH OFFICE OF SAMAL, IGACOS — 41.79% (Rank 8)",
-      "MUNICIPAL HEALTH OFFICE OF NEW CORELLA — 47.74% (Rank 7)",
-      "MUNICIPAL HEALTH OFFICE OF SAWATA — 50.43% (Rank 6)",
-      "PANABO CITY HEALTH OFFICE — 57.33% (Rank 5)",
-      "MUNICIPAL HEALTH OFFICE OF CARMEN — 60.92% (Rank 4)"
-    ]
-  },
-  {
-    "id": 2,
-    "type": "awardee",
     "title": "MUNICIPAL HEALTH OFFICE OF TALAINGOD",
-    "number": 2,
+    "number": 1,
     "category": "RANK 13 · DISTINCTION AWARD",
     "subtitle": "Municipality of Talaingod · Overall Score: 29.48%",
     "citations": [
@@ -49,10 +28,10 @@
     "categoryTag": "13TH PLACE"
   },
   {
-    "id": 3,
+    "id": 2,
     "type": "awardee",
     "title": "DISTRICT HEALTH OFFICE OF KAPUTIAN",
-    "number": 3,
+    "number": 2,
     "category": "RANK 12 · DISTINCTION AWARD",
     "subtitle": "Island Garden City of Samal · Overall Score: 32.69%",
     "citations": [
@@ -67,10 +46,10 @@
     "categoryTag": "12TH PLACE"
   },
   {
-    "id": 4,
+    "id": 3,
     "type": "awardee",
     "title": "DISTRICT HEALTH OFFICE OF BABAK",
-    "number": 4,
+    "number": 3,
     "category": "RANK 11 · DISTINCTION AWARD",
     "subtitle": "Island Garden City of Samal · Overall Score: 34.77%",
     "citations": [
@@ -84,10 +63,10 @@
     "categoryTag": "11TH PLACE"
   },
   {
-    "id": 5,
+    "id": 4,
     "type": "awardee",
     "title": "MUNICIPAL HEALTH OFFICE OF BRAULIO E. DUJALI",
-    "number": 5,
+    "number": 4,
     "category": "RANK 10 · DISTINCTION AWARD",
     "subtitle": "Municipality of Braulio E. Dujali · Overall Score: 37.96%",
     "citations": [
@@ -101,10 +80,10 @@
     "categoryTag": "10TH PLACE"
   },
   {
-    "id": 6,
+    "id": 5,
     "type": "awardee",
     "title": "MUNICIPAL HEALTH OFFICE OF ASUNCION",
-    "number": 6,
+    "number": 5,
     "category": "RANK 9 · DISTINCTION AWARD",
     "subtitle": "Municipality of Asuncion · Overall Score: 41.66%",
     "citations": [
@@ -118,10 +97,10 @@
     "categoryTag": "9TH PLACE"
   },
   {
-    "id": 7,
+    "id": 6,
     "type": "awardee",
     "title": "DISTRICT HEALTH OFFICE OF SAMAL",
-    "number": 7,
+    "number": 6,
     "category": "RANK 8 · DISTINCTION AWARD",
     "subtitle": "Island Garden City of Samal · Overall Score: 41.79%",
     "citations": [
@@ -134,10 +113,10 @@
     "categoryTag": "8TH PLACE"
   },
   {
-    "id": 8,
+    "id": 7,
     "type": "awardee",
     "title": "MUNICIPAL HEALTH OFFICE OF NEW CORELLA",
-    "number": 8,
+    "number": 7,
     "category": "RANK 7 · DISTINCTION AWARD",
     "subtitle": "Municipality of New Corella · Overall Score: 47.74%",
     "citations": [
@@ -151,10 +130,10 @@
     "categoryTag": "7TH PLACE"
   },
   {
-    "id": 9,
+    "id": 8,
     "type": "awardee",
     "title": "MUNICIPAL HEALTH OFFICE OF SAWATA",
-    "number": 9,
+    "number": 8,
     "category": "RANK 6 · DISTINCTION AWARD",
     "subtitle": "Municipality of Sawata · Overall Score: 50.43%",
     "citations": [
@@ -168,10 +147,10 @@
     "categoryTag": "6TH PLACE"
   },
   {
-    "id": 10,
+    "id": 9,
     "type": "awardee",
     "title": "CITY HEALTH OFFICE OF PANABO",
-    "number": 10,
+    "number": 9,
     "category": "RANK 5 · DISTINCTION AWARD",
     "subtitle": "City of Panabo · Overall Score: 57.33%",
     "citations": [
@@ -185,10 +164,10 @@
     "categoryTag": "5TH PLACE"
   },
   {
-    "id": 11,
+    "id": 10,
     "type": "awardee",
     "title": "MUNICIPAL HEALTH OFFICE OF CARMEN",
-    "number": 11,
+    "number": 10,
     "category": "RANK 4 · DISTINCTION AWARD",
     "subtitle": "Municipality of Carmen · Overall Score: 60.92%",
     "citations": [
@@ -202,7 +181,7 @@
     "categoryTag": "4TH PLACE"
   },
   {
-    "id": 12,
+    "id": 11,
     "type": "closing",
     "title": "SALUTE TO ALL DISTINCTION TB PROVIDING FACILITIES",
     "subtitle": "DAVNOR TB SUMMIT 2026",

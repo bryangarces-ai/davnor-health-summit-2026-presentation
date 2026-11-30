@@ -32,17 +32,17 @@ def test_tb_summit_suite():
     # 3. Verify Decks
     expected_decks = [
         ("00-program-flow", 34),
-        ("01-special-awards", 20),
-        ("02-referring-facilities", 25),
+        ("01-special-awards", 18),
+        ("02-referring-facilities", 27),
         ("03-individual-awards", 24),
         ("04-tb-providers", 11),
         ("05-top-health-centers", 16),
-        ("06-top-bhw-10-4", 10),
-        ("07-top-barangay-10-4", 10),
-        ("08-consolation-tb-providers", 13),
-        ("09-top-bhw-3-1", 5),
-        ("10-top-barangay-3-1", 5),
-        ("11-top-tb-providers-3-1", 9)
+        ("06-top-bhw-10-4", 9),
+        ("07-top-barangay-10-4", 9),
+        ("08-consolation-tb-providers", 12),
+        ("09-top-bhw-3-1", 9),
+        ("10-top-barangay-3-1", 9),
+        ("11-top-tb-providers-3-1", 13)
     ]
 
     total_slides = 0
@@ -114,6 +114,27 @@ def test_tb_summit_suite():
         errors.append("Deck 00 missing Pledge of Commitment or Style Spotlight Awards")
     else:
         print("PASS: Deck 00 contains Pledge of Commitment and Style Spotlight Awards.")
+    if '"slideshow":' not in d00_text or "../assets/slideshow/" not in d00_text:
+        errors.append("Deck 00 missing Pre-Program activity photo slideshow")
+    else:
+        print("PASS: Deck 00 contains Pre-Program activity photo slideshow.")
+
+    # Deck 02 & 04 jail photo checks
+    d02_js = os.path.join(TB_DIR, '02-referring-facilities', 'slides-data.js')
+    with open(d02_js, 'r', encoding='utf-8') as f:
+        d02_text = f.read()
+    d04_js = os.path.join(TB_DIR, '04-tb-providers', 'slides-data.js')
+    with open(d04_js, 'r', encoding='utf-8') as f:
+        d04_text = f.read()
+    for fname, deck_text, label in [
+        ('jail_davnor_prc.jpg', d02_text, 'Deck 02 DavNor PRC'),
+        ('jail_dapecol.jpg', d04_text, 'Deck 04 DAPECOL Infirmary'),
+    ]:
+        fpath = os.path.join(TB_DIR, 'assets', 'photos', fname)
+        if not os.path.exists(fpath) or fname not in deck_text:
+            errors.append(f"Missing photo or reference for {label}: {fname}")
+        else:
+            print(f"PASS: {label} photo verified ({fname}).")
 
     # Deck 05 checks
     d05_js = os.path.join(TB_DIR, '05-top-health-centers', 'slides-data.js')

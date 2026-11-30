@@ -44,6 +44,7 @@
     "number": 4,
     "category": "DOTS PROVIDING FACILITY",
     "subtitle": "DAPECOL · B.E. Dujali / Panabo City",
+    "image": "../assets/photos/jail_dapecol.jpg",
     "categoryTag": "TB PROVIDING FACILITY"
   },
   {

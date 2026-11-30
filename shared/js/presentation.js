@@ -335,7 +335,7 @@
     if (!findLguLogo(title)) return false;
 
     // Disqualify if title indicates a person, committee, facility, or compound entry
-    var nonLguKeywords = ['DR.', 'HON.', 'RN', 'MD', 'RND', 'MPH', 'LPT', 'MMPA', 'TEAM', 'HOSPITAL', 'CHORALE', 'ENSEMBLE', 'BARANGAY', 'BNS', 'CONTENDERS:', 'OFFICIAL CONTENDERS', 'CONGRATULATIONS'];
+    var nonLguKeywords = ['DR.', 'HON.', 'RN', 'MD', 'RND', 'MPH', 'LPT', 'MMPA', 'TEAM', 'HOSPITAL', 'MEDICAL CENTER', 'MEDICAL CITY', 'CLINIC', 'INFIRMARY', 'PRIMARY CARE', 'SOCIETY', 'POLYMEDICA', 'REHABILITATION', 'JAIL', 'PRISON', 'BHS', 'CHORALE', 'ENSEMBLE', 'BARANGAY', 'BNS', 'CONTENDERS:', 'OFFICIAL CONTENDERS', 'CONGRATULATIONS'];
     for (var i = 0; i < nonLguKeywords.length; i++) {
       if (title.indexOf(nonLguKeywords[i]) !== -1) return false;
     }
@@ -389,7 +389,18 @@
     }
   };
 
+  var activeSlideshowTimer = null;
+  var activeCountdownTimer = null;
+
   function renderCurrentSlide() {
+    if (activeSlideshowTimer) {
+      clearInterval(activeSlideshowTimer);
+      activeSlideshowTimer = null;
+    }
+    if (activeCountdownTimer) {
+      clearInterval(activeCountdownTimer);
+      activeCountdownTimer = null;
+    }
     var viewport = document.getElementById('slideViewport');
     if (!viewport || !slides[currentIndex]) return;
 
@@ -519,6 +530,41 @@
         '    </div>',
         '    <div class="scorecard-image-box">',
         '      <img src="' + escapeHtml(s.image || '') + '" alt="' + escapeHtml(s.title) + '" class="scorecard-full-img" />',
+        '    </div>',
+        '  </div>',
+        '</div>'
+      ].join('');
+    } else if (s.type === 'podium_showcase') {
+      var contendersHtml = (s.contenders || []).map(function (c) {
+        var cardCls = 'podium-contender-card' +
+                      (c.justEliminated ? ' podium-contender-card--eliminating' : (c.faded ? ' podium-contender-card--faded' : ''));
+        return [
+          '<div class="' + cardCls + '">',
+          '  <div class="podium-contender-photo-wrap">',
+          '    <img src="' + escapeHtml(c.image || '') + '" alt="' + escapeHtml(c.name || '') + '" class="podium-contender-img" />',
+          c.rankLabel ? '    <span class="podium-contender-badge">' + escapeHtml(c.rankLabel) + '</span>' : '',
+          '  </div>',
+          c.name ? '  <div class="podium-contender-name">' + escapeHtml(c.name) + '</div>' : '',
+          c.subtitle ? '  <div class="podium-contender-sub">' + escapeHtml(c.subtitle) + '</div>' : '',
+          '</div>'
+        ].join('');
+      }).join('');
+
+      var gridCls = 'podium-contenders-grid' + (s.shuffle ? ' podium-contenders-grid--shuffle' : '');
+      var countdownHtml = s.countdown ? '<div id="podiumCountdown" class="podium-countdown">' + s.countdown + '</div>' : '';
+      html = [
+        '<div class="slide active">',
+        '  <div class="award-card award-card--podium-showcase">',
+        logosHtml,
+        s.category ? '    <div class="awardee-category-tag">' + escapeHtml(s.category) + '</div>' : '',
+        '    <h1 class="awardee-name">' + escapeHtml(s.title) + '</h1>',
+        s.subtitle ? '    <div class="awardee-subtitle">' + escapeHtml(s.subtitle) + '</div>' : '',
+        '    <div class="ceremonial-divider">',
+        '      <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>',
+        '    </div>',
+        countdownHtml,
+        '    <div class="' + gridCls + '">',
+        contendersHtml,
         '    </div>',
         '  </div>',
         '</div>'
@@ -753,22 +799,33 @@
       var isNestedDeck = (typeof window !== 'undefined' && window.location && typeof window.location.pathname === 'string' && (window.location.pathname.indexOf('/tb-summit-2026/') !== -1 || window.location.pathname.indexOf('/nutrition-congress-2026/') !== -1 || window.location.pathname.indexOf('/community-health-workers-2026/') !== -1));
       var depthPrefix = isNestedDeck ? '../../' : '../';
 
-      if (!displayImage && isLguOnly && logoInfo) {
+      if (!displayImage && !s.video && !(s.slideshow && s.slideshow.length) && isLguOnly && logoInfo) {
         displayImage = depthPrefix + 'shared/assets/lgu-logos/' + logoInfo.png;
       }
 
-      var isLogo = s.isLogo || (displayImage && (displayImage.indexOf('lgu-logos') !== -1 || displayImage.indexOf('LGU Logo') !== -1)) || isLguOnly;
+      var isLogo = s.isLogo || (displayImage && (displayImage.indexOf('lgu-logos') !== -1 || displayImage.indexOf('LGU Logo') !== -1)) || (!s.image && isLguOnly && !s.video);
 
       var hasPills = hasExplicitCitations ? (citationsList.length > 0) : (citationsList.length >= 2);
       var isMany = citationsList.length >= 4;
+      var hasSlideshow = s.slideshow && s.slideshow.length > 0;
+      var hasLargeVideo = !hasSlideshow && s.video && !displayImage;
       var cardClass = 'award-card' + 
                       (displayImage ? (isLogo ? ' award-card--with-photo award-card--with-logo' : ' award-card--with-photo') : '') + 
+                      (hasSlideshow ? ' award-card--slideshow' : '') +
+                      (hasLargeVideo ? ' award-card--video' : '') +
                       (isMany ? ' award-card--multi-awards' : (hasPills ? ' award-card--few-awards' : ''));
       var gridClass = 'citations-grid ' + (isMany ? 'citations-grid--2col' : 'citations-grid--1col');
       var categoryTag = s.category ? '<div class="awardee-category-tag">' + escapeHtml(s.category) + '</div>' : '';
 
       var videoHtml = '';
-      if (s.video) {
+      if (s.slideshow && s.slideshow.length > 0) {
+        videoHtml = [
+          '<div class="awardee-slideshow-frame">',
+          '  <img id="awardeeSlideshowImg" src="' + escapeHtml(s.slideshow[0]) + '" alt="' + escapeHtml(s.title || 'Slideshow') + '" class="awardee-slideshow-img" />',
+          '  <div id="awardeeSlideshowCounter" class="awardee-slideshow-counter">1 / ' + s.slideshow.length + '</div>',
+          '</div>'
+        ].join('');
+      } else if (s.video) {
         videoHtml = [
           '<div class="awardee-video-frame">',
           '  <video src="' + escapeHtml(s.video) + '" class="awardee-video-player" controls autoplay loop muted playsinline></video>',
@@ -864,6 +921,64 @@
     }
 
     viewport.innerHTML = html;
+
+    if (s.autoConfetti) {
+      triggerConfetti();
+      if (s.autoConfetti === 'grand') {
+        setTimeout(triggerConfetti, 550);
+      }
+    }
+
+    if (s.countdown && s.countdown > 0) {
+      (function (startVal, shouldAdvance) {
+        var remaining = startVal;
+        var el = document.getElementById('podiumCountdown');
+        if (!el) return;
+        activeCountdownTimer = setInterval(function () {
+          remaining -= 1;
+          if (!document.body.contains(el)) {
+            clearInterval(activeCountdownTimer);
+            activeCountdownTimer = null;
+            return;
+          }
+          if (remaining > 0) {
+            el.textContent = remaining;
+            el.classList.remove('podium-countdown--beat');
+            void el.offsetWidth;
+            el.classList.add('podium-countdown--beat');
+          } else {
+            el.textContent = 'REVEAL!';
+            el.classList.add('podium-countdown--done');
+            clearInterval(activeCountdownTimer);
+            activeCountdownTimer = null;
+            if (shouldAdvance) {
+              setTimeout(function () {
+                goToSlide(currentIndex + 1);
+              }, 350);
+            }
+          }
+        }, 1000);
+      })(s.countdown, !!s.autoAdvance);
+    }
+
+    if (s.slideshow && s.slideshow.length > 1) {
+      (function (photos) {
+        var idx = 0;
+        var imgEl = document.getElementById('awardeeSlideshowImg');
+        var counterEl = document.getElementById('awardeeSlideshowCounter');
+        if (!imgEl) return;
+        activeSlideshowTimer = setInterval(function () {
+          idx = (idx + 1) % photos.length;
+          imgEl.style.opacity = '0.15';
+          setTimeout(function () {
+            if (!document.body.contains(imgEl)) return;
+            imgEl.src = photos[idx];
+            if (counterEl) counterEl.textContent = (idx + 1) + ' / ' + photos.length;
+            imgEl.style.opacity = '1';
+          }, 220);
+        }, 4000);
+      })(s.slideshow);
+    }
   }
 
   function updateControls() {

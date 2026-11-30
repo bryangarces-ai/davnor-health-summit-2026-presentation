@@ -133,7 +133,6 @@
     "title": "JENRY KEN VINCENT I. MIBATO, RMT, MSMT, MLS(ASCPI)cm",
     "number": 14,
     "category": "GENEXPERT TECHNICIAN",
-    "subtitle": "Tagum City RTDL",
     "categoryTag": "GENEXPERT TECH"
   },
   {
@@ -142,7 +141,6 @@
     "title": "CRISTINA TIARA A. FERNANDEZ, RMT",
     "number": 15,
     "category": "GENEXPERT TECHNICIAN",
-    "subtitle": "Tagum City RTDL",
     "categoryTag": "GENEXPERT TECH"
   },
   {
@@ -151,7 +149,6 @@
     "title": "LEONA S. OLILA, RMT",
     "number": 16,
     "category": "GENEXPERT TECHNICIAN",
-    "subtitle": "Tagum City RTDL",
     "categoryTag": "GENEXPERT TECH"
   },
   {
@@ -160,7 +157,6 @@
     "title": "NADINE GEMMA S. EUSTAQUIO, RMT",
     "number": 17,
     "category": "GENEXPERT TECHNICIAN",
-    "subtitle": "Panabo City RTDL",
     "categoryTag": "GENEXPERT TECH"
   },
   {
@@ -169,7 +165,6 @@
     "title": "ALLEN GLENN B. SORIANO, RMT",
     "number": 18,
     "category": "GENEXPERT TECHNICIAN",
-    "subtitle": "Panabo City RTDL",
     "categoryTag": "GENEXPERT TECH"
   },
   {
@@ -178,7 +173,6 @@
     "title": "CHRISTINE DENNISE P. OLAYAN, RMT",
     "number": 19,
     "category": "GENEXPERT TECHNICIAN",
-    "subtitle": "Talaingod RTDL",
     "categoryTag": "GENEXPERT TECH"
   },
   {
@@ -187,7 +181,6 @@
     "title": "SHARON ROSE B. LACORDA, RMT",
     "number": 20,
     "category": "GENEXPERT TECHNICIAN",
-    "subtitle": "Braulio E. Dujali RTDL",
     "categoryTag": "GENEXPERT TECH"
   },
   {
@@ -196,7 +189,6 @@
     "title": "ANNALOU O. OLANDRIA, RMT",
     "number": 21,
     "category": "GENEXPERT TECHNICIAN",
-    "subtitle": "Sto. Tomas RTDL",
     "categoryTag": "GENEXPERT TECH"
   },
   {
@@ -205,7 +197,6 @@
     "title": "JENNIFER R. BRECIO, RMT",
     "number": 22,
     "category": "GENEXPERT TECHNICIAN",
-    "subtitle": "Carmen RTDL",
     "categoryTag": "GENEXPERT TECH"
   },
   {
