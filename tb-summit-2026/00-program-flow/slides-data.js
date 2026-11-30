@@ -296,7 +296,7 @@
     "category": "RED-CARPET ENTRANCE · LGU TEAM",
     "notes": "Dr. Dennis Carlos D. Flores (CHO) · Dr. Yap, Dr. Llanos, Dr. Parreño, Dr. Llovers · DDNH Samal (Dr. Valera) & Samal City Jail",
     "categoryTag": "ISLAND GARDEN CITY OF SAMAL",
-    "video": "../assets/videos/kaputian_video.mp4"
+    "video": "../assets/videos/samal.mp4"
   },
   {
     "id": 19,
