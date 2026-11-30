@@ -569,6 +569,29 @@
         '  </div>',
         '</div>'
       ].join('');
+    } else if (s.type === 'pledge') {
+      var paragraphsHtml = (s.paragraphs || []).map(function (p) {
+        var isSlogan = p.indexOf('ONE PROVINCE') !== -1 || p === 'TOGETHER, WE CAN.' || p === 'SO HELP US GOD.';
+        var cls = 'pledge-paragraph' + (isSlogan ? ' pledge-paragraph--highlight' : '');
+        return '<p class="' + cls + '">' + escapeHtml(p) + '</p>';
+      }).join('');
+
+      html = [
+        '<div class="slide active">',
+        '  <div class="award-card award-card--pledge">',
+        logosHtml,
+        s.category ? '    <div class="awardee-category-tag">' + escapeHtml(s.category) + '</div>' : '',
+        '    <h1 class="awardee-name">' + escapeHtml(s.title) + '</h1>',
+        s.subtitle ? '    <div class="awardee-subtitle">' + escapeHtml(s.subtitle) + '</div>' : '',
+        '    <div class="ceremonial-divider">',
+        '      <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>',
+        '    </div>',
+        '    <div id="pledgeScrollBox" class="pledge-scroll-box" tabindex="0">',
+        paragraphsHtml,
+        '    </div>',
+        '  </div>',
+        '</div>'
+      ].join('');
     } else if (s.type === 'scorecard') {
       var bodyHtml = '';
       if (s.programs && s.totals) {
@@ -813,6 +836,7 @@
                       (displayImage ? (isLogo ? ' award-card--with-photo award-card--with-logo' : ' award-card--with-photo') : '') + 
                       (hasSlideshow ? ' award-card--slideshow' : '') +
                       (hasLargeVideo ? ' award-card--video' : '') +
+                      (s.largeTitle ? ' award-card--hero-title' : '') +
                       (isMany ? ' award-card--multi-awards' : (hasPills ? ' award-card--few-awards' : ''));
       var gridClass = 'citations-grid ' + (isMany ? 'citations-grid--2col' : 'citations-grid--1col');
       var categoryTag = s.category ? '<div class="awardee-category-tag">' + escapeHtml(s.category) + '</div>' : '';
