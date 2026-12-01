@@ -335,7 +335,7 @@
     if (!findLguLogo(title)) return false;
 
     // Disqualify if title indicates a person, committee, facility, or compound entry
-    var nonLguKeywords = ['DR.', 'HON.', 'RN', 'MD', 'RND', 'MPH', 'LPT', 'MMPA', 'TEAM', 'HOSPITAL', 'MEDICAL CENTER', 'MEDICAL CITY', 'CLINIC', 'INFIRMARY', 'PRIMARY CARE', 'SOCIETY', 'POLYMEDICA', 'REHABILITATION', 'JAIL', 'PRISON', 'BHS', 'CHORALE', 'ENSEMBLE', 'BARANGAY', 'BNS', 'CONTENDERS:', 'OFFICIAL CONTENDERS', 'CONGRATULATIONS'];
+    var nonLguKeywords = ['DR.', 'HON.', 'RN', 'MD', 'RND', 'MPH', 'LPT', 'MMPA', 'TEAM', 'HOSPITAL', 'MEDICAL CENTER', 'MEDICAL CITY', 'CLINIC', 'INFIRMARY', 'PRIMARY CARE', 'SOCIETY', 'POLYMEDIC', 'REHABILITATION', 'JAIL', 'PRISON', 'BHS', 'CHORALE', 'ENSEMBLE', 'BARANGAY', 'BNS', 'CONTENDERS:', 'OFFICIAL CONTENDERS', 'CONGRATULATIONS'];
     for (var i = 0; i < nonLguKeywords.length; i++) {
       if (title.indexOf(nonLguKeywords[i]) !== -1) return false;
     }
@@ -419,7 +419,7 @@
         '    <div class="ceremonial-divider">',
         '      <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>',
         '    </div>',
-        '    <p class="title-citation">"' + escapeHtml(s.citation || '') + '"</p>',
+        s.citation ? '    <p class="title-citation">' + escapeHtml(s.citation) + '</p>' : '',
         '  </div>',
         '</div>'
       ].join('');
@@ -433,7 +433,7 @@
         '    <div class="ceremonial-divider">',
         '      <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>',
         '    </div>',
-        '    <p class="closing-citation">"' + escapeHtml(s.citation || '') + '"</p>',
+        s.citation ? '    <p class="closing-citation">' + escapeHtml(s.citation) + '</p>' : '',
         '  </div>',
         '</div>'
       ].join('');
@@ -500,7 +500,7 @@
         ].join('');
       }
 
-      var citationQuoteHtml = s.citation ? '<p class="title-citation" style="margin-top: clamp(0.5rem, 1vh, 1rem); max-width: 960px; margin-left: auto; margin-right: auto;">"' + escapeHtml(s.citation) + '"</p>' : '';
+      var citationQuoteHtml = s.citation ? '<p class="title-citation" style="margin-top: clamp(0.5rem, 1vh, 1rem); max-width: 960px; margin-left: auto; margin-right: auto;">' + escapeHtml(s.citation) + '</p>' : '';
 
       html = [
         '<div class="slide active">',
@@ -907,8 +907,20 @@
         ].join('');
       }
 
-      var citationHtml = s.citation ? '<p class="title-citation" style="margin-top: clamp(0.6rem, 1.2vh, 1.2rem);">"' + escapeHtml(s.citation) + '"</p>' : '';
-      var repHtml = s.representedBy ? '<div class="awardee-represented">' + escapeHtml(s.representedBy) + '</div>' : '';
+      var citationHtml = s.citation ? '<p class="title-citation" style="margin-top: clamp(0.6rem, 1.2vh, 1.2rem);">' + escapeHtml(s.citation) + '</p>' : '';
+      var repHtml = '';
+      if (s.representedBy) {
+        var repLines = String(s.representedBy).split('\n');
+        if (repLines.length >= 2 && repLines[0].toLowerCase().indexOf('represented by') !== -1) {
+          repHtml = '<div class="awardee-represented">' +
+            '<span class="awardee-represented-label">' + escapeHtml(repLines[0]) + '</span>' +
+            '<span class="awardee-represented-name">' + escapeHtml(repLines[1]) + '</span>' +
+            (repLines.length > 2 ? '<span class="awardee-represented-role">' + escapeHtml(repLines.slice(2).join('\n')) + '</span>' : '') +
+            '</div>';
+        } else {
+          repHtml = '<div class="awardee-represented">' + escapeHtml(s.representedBy) + '</div>';
+        }
+      }
 
       var nameCls = 'awardee-name' + (s.singleLine ? ' awardee-name--single-line' : '');
       var titleInnerHtml = escapeHtml(s.title);
@@ -918,7 +930,7 @@
       }
       var titleSubHtml = s.titleSub ? '<div class="awardee-title-sub">' + escapeHtml(s.titleSub) + '</div>' : '';
 
-      var isSpeakerCard = displayImage && !isLogo;
+      var isSpeakerCard = displayImage && !isLogo && !s.photoAfterTitle;
       if (isSpeakerCard) {
         html = [
           '<div class="slide active">',
@@ -966,11 +978,13 @@
 
     viewport.innerHTML = html;
 
-    // Auto-shrink single-line names if they exceed 90% of the viewport width
+    // Auto-shrink single-line names so they fit cleanly inside the card & between the curtains without clipping
     var singleLineEls = viewport.querySelectorAll('.awardee-name--single-line, .awardee-line-nowrap');
     for (var si = 0; si < singleLineEls.length; si++) {
       var el = singleLineEls[si];
-      var maxW = window.innerWidth * 0.90;
+      var cardEl = el.closest ? el.closest('.award-card') : el.parentElement;
+      var cardInnerW = cardEl ? (cardEl.clientWidth - 48) : (window.innerWidth * 0.68);
+      var maxW = Math.min(cardInnerW, window.innerWidth * 0.68);
       var fs = parseFloat(window.getComputedStyle(el).fontSize);
       while (el.scrollWidth > maxW && fs > 14) {
         fs -= 1;

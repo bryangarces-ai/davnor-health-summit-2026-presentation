@@ -70,6 +70,7 @@
     "category": "3RD PLACE",
     "subtitle": "Overall Score: 63.00%",
     "image": "../assets/photos/provider_top3_sto_tomas.jpg",
+    "photoAfterTitle": true,
     "autoConfetti": true,
     "categoryTag": "🥉 3RD PLACE · BRONZE"
   },
@@ -81,6 +82,7 @@
     "highlightAward": true,
     "noLogo": true,
     "category": "3RD PLACE\nTOP PERFORMING TB PROVIDING HEALTH CENTER FACILITY",
+    "subtitle": "Overall Score: 63.00%",
     "categoryTag": "🥉 3RD PLACE · PHOTO OP"
   },
   {
@@ -122,6 +124,7 @@
     "category": "2ND PLACE",
     "subtitle": "Overall Score: 66.28%",
     "image": "../assets/photos/provider_top2_tagum.jpg",
+    "photoAfterTitle": true,
     "autoConfetti": true,
     "categoryTag": "🥈 2ND PLACE · SILVER"
   },
@@ -133,6 +136,7 @@
     "highlightAward": true,
     "noLogo": true,
     "category": "2ND PLACE\nTOP PERFORMING TB PROVIDING HEALTH CENTER FACILITY",
+    "subtitle": "Overall Score: 66.28%",
     "categoryTag": "🥈 2ND PLACE · PHOTO OP"
   },
   {
@@ -175,6 +179,7 @@
     "category": "1ST PLACE",
     "subtitle": "Overall Score: 80.19%",
     "image": "../assets/photos/provider_top1_kapalong.png",
+    "photoAfterTitle": true,
     "autoConfetti": "grand",
     "categoryTag": "🥇 1ST PLACE · GRAND CHAMPION"
   },
@@ -192,9 +197,8 @@
   {
     "id": 11,
     "type": "closing",
-    "title": "CONGRATULATIONS TO OUR PODIUM CHAMPIONS!",
-    "subtitle": "DAVNOR TB SUMMIT 2026",
-    "citation": "In salute to Sto. Tomas, Tagum City, and Kapalong for their extraordinary leadership, dedication, and clinical excellence in eliminating Tuberculosis."
+    "title": "CONGRATULATIONS TO OUR AWARDEES!",
+    "subtitle": "DAVNOR TB SUMMIT 2026"
   }
 ];
 

@@ -333,7 +333,7 @@
     "number": 23,
     "category": "KEYNOTE MESSAGE",
     "subtitle": "OIC-Regional Director\nDOH Davao Center for Health Development (DCHD XI)",
-    "representedBy": "Represented by Vergel Jay T. Bautista, MD, MPM\nProvincial Health Team Leader",
+    "representedBy": "Represented by:\nVergel Jay T. Bautista, MD, MPM\nProvincial Health Team Leader",
     "categoryTag": "KEYNOTE SPEAKER"
   },
   {

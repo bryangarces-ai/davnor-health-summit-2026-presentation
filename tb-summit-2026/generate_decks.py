@@ -252,7 +252,7 @@ DECKS_CONFIG = [
                 "number": 23,
                 "category": "KEYNOTE MESSAGE",
                 "subtitle": "OIC-Regional Director\nDOH Davao Center for Health Development (DCHD XI)",
-                "representedBy": "Represented by Vergel Jay T. Bautista, MD, MPM\nProvincial Health Team Leader",
+                "representedBy": "Represented by:\nVergel Jay T. Bautista, MD, MPM\nProvincial Health Team Leader",
                 "categoryTag": "KEYNOTE SPEAKER"
             },
             {
@@ -578,7 +578,6 @@ DECKS_CONFIG = [
                 "title": "DAVAO DEL NORTE HOSPITAL — KAPALONG ZONE",
                 "number": 2,
                 "category": "REFERRING HOSPITAL",
-                "subtitle": "Kapalong, Davao del Norte",
                 "categoryTag": "REFERRING FACILITY"
             },
             {
@@ -587,7 +586,6 @@ DECKS_CONFIG = [
                 "title": "DRMC WARD EXTENSION (INFIRMARY)",
                 "number": 3,
                 "category": "REFERRING HOSPITAL",
-                "subtitle": "Sawata, Davao del Norte",
                 "categoryTag": "REFERRING FACILITY"
             },
             {
@@ -596,7 +594,6 @@ DECKS_CONFIG = [
                 "title": "JA ALEGRE MEDICAL CLINIC AND HOSPITAL",
                 "number": 4,
                 "category": "REFERRING HOSPITAL",
-                "subtitle": "Kapalong, Davao del Norte",
                 "categoryTag": "REFERRING FACILITY"
             },
             {
@@ -605,7 +602,6 @@ DECKS_CONFIG = [
                 "title": "CARMEN MEDICAL CLINIC AND HOSPITAL",
                 "number": 5,
                 "category": "REFERRING HOSPITAL",
-                "subtitle": "Carmen, Davao del Norte",
                 "categoryTag": "REFERRING FACILITY"
             },
             {
@@ -614,7 +610,6 @@ DECKS_CONFIG = [
                 "title": "BUNGABONG-SANICO MEDICAL CLINIC & MATERNITY HOSPITAL",
                 "number": 6,
                 "category": "REFERRING HOSPITAL",
-                "subtitle": "Sto. Tomas, Davao del Norte",
                 "categoryTag": "REFERRING FACILITY"
             },
             {
@@ -623,7 +618,6 @@ DECKS_CONFIG = [
                 "title": "ESTELA MEDICAL CLINIC & PHARMACY",
                 "number": 7,
                 "category": "REFERRING HOSPITAL",
-                "subtitle": "Sto. Tomas, Davao del Norte",
                 "categoryTag": "REFERRING FACILITY"
             },
             {
@@ -632,7 +626,6 @@ DECKS_CONFIG = [
                 "title": "EMILIO B. RIVERA PRIMARY CARE CENTER, INC.",
                 "number": 8,
                 "category": "REFERRING HOSPITAL",
-                "subtitle": "Sto. Tomas, Davao del Norte",
                 "categoryTag": "REFERRING FACILITY"
             },
             {
@@ -641,16 +634,14 @@ DECKS_CONFIG = [
                 "title": "MATUTES MEDICAL CLINIC AND HOSPITAL",
                 "number": 9,
                 "category": "REFERRING HOSPITAL",
-                "subtitle": "Sto. Tomas, Davao del Norte",
                 "categoryTag": "REFERRING FACILITY"
             },
             {
                 "id": 10,
                 "type": "awardee",
-                "title": "METROPOLITAN POLYMEDICA COMMUNITY AND HOSPITAL, INC.",
+                "title": "METROPOLITAN POLYMEDIC COMMUNITY AND HOSPITAL, INC.",
                 "number": 10,
                 "category": "REFERRING HOSPITAL",
-                "subtitle": "Sto. Tomas, Davao del Norte",
                 "categoryTag": "REFERRING FACILITY"
             },
             {
@@ -659,7 +650,6 @@ DECKS_CONFIG = [
                 "title": "CAINGLET MEDICAL HOSPITAL, INC.",
                 "number": 11,
                 "category": "REFERRING HOSPITAL",
-                "subtitle": "Panabo City",
                 "categoryTag": "REFERRING FACILITY"
             },
             {
@@ -668,7 +658,6 @@ DECKS_CONFIG = [
                 "title": "GOOD SHEPHERD HOSPITAL OF PANABO CITY, INC.",
                 "number": 12,
                 "category": "REFERRING HOSPITAL",
-                "subtitle": "Panabo City",
                 "categoryTag": "REFERRING FACILITY"
             },
             {
@@ -677,7 +666,6 @@ DECKS_CONFIG = [
                 "title": "TADECO HOSPITAL",
                 "number": 13,
                 "category": "REFERRING HOSPITAL",
-                "subtitle": "Panabo City",
                 "categoryTag": "REFERRING FACILITY"
             },
             {
@@ -686,7 +674,6 @@ DECKS_CONFIG = [
                 "title": "AQUINO MEDICAL SPECIALISTS HOSPITAL, INC.",
                 "number": 14,
                 "category": "REFERRING HOSPITAL",
-                "subtitle": "Tagum City",
                 "categoryTag": "REFERRING FACILITY"
             },
             {
@@ -695,7 +682,6 @@ DECKS_CONFIG = [
                 "title": "CHRIST THE KING SPECIALISTS HOSPITAL",
                 "number": 15,
                 "category": "REFERRING HOSPITAL",
-                "subtitle": "Tagum City",
                 "categoryTag": "REFERRING FACILITY"
             },
             {
@@ -704,7 +690,6 @@ DECKS_CONFIG = [
                 "title": "MEDICAL MISSION GROUP HOSPITAL AND SERVICES COOPERATIVE OF TAGUM",
                 "number": 16,
                 "category": "REFERRING HOSPITAL",
-                "subtitle": "Tagum City",
                 "categoryTag": "REFERRING FACILITY"
             },
             {
@@ -713,7 +698,6 @@ DECKS_CONFIG = [
                 "title": "TAGUM GLOBAL MEDICAL CENTER, INC.",
                 "number": 17,
                 "category": "REFERRING HOSPITAL",
-                "subtitle": "Tagum City",
                 "categoryTag": "REFERRING FACILITY"
             },
             {
@@ -722,7 +706,6 @@ DECKS_CONFIG = [
                 "title": "UNITED DOCTORS HOSPITAL OF TAGUM, INC.",
                 "number": 18,
                 "category": "REFERRING HOSPITAL",
-                "subtitle": "Tagum City",
                 "categoryTag": "REFERRING FACILITY"
             },
             {
@@ -732,6 +715,7 @@ DECKS_CONFIG = [
                 "number": 19,
                 "category": "DETENTION FACILITY",
                 "image": "../assets/photos/jail_davnor_prc.jpg",
+                "photoAfterTitle": True,
                 "categoryTag": "JAILS & CORRECTIONS"
             },
             {
@@ -741,6 +725,7 @@ DECKS_CONFIG = [
                 "number": 20,
                 "category": "DETENTION FACILITY",
                 "image": "../assets/photos/jail_tagum.jpg",
+                "photoAfterTitle": True,
                 "categoryTag": "JAILS & CORRECTIONS"
             },
             {
@@ -750,6 +735,7 @@ DECKS_CONFIG = [
                 "number": 21,
                 "category": "DETENTION FACILITY",
                 "image": "../assets/photos/jail_tagum.jpg",
+                "photoAfterTitle": True,
                 "categoryTag": "JAILS & CORRECTIONS"
             },
             {
@@ -759,6 +745,7 @@ DECKS_CONFIG = [
                 "number": 22,
                 "category": "DETENTION FACILITY",
                 "image": "../assets/photos/jail_panabo.jpg",
+                "photoAfterTitle": True,
                 "categoryTag": "JAILS & CORRECTIONS"
             },
             {
@@ -768,12 +755,14 @@ DECKS_CONFIG = [
                 "number": 23,
                 "category": "DETENTION FACILITY",
                 "image": "../assets/photos/jail_samal.jpg",
+                "photoAfterTitle": True,
                 "categoryTag": "JAILS & CORRECTIONS"
             },
             {
                 "id": 24,
                 "type": "awardee",
                 "title": "SHARIFF AMILOARI S. MANIBPEL, MD, FPCP",
+                "singleLine": True,
                 "number": 24,
                 "category": "TB MANDATORY NOTIFICATION",
                 "subtitle": "Internal Medicine / Pulmonologist · Tagum City",
@@ -783,6 +772,7 @@ DECKS_CONFIG = [
                 "id": 25,
                 "type": "awardee",
                 "title": "ERLYN D. LOPEZ, MD, FPCR, FPCCP",
+                "singleLine": True,
                 "number": 25,
                 "category": "TB MANDATORY NOTIFICATION",
                 "subtitle": "Pulmonologist · Panabo City",
@@ -906,7 +896,7 @@ DECKS_CONFIG = [
             {
                 "id": 11,
                 "type": "section",
-                "title": "PSENOS ITIS PA & DRMC-PRTB NURSES",
+                "title": "PSENOs, ITIS-PA, & DRMC-DRTB Nurses",
                 "noPanel": True,
                 "categoryTag": "TB HEALTH WORKFORCE"
             },
@@ -932,7 +922,6 @@ DECKS_CONFIG = [
                 "title": "KRISTINE MARIE E. PANSOY",
                 "number": 11,
                 "category": "ITIS PROJECT ASSOCIATE",
-                "subtitle": "Information Technology & Digital Systems Coordinator",
                 "categoryTag": "ITIS ASSOCIATE"
             },
             {
@@ -941,7 +930,6 @@ DECKS_CONFIG = [
                 "title": "MANASIS M. DIAMANTE, RN",
                 "number": 12,
                 "category": "DRMC DR-TB NURSE",
-                "subtitle": "Davao Regional Medical Center",
                 "categoryTag": "DR-TB NURSE"
             },
             {
@@ -950,13 +938,12 @@ DECKS_CONFIG = [
                 "title": "ELLEN G. GERMAN, RN",
                 "number": 13,
                 "category": "DRMC DR-TB NURSE",
-                "subtitle": "Davao Regional Medical Center",
                 "categoryTag": "DR-TB NURSE"
             },
             {
                 "id": 17,
                 "type": "section",
-                "title": "GENEXPERT TECHNICIANS",
+                "title": "GeneXpert Technicians",
                 "noPanel": True,
                 "categoryTag": "TB HEALTH WORKFORCE"
             },
@@ -964,6 +951,7 @@ DECKS_CONFIG = [
                 "id": 18,
                 "type": "awardee",
                 "title": "JENRY KEN VINCENT I. MIBATO, RMT, MSMT, MLS(ASCPI)cm",
+                "singleLine": True,
                 "number": 14,
                 "category": "GENEXPERT TECHNICIAN",
                 "categoryTag": "GENEXPERT TECH"
@@ -972,6 +960,7 @@ DECKS_CONFIG = [
                 "id": 19,
                 "type": "awardee",
                 "title": "CRISTINA TIARA A. FERNANDEZ, RMT",
+                "singleLine": True,
                 "number": 15,
                 "category": "GENEXPERT TECHNICIAN",
                 "categoryTag": "GENEXPERT TECH"
@@ -980,6 +969,7 @@ DECKS_CONFIG = [
                 "id": 20,
                 "type": "awardee",
                 "title": "LEONA S. OLILA, RMT",
+                "singleLine": True,
                 "number": 16,
                 "category": "GENEXPERT TECHNICIAN",
                 "categoryTag": "GENEXPERT TECH"
@@ -988,6 +978,7 @@ DECKS_CONFIG = [
                 "id": 21,
                 "type": "awardee",
                 "title": "NADINE GEMMA S. EUSTAQUIO, RMT",
+                "singleLine": True,
                 "number": 17,
                 "category": "GENEXPERT TECHNICIAN",
                 "categoryTag": "GENEXPERT TECH"
@@ -996,6 +987,7 @@ DECKS_CONFIG = [
                 "id": 22,
                 "type": "awardee",
                 "title": "ALLEN GLENN B. SORIANO, RMT",
+                "singleLine": True,
                 "number": 18,
                 "category": "GENEXPERT TECHNICIAN",
                 "categoryTag": "GENEXPERT TECH"
@@ -1004,6 +996,7 @@ DECKS_CONFIG = [
                 "id": 23,
                 "type": "awardee",
                 "title": "CHRISTINE DENNISE P. OLAYAN, RMT",
+                "singleLine": True,
                 "number": 19,
                 "category": "GENEXPERT TECHNICIAN",
                 "categoryTag": "GENEXPERT TECH"
@@ -1012,6 +1005,7 @@ DECKS_CONFIG = [
                 "id": 24,
                 "type": "awardee",
                 "title": "SHARON ROSE B. LACORDA, RMT",
+                "singleLine": True,
                 "number": 20,
                 "category": "GENEXPERT TECHNICIAN",
                 "categoryTag": "GENEXPERT TECH"
@@ -1020,6 +1014,7 @@ DECKS_CONFIG = [
                 "id": 25,
                 "type": "awardee",
                 "title": "ANNALOU O. OLANDRIA, RMT",
+                "singleLine": True,
                 "number": 21,
                 "category": "GENEXPERT TECHNICIAN",
                 "categoryTag": "GENEXPERT TECH"
@@ -1028,6 +1023,7 @@ DECKS_CONFIG = [
                 "id": 26,
                 "type": "awardee",
                 "title": "JENNIFER R. BRECIO, RMT",
+                "singleLine": True,
                 "number": 22,
                 "category": "GENEXPERT TECHNICIAN",
                 "categoryTag": "GENEXPERT TECH"
@@ -1067,79 +1063,72 @@ DECKS_CONFIG = [
                 "title": "DAVAO REGIONAL MEDICAL CENTER",
                 "singleLine": True,
                 "number": 1,
-                "category": "DOTS PROVIDING FACILITY",
+                "category": "IDOTS PROVIDING FACILITY",
                 "categoryTag": "TB PROVIDING FACILITY"
             },
             {
                 "id": 2,
                 "type": "awardee",
-                "title": "DAVAO REGIONAL MEDICAL CENTER — IDOTS",
-                "singleLine": True,
+                "title": "DAVAO DEL NORTE HOSPITAL — SAMAL ZONE",
                 "number": 2,
-                "category": "DOTS PROVIDING FACILITY",
+                "category": "IDOTS PROVIDING FACILITY",
                 "categoryTag": "TB PROVIDING FACILITY"
             },
             {
                 "id": 3,
                 "type": "awardee",
-                "title": "DAVAO DEL NORTE HOSPITAL — SAMAL ZONE",
+                "title": "DAVAO PRISON AND PENAL FARM INFIRMARY",
                 "number": 3,
-                "category": "DOTS PROVIDING FACILITY",
+                "category": "IDOTS PROVIDING FACILITY",
+                "image": "../assets/photos/jail_dapecol.jpg",
+                "photoAfterTitle": True,
                 "categoryTag": "TB PROVIDING FACILITY"
             },
             {
                 "id": 4,
                 "type": "awardee",
-                "title": "DAVAO PRISON AND PENAL FARM INFIRMARY",
+                "title": "PHILIPPINE TUBERCULOSIS SOCIETY, INC. — TAGUM",
+                "biggerName": True,
                 "number": 4,
-                "category": "DOTS PROVIDING FACILITY",
-                "image": "../assets/photos/jail_dapecol.jpg",
+                "category": "IDOTS PROVIDING FACILITY",
+                "image": "../assets/photos/ptsi_tagum.jpg",
+                "photoAfterTitle": True,
                 "categoryTag": "TB PROVIDING FACILITY"
             },
             {
                 "id": 5,
                 "type": "awardee",
-                "title": "PHILIPPINE TUBERCULOSIS SOCIETY, INC. — TAGUM",
-                "biggerName": True,
+                "title": "TAGUM DOCTORS HOSPITAL, INC.",
                 "number": 5,
-                "category": "DOTS PROVIDING FACILITY",
-                "image": "../assets/photos/ptsi_tagum.jpg",
+                "category": "IDOTS PROVIDING FACILITY",
                 "categoryTag": "TB PROVIDING FACILITY"
             },
             {
                 "id": 6,
                 "type": "awardee",
-                "title": "TAGUM DOCTORS HOSPITAL, INC.",
+                "title": "TAGUM MEDICAL CITY",
                 "number": 6,
-                "category": "DOTS PROVIDING FACILITY",
+                "category": "IDOTS PROVIDING FACILITY",
                 "categoryTag": "TB PROVIDING FACILITY"
             },
             {
                 "id": 7,
                 "type": "awardee",
-                "title": "TAGUM MEDICAL CITY",
+                "title": "RIVERA MEDICAL CENTER, INC.",
                 "number": 7,
-                "category": "DOTS PROVIDING FACILITY",
+                "category": "IDOTS PROVIDING FACILITY",
                 "categoryTag": "TB PROVIDING FACILITY"
             },
             {
                 "id": 8,
                 "type": "awardee",
-                "title": "RIVERA MEDICAL CENTER, INC.",
+                "title": "PANABO POLYMEDIC HOSPITAL, INC.",
                 "number": 8,
-                "category": "DOTS PROVIDING FACILITY",
+                "category": "IDOTS PROVIDING FACILITY",
                 "categoryTag": "TB PROVIDING FACILITY"
             },
             {
                 "id": 9,
-                "type": "awardee",
-                "title": "PANABO POLYMEDIC HOSPITAL, INC.",
-                "number": 9,
-                "category": "DOTS PROVIDING FACILITY",
-                "categoryTag": "TB PROVIDING FACILITY"
-            },
-            {
-                "id": 10,
                 "type": "closing",
                 "title": "SALUTE TO OUR DEDICATED TB PROVIDING FACILITIES",
                 "subtitle": "DAVNOR TB SUMMIT 2026",
@@ -1218,7 +1207,7 @@ DECKS_CONFIG = [
                 "number": 5,
                 "highlightAward": True,
                 "noLogo": True,
-                "category": "HIGHEST NUMBER OF CURED DS-TB CASES",
+                "category": "HIGHEST NUMBER OF\nCURED DS-TB CASES",
                 "subtitle": "242 Cases in 2025 (Cohort 2024)",
                 "categoryTag": "INDICATOR AWARD 05"
             },
@@ -1230,7 +1219,7 @@ DECKS_CONFIG = [
                 "highlightAward": True,
                 "noLogo": True,
                 "category": "HIGHEST NUMBER OF SUCCESSFULLY TREATED DS-TB CASES",
-                "subtitle": "518 Successfully Treated Cases in 2025 (Cohort 2024)",
+                "subtitle": "518 Cases in 2025 (Cohort 2024)",
                 "categoryTag": "INDICATOR AWARD 06"
             },
             {
@@ -1251,7 +1240,7 @@ DECKS_CONFIG = [
                 "number": 8,
                 "highlightAward": True,
                 "noLogo": True,
-                "category": "HIGHEST DS-TB TREATMENT SUCCESS RATE",
+                "category": "HIGHEST DS-TB\nTREATMENT SUCCESS RATE",
                 "subtitle": "100% in 2025 (Cohort 2024)",
                 "categoryTag": "INDICATOR AWARD 08"
             },
@@ -1324,7 +1313,7 @@ DECKS_CONFIG = [
             {
                 "id": 15,
                 "type": "closing",
-                "title": "CONGRATULATIONS TO ALL TOP PERFORMING HEALTH CENTERS",
+                "title": "CONGRATULATIONS TO ALL TOP PERFORMING TB PROVIDING FACILITIES",
                 "subtitle": "DAVNOR TB SUMMIT 2026",
                 "citation": "Recognizing leadership, diligence, and data-driven healthcare achievements transforming the fight against tuberculosis in Davao del Norte."
             }
@@ -2088,6 +2077,7 @@ DECKS_CONFIG = [
                 "category": "3RD PLACE",
                 "subtitle": "Overall Score: 63.00%",
                 "image": "../assets/photos/provider_top3_sto_tomas.jpg",
+                "photoAfterTitle": True,
                 "autoConfetti": True,
                 "categoryTag": "🥉 3RD PLACE · BRONZE"
             },
@@ -2099,6 +2089,7 @@ DECKS_CONFIG = [
                 "highlightAward": True,
                 "noLogo": True,
                 "category": "3RD PLACE\nTOP PERFORMING TB PROVIDING HEALTH CENTER FACILITY",
+                "subtitle": "Overall Score: 63.00%",
                 "categoryTag": "🥉 3RD PLACE · PHOTO OP"
             },
             {
@@ -2140,6 +2131,7 @@ DECKS_CONFIG = [
                 "category": "2ND PLACE",
                 "subtitle": "Overall Score: 66.28%",
                 "image": "../assets/photos/provider_top2_tagum.jpg",
+                "photoAfterTitle": True,
                 "autoConfetti": True,
                 "categoryTag": "🥈 2ND PLACE · SILVER"
             },
@@ -2151,6 +2143,7 @@ DECKS_CONFIG = [
                 "highlightAward": True,
                 "noLogo": True,
                 "category": "2ND PLACE\nTOP PERFORMING TB PROVIDING HEALTH CENTER FACILITY",
+                "subtitle": "Overall Score: 66.28%",
                 "categoryTag": "🥈 2ND PLACE · PHOTO OP"
             },
             {
@@ -2193,6 +2186,7 @@ DECKS_CONFIG = [
                 "category": "1ST PLACE",
                 "subtitle": "Overall Score: 80.19%",
                 "image": "../assets/photos/provider_top1_kapalong.png",
+                "photoAfterTitle": True,
                 "autoConfetti": "grand",
                 "categoryTag": "🥇 1ST PLACE · GRAND CHAMPION"
             },
@@ -2210,9 +2204,8 @@ DECKS_CONFIG = [
             {
                 "id": 11,
                 "type": "closing",
-                "title": "CONGRATULATIONS TO OUR PODIUM CHAMPIONS!",
-                "subtitle": "DAVNOR TB SUMMIT 2026",
-                "citation": "In salute to Sto. Tomas, Tagum City, and Kapalong for their extraordinary leadership, dedication, and clinical excellence in eliminating Tuberculosis."
+                "title": "CONGRATULATIONS TO OUR AWARDEES!",
+                "subtitle": "DAVNOR TB SUMMIT 2026"
             }
         ]
     }
@@ -2227,7 +2220,7 @@ def make_index_html(cfg):
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DAVNOR TB Summit 2026 — {cfg['title']}</title>
   <link rel="stylesheet" href="../../shared/css/floral-theme.css">
-  <link rel="stylesheet" href="../../shared/css/tb-gala-theme.css?v=20261130">
+  <link rel="stylesheet" href="../../shared/css/tb-gala-theme.css?v=20261202k">
 </head>
 <body>
 
@@ -2337,7 +2330,7 @@ def make_index_html(cfg):
   </script>
   <script src="slides-data.js"></script>
   <script src="../../shared/js/cloud-sync.js"></script>
-  <script src="../../shared/js/presentation.js?v=20261130"></script>
+  <script src="../../shared/js/presentation.js?v=20261202l"></script>
 </body>
 </html>
 """

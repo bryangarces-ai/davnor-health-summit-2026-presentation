@@ -99,7 +99,7 @@
   {
     "id": 11,
     "type": "section",
-    "title": "PSENOS ITIS PA & DRMC-PRTB NURSES",
+    "title": "PSENOs, ITIS-PA, & DRMC-DRTB Nurses",
     "noPanel": true,
     "categoryTag": "TB HEALTH WORKFORCE"
   },
@@ -125,7 +125,6 @@
     "title": "KRISTINE MARIE E. PANSOY",
     "number": 11,
     "category": "ITIS PROJECT ASSOCIATE",
-    "subtitle": "Information Technology & Digital Systems Coordinator",
     "categoryTag": "ITIS ASSOCIATE"
   },
   {
@@ -134,7 +133,6 @@
     "title": "MANASIS M. DIAMANTE, RN",
     "number": 12,
     "category": "DRMC DR-TB NURSE",
-    "subtitle": "Davao Regional Medical Center",
     "categoryTag": "DR-TB NURSE"
   },
   {
@@ -143,13 +141,12 @@
     "title": "ELLEN G. GERMAN, RN",
     "number": 13,
     "category": "DRMC DR-TB NURSE",
-    "subtitle": "Davao Regional Medical Center",
     "categoryTag": "DR-TB NURSE"
   },
   {
     "id": 17,
     "type": "section",
-    "title": "GENEXPERT TECHNICIANS",
+    "title": "GeneXpert Technicians",
     "noPanel": true,
     "categoryTag": "TB HEALTH WORKFORCE"
   },
@@ -157,6 +154,7 @@
     "id": 18,
     "type": "awardee",
     "title": "JENRY KEN VINCENT I. MIBATO, RMT, MSMT, MLS(ASCPI)cm",
+    "singleLine": true,
     "number": 14,
     "category": "GENEXPERT TECHNICIAN",
     "categoryTag": "GENEXPERT TECH"
@@ -165,6 +163,7 @@
     "id": 19,
     "type": "awardee",
     "title": "CRISTINA TIARA A. FERNANDEZ, RMT",
+    "singleLine": true,
     "number": 15,
     "category": "GENEXPERT TECHNICIAN",
     "categoryTag": "GENEXPERT TECH"
@@ -173,6 +172,7 @@
     "id": 20,
     "type": "awardee",
     "title": "LEONA S. OLILA, RMT",
+    "singleLine": true,
     "number": 16,
     "category": "GENEXPERT TECHNICIAN",
     "categoryTag": "GENEXPERT TECH"
@@ -181,6 +181,7 @@
     "id": 21,
     "type": "awardee",
     "title": "NADINE GEMMA S. EUSTAQUIO, RMT",
+    "singleLine": true,
     "number": 17,
     "category": "GENEXPERT TECHNICIAN",
     "categoryTag": "GENEXPERT TECH"
@@ -189,6 +190,7 @@
     "id": 22,
     "type": "awardee",
     "title": "ALLEN GLENN B. SORIANO, RMT",
+    "singleLine": true,
     "number": 18,
     "category": "GENEXPERT TECHNICIAN",
     "categoryTag": "GENEXPERT TECH"
@@ -197,6 +199,7 @@
     "id": 23,
     "type": "awardee",
     "title": "CHRISTINE DENNISE P. OLAYAN, RMT",
+    "singleLine": true,
     "number": 19,
     "category": "GENEXPERT TECHNICIAN",
     "categoryTag": "GENEXPERT TECH"
@@ -205,6 +208,7 @@
     "id": 24,
     "type": "awardee",
     "title": "SHARON ROSE B. LACORDA, RMT",
+    "singleLine": true,
     "number": 20,
     "category": "GENEXPERT TECHNICIAN",
     "categoryTag": "GENEXPERT TECH"
@@ -213,6 +217,7 @@
     "id": 25,
     "type": "awardee",
     "title": "ANNALOU O. OLANDRIA, RMT",
+    "singleLine": true,
     "number": 21,
     "category": "GENEXPERT TECHNICIAN",
     "categoryTag": "GENEXPERT TECH"
@@ -221,6 +226,7 @@
     "id": 26,
     "type": "awardee",
     "title": "JENNIFER R. BRECIO, RMT",
+    "singleLine": true,
     "number": 22,
     "category": "GENEXPERT TECHNICIAN",
     "categoryTag": "GENEXPERT TECH"

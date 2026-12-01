@@ -24,7 +24,6 @@
     "title": "DAVAO DEL NORTE HOSPITAL — KAPALONG ZONE",
     "number": 2,
     "category": "REFERRING HOSPITAL",
-    "subtitle": "Kapalong, Davao del Norte",
     "categoryTag": "REFERRING FACILITY"
   },
   {
@@ -33,7 +32,6 @@
     "title": "DRMC WARD EXTENSION (INFIRMARY)",
     "number": 3,
     "category": "REFERRING HOSPITAL",
-    "subtitle": "Sawata, Davao del Norte",
     "categoryTag": "REFERRING FACILITY"
   },
   {
@@ -42,7 +40,6 @@
     "title": "JA ALEGRE MEDICAL CLINIC AND HOSPITAL",
     "number": 4,
     "category": "REFERRING HOSPITAL",
-    "subtitle": "Kapalong, Davao del Norte",
     "categoryTag": "REFERRING FACILITY"
   },
   {
@@ -51,7 +48,6 @@
     "title": "CARMEN MEDICAL CLINIC AND HOSPITAL",
     "number": 5,
     "category": "REFERRING HOSPITAL",
-    "subtitle": "Carmen, Davao del Norte",
     "categoryTag": "REFERRING FACILITY"
   },
   {
@@ -60,7 +56,6 @@
     "title": "BUNGABONG-SANICO MEDICAL CLINIC & MATERNITY HOSPITAL",
     "number": 6,
     "category": "REFERRING HOSPITAL",
-    "subtitle": "Sto. Tomas, Davao del Norte",
     "categoryTag": "REFERRING FACILITY"
   },
   {
@@ -69,7 +64,6 @@
     "title": "ESTELA MEDICAL CLINIC & PHARMACY",
     "number": 7,
     "category": "REFERRING HOSPITAL",
-    "subtitle": "Sto. Tomas, Davao del Norte",
     "categoryTag": "REFERRING FACILITY"
   },
   {
@@ -78,7 +72,6 @@
     "title": "EMILIO B. RIVERA PRIMARY CARE CENTER, INC.",
     "number": 8,
     "category": "REFERRING HOSPITAL",
-    "subtitle": "Sto. Tomas, Davao del Norte",
     "categoryTag": "REFERRING FACILITY"
   },
   {
@@ -87,16 +80,14 @@
     "title": "MATUTES MEDICAL CLINIC AND HOSPITAL",
     "number": 9,
     "category": "REFERRING HOSPITAL",
-    "subtitle": "Sto. Tomas, Davao del Norte",
     "categoryTag": "REFERRING FACILITY"
   },
   {
     "id": 10,
     "type": "awardee",
-    "title": "METROPOLITAN POLYMEDICA COMMUNITY AND HOSPITAL, INC.",
+    "title": "METROPOLITAN POLYMEDIC COMMUNITY AND HOSPITAL, INC.",
     "number": 10,
     "category": "REFERRING HOSPITAL",
-    "subtitle": "Sto. Tomas, Davao del Norte",
     "categoryTag": "REFERRING FACILITY"
   },
   {
@@ -105,7 +96,6 @@
     "title": "CAINGLET MEDICAL HOSPITAL, INC.",
     "number": 11,
     "category": "REFERRING HOSPITAL",
-    "subtitle": "Panabo City",
     "categoryTag": "REFERRING FACILITY"
   },
   {
@@ -114,7 +104,6 @@
     "title": "GOOD SHEPHERD HOSPITAL OF PANABO CITY, INC.",
     "number": 12,
     "category": "REFERRING HOSPITAL",
-    "subtitle": "Panabo City",
     "categoryTag": "REFERRING FACILITY"
   },
   {
@@ -123,7 +112,6 @@
     "title": "TADECO HOSPITAL",
     "number": 13,
     "category": "REFERRING HOSPITAL",
-    "subtitle": "Panabo City",
     "categoryTag": "REFERRING FACILITY"
   },
   {
@@ -132,7 +120,6 @@
     "title": "AQUINO MEDICAL SPECIALISTS HOSPITAL, INC.",
     "number": 14,
     "category": "REFERRING HOSPITAL",
-    "subtitle": "Tagum City",
     "categoryTag": "REFERRING FACILITY"
   },
   {
@@ -141,7 +128,6 @@
     "title": "CHRIST THE KING SPECIALISTS HOSPITAL",
     "number": 15,
     "category": "REFERRING HOSPITAL",
-    "subtitle": "Tagum City",
     "categoryTag": "REFERRING FACILITY"
   },
   {
@@ -150,7 +136,6 @@
     "title": "MEDICAL MISSION GROUP HOSPITAL AND SERVICES COOPERATIVE OF TAGUM",
     "number": 16,
     "category": "REFERRING HOSPITAL",
-    "subtitle": "Tagum City",
     "categoryTag": "REFERRING FACILITY"
   },
   {
@@ -159,7 +144,6 @@
     "title": "TAGUM GLOBAL MEDICAL CENTER, INC.",
     "number": 17,
     "category": "REFERRING HOSPITAL",
-    "subtitle": "Tagum City",
     "categoryTag": "REFERRING FACILITY"
   },
   {
@@ -168,7 +152,6 @@
     "title": "UNITED DOCTORS HOSPITAL OF TAGUM, INC.",
     "number": 18,
     "category": "REFERRING HOSPITAL",
-    "subtitle": "Tagum City",
     "categoryTag": "REFERRING FACILITY"
   },
   {
@@ -178,6 +161,7 @@
     "number": 19,
     "category": "DETENTION FACILITY",
     "image": "../assets/photos/jail_davnor_prc.jpg",
+    "photoAfterTitle": true,
     "categoryTag": "JAILS & CORRECTIONS"
   },
   {
@@ -187,6 +171,7 @@
     "number": 20,
     "category": "DETENTION FACILITY",
     "image": "../assets/photos/jail_tagum.jpg",
+    "photoAfterTitle": true,
     "categoryTag": "JAILS & CORRECTIONS"
   },
   {
@@ -196,6 +181,7 @@
     "number": 21,
     "category": "DETENTION FACILITY",
     "image": "../assets/photos/jail_tagum.jpg",
+    "photoAfterTitle": true,
     "categoryTag": "JAILS & CORRECTIONS"
   },
   {
@@ -205,6 +191,7 @@
     "number": 22,
     "category": "DETENTION FACILITY",
     "image": "../assets/photos/jail_panabo.jpg",
+    "photoAfterTitle": true,
     "categoryTag": "JAILS & CORRECTIONS"
   },
   {
@@ -214,12 +201,14 @@
     "number": 23,
     "category": "DETENTION FACILITY",
     "image": "../assets/photos/jail_samal.jpg",
+    "photoAfterTitle": true,
     "categoryTag": "JAILS & CORRECTIONS"
   },
   {
     "id": 24,
     "type": "awardee",
     "title": "SHARIFF AMILOARI S. MANIBPEL, MD, FPCP",
+    "singleLine": true,
     "number": 24,
     "category": "TB MANDATORY NOTIFICATION",
     "subtitle": "Internal Medicine / Pulmonologist · Tagum City",
@@ -229,6 +218,7 @@
     "id": 25,
     "type": "awardee",
     "title": "ERLYN D. LOPEZ, MD, FPCR, FPCCP",
+    "singleLine": true,
     "number": 25,
     "category": "TB MANDATORY NOTIFICATION",
     "subtitle": "Pulmonologist · Panabo City",

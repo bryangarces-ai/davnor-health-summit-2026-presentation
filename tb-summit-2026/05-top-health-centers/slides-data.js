@@ -61,7 +61,7 @@
     "number": 5,
     "highlightAward": true,
     "noLogo": true,
-    "category": "HIGHEST NUMBER OF CURED DS-TB CASES",
+    "category": "HIGHEST NUMBER OF\nCURED DS-TB CASES",
     "subtitle": "242 Cases in 2025 (Cohort 2024)",
     "categoryTag": "INDICATOR AWARD 05"
   },
@@ -73,7 +73,7 @@
     "highlightAward": true,
     "noLogo": true,
     "category": "HIGHEST NUMBER OF SUCCESSFULLY TREATED DS-TB CASES",
-    "subtitle": "518 Successfully Treated Cases in 2025 (Cohort 2024)",
+    "subtitle": "518 Cases in 2025 (Cohort 2024)",
     "categoryTag": "INDICATOR AWARD 06"
   },
   {
@@ -94,7 +94,7 @@
     "number": 8,
     "highlightAward": true,
     "noLogo": true,
-    "category": "HIGHEST DS-TB TREATMENT SUCCESS RATE",
+    "category": "HIGHEST DS-TB\nTREATMENT SUCCESS RATE",
     "subtitle": "100% in 2025 (Cohort 2024)",
     "categoryTag": "INDICATOR AWARD 08"
   },
@@ -167,7 +167,7 @@
   {
     "id": 15,
     "type": "closing",
-    "title": "CONGRATULATIONS TO ALL TOP PERFORMING HEALTH CENTERS",
+    "title": "CONGRATULATIONS TO ALL TOP PERFORMING TB PROVIDING FACILITIES",
     "subtitle": "DAVNOR TB SUMMIT 2026",
     "citation": "Recognizing leadership, diligence, and data-driven healthcare achievements transforming the fight against tuberculosis in Davao del Norte."
   }

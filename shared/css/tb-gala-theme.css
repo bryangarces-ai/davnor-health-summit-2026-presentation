@@ -69,6 +69,7 @@ body.no-panel .award-card,
   border: none !important;
   box-shadow: none !important;
   min-height: auto;
+  max-width: min(1180px, 72vw);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -80,22 +81,24 @@ body.no-panel.deck-center .award-card {
   min-height: calc(100vh - 88px);
   justify-content: flex-start;
 }
-body.no-panel.deck-center .award-card > .card-logos + * {
-  margin-top: auto;
+body.no-panel.deck-center .award-card > .official-logos-bar + * {
+  margin-top: auto !important;
 }
 body.no-panel.deck-center .award-card > :last-child {
-  margin-bottom: auto;
+  margin-bottom: auto !important;
 }
 body.no-panel:not(.deck-center) .award-card {
   justify-content: flex-start;
 }
 /* Constant logo size and spacing at the top across every slide */
-body.no-panel .card-logos {
+body.no-panel .official-logos-bar {
   margin-bottom: clamp(0.45rem, 1vh, 0.9rem) !important;
   flex-shrink: 0;
 }
-body.no-panel .card-logos img {
-  height: clamp(46px, 6.2vh, 64px) !important;
+body.no-panel .official-logos-bar img {
+  width: clamp(88px, 11.5vh, 125px) !important;
+  height: clamp(88px, 11.5vh, 125px) !important;
+  object-fit: contain;
 }
 body.no-panel .award-card::before,
 .award-card--no-panel::before {
@@ -144,7 +147,14 @@ body.no-panel.deck-center .awardee-subtitle {
 .awardee-subtitle { color: #D9DCE2; }
 
 .title-event-header { color: #C9CDD4; }
-.title-main-heading { color: #F5F1E6; text-shadow: none; }
+.title-main-heading {
+  color: #F5F1E6;
+  text-shadow: none;
+  font-size: clamp(1.8rem, 3.1vw, 3.3rem);
+  max-width: min(1100px, 70vw);
+  margin-left: auto;
+  margin-right: auto;
+}
 .title-main-heading span {
   background: var(--tb-gold-grad);
   -webkit-background-clip: text;
@@ -165,7 +175,7 @@ body.no-panel.deck-center .awardee-subtitle {
   -webkit-text-fill-color: transparent;
 }
 .closing-sub { color: #C9CDD4; }
-.section-title { color: #F5F1E6; text-shadow: none; }
+.section-title { color: #F5F1E6; text-shadow: none; text-transform: none; }
 .section-category-pill {
   color: #F5F1E6;
   background: rgba(192, 196, 204, 0.08);
@@ -219,12 +229,12 @@ body.no-panel.deck-center .awardee-subtitle {
   flex-direction: column;
   justify-content: center;
 }
-.award-card--video .card-logos,
-.award-card--slideshow .card-logos {
+.award-card--video .official-logos-bar,
+.award-card--slideshow .official-logos-bar {
   margin-bottom: 0.35rem;
 }
-.award-card--video .card-logos img,
-.award-card--slideshow .card-logos img {
+.award-card--video .official-logos-bar img,
+.award-card--slideshow .official-logos-bar img {
   height: clamp(36px, 5.2vh, 54px);
 }
 .award-card--video .awardee-category-tag,
@@ -311,7 +321,7 @@ body.no-panel.deck-center .awardee-subtitle {
   max-height: calc(100vh - 96px);
   padding: clamp(0.75rem, 1.4vh, 1.3rem) clamp(1.2rem, 2.5vw, 2.4rem);
 }
-.award-card--with-photo:not(.award-card--with-logo) .card-logos img {
+.award-card--with-photo:not(.award-card--with-logo) .official-logos-bar img {
   height: clamp(36px, 5vh, 52px);
 }
 .award-card--with-photo:not(.award-card--with-logo) .awardee-name {
@@ -492,10 +502,10 @@ body.no-panel.deck-center .awardee-subtitle {
   max-height: calc(100vh - 96px);
   padding: clamp(0.8rem, 1.5vh, 1.4rem) clamp(1.2rem, 2.5vw, 2.4rem);
 }
-.award-card--pledge .card-logos {
+.award-card--pledge .official-logos-bar {
   margin-bottom: 0.3rem;
 }
-.award-card--pledge .card-logos img {
+.award-card--pledge .official-logos-bar img {
   height: clamp(34px, 4.8vh, 50px);
 }
 .award-card--pledge .awardee-name {
@@ -614,10 +624,11 @@ body.no-panel.deck-center .awardee-subtitle {
 .closing-heading {
   white-space: pre-line;
 }
+body.no-panel .awardee-name--single-line,
 .awardee-name--single-line {
   white-space: nowrap !important;
-  font-size: clamp(2.0rem, 3.6vw, 4.0rem);
-  max-width: 92vw;
+  font-size: clamp(1.5rem, 2.8vw, 3.1rem) !important;
+  max-width: 100%;
 }
 .awardee-line-nowrap {
   display: inline-block;
@@ -658,4 +669,17 @@ body.no-panel.deck-center .awardee-subtitle {
   white-space: pre-line;
   line-height: 1.45;
   text-shadow: 0 2px 16px rgba(0, 0, 0, 0.9);
+}
+.awardee-represented-label,
+.awardee-represented-role {
+  display: block;
+}
+.awardee-represented-name {
+  display: block;
+  font-size: clamp(1.35rem, 2.2vw, 2.15rem);
+  font-weight: 800;
+  color: #F7E7A1;
+  margin: 0.15rem 0;
+  line-height: 1.25;
+  text-shadow: 0 3px 18px rgba(0, 0, 0, 0.92);
 }

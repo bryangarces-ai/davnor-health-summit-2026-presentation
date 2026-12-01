@@ -35,7 +35,7 @@ def test_tb_summit_suite():
         ("01-special-awards", 18),
         ("02-referring-facilities", 27),
         ("03-individual-awards", 28),
-        ("04-tb-providers", 11),
+        ("04-tb-providers", 10),
         ("05-top-health-centers", 16),
         ("06-top-bhw-10-4", 9),
         ("07-top-barangay-10-4", 9),
