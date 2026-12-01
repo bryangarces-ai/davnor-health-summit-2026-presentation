@@ -6,12 +6,19 @@
     "type": "title",
     "event": "DAVNOR TB SUMMIT 2026",
     "subEvent": "Province of Davao del Norte · Provincial Health Office",
-    "title": "SPECIAL AWARDS — TB HEALTH WORKFORCE",
+    "title": "SPECIAL AWARDS\nTB HEALTH WORKFORCE",
     "category": "DAVNOR TB SUMMIT 2026",
     "citation": "Honoring the dedication, courage, and frontline service of our community volunteers, riders, and laboratory personnel"
   },
   {
     "id": 1,
+    "type": "section",
+    "title": "TB COMMUNITY VOLUNTEERS",
+    "noPanel": true,
+    "categoryTag": "TB HEALTH WORKFORCE"
+  },
+  {
+    "id": 2,
     "type": "awardee",
     "title": "MIGUELITA C. AQUINO",
     "number": 1,
@@ -20,7 +27,7 @@
     "categoryTag": "COMMUNITY VOLUNTEER"
   },
   {
-    "id": 2,
+    "id": 3,
     "type": "awardee",
     "title": "EVELYN J. RAZONABLE",
     "number": 2,
@@ -29,7 +36,7 @@
     "categoryTag": "COMMUNITY VOLUNTEER"
   },
   {
-    "id": 3,
+    "id": 4,
     "type": "awardee",
     "title": "MA. LUNA G. AMBITO",
     "number": 3,
@@ -38,7 +45,7 @@
     "categoryTag": "COMMUNITY VOLUNTEER"
   },
   {
-    "id": 4,
+    "id": 5,
     "type": "awardee",
     "title": "EVELYN M. ECHALAS",
     "number": 4,
@@ -47,7 +54,7 @@
     "categoryTag": "COMMUNITY VOLUNTEER"
   },
   {
-    "id": 5,
+    "id": 6,
     "type": "awardee",
     "title": "TITING D. PAYNAG",
     "number": 5,
@@ -56,7 +63,14 @@
     "categoryTag": "COMMUNITY VOLUNTEER"
   },
   {
-    "id": 6,
+    "id": 7,
+    "type": "section",
+    "title": "SPECIMEN TRANSPORT RIDERS",
+    "noPanel": true,
+    "categoryTag": "TB HEALTH WORKFORCE"
+  },
+  {
+    "id": 8,
     "type": "awardee",
     "title": "REYNALDO M. CELIS",
     "number": 6,
@@ -65,7 +79,7 @@
     "categoryTag": "STRIDERS"
   },
   {
-    "id": 7,
+    "id": 9,
     "type": "awardee",
     "title": "EDWIN S. SALANG",
     "number": 7,
@@ -74,7 +88,7 @@
     "categoryTag": "STRIDERS"
   },
   {
-    "id": 8,
+    "id": 10,
     "type": "awardee",
     "title": "GLADYS P. BANTILAN",
     "number": 8,
@@ -83,25 +97,30 @@
     "categoryTag": "STRIDERS"
   },
   {
-    "id": 9,
+    "id": 11,
+    "type": "section",
+    "title": "PSENOS ITIS PA & DRMC-PRTB NURSES",
+    "noPanel": true,
+    "categoryTag": "TB HEALTH WORKFORCE"
+  },
+  {
+    "id": 12,
     "type": "awardee",
     "title": "JEANIZE YARI B. TURQUEZA",
     "number": 9,
     "category": "PRIVATE SECTOR ENGAGEMENT OFFICER",
-    "subtitle": "Davao del Norte PSENOS",
     "categoryTag": "PSENOS"
   },
   {
-    "id": 10,
+    "id": 13,
     "type": "awardee",
     "title": "ALTHEA A. GONZALES, RMT",
     "number": 10,
     "category": "PRIVATE SECTOR ENGAGEMENT OFFICER",
-    "subtitle": "Davao del Norte PSENOS",
     "categoryTag": "PSENOS"
   },
   {
-    "id": 11,
+    "id": 14,
     "type": "awardee",
     "title": "KRISTINE MARIE E. PANSOY",
     "number": 11,
@@ -110,7 +129,7 @@
     "categoryTag": "ITIS ASSOCIATE"
   },
   {
-    "id": 12,
+    "id": 15,
     "type": "awardee",
     "title": "MANASIS M. DIAMANTE, RN",
     "number": 12,
@@ -119,7 +138,7 @@
     "categoryTag": "DR-TB NURSE"
   },
   {
-    "id": 13,
+    "id": 16,
     "type": "awardee",
     "title": "ELLEN G. GERMAN, RN",
     "number": 13,
@@ -128,7 +147,14 @@
     "categoryTag": "DR-TB NURSE"
   },
   {
-    "id": 14,
+    "id": 17,
+    "type": "section",
+    "title": "GENEXPERT TECHNICIANS",
+    "noPanel": true,
+    "categoryTag": "TB HEALTH WORKFORCE"
+  },
+  {
+    "id": 18,
     "type": "awardee",
     "title": "JENRY KEN VINCENT I. MIBATO, RMT, MSMT, MLS(ASCPI)cm",
     "number": 14,
@@ -136,7 +162,7 @@
     "categoryTag": "GENEXPERT TECH"
   },
   {
-    "id": 15,
+    "id": 19,
     "type": "awardee",
     "title": "CRISTINA TIARA A. FERNANDEZ, RMT",
     "number": 15,
@@ -144,7 +170,7 @@
     "categoryTag": "GENEXPERT TECH"
   },
   {
-    "id": 16,
+    "id": 20,
     "type": "awardee",
     "title": "LEONA S. OLILA, RMT",
     "number": 16,
@@ -152,7 +178,7 @@
     "categoryTag": "GENEXPERT TECH"
   },
   {
-    "id": 17,
+    "id": 21,
     "type": "awardee",
     "title": "NADINE GEMMA S. EUSTAQUIO, RMT",
     "number": 17,
@@ -160,7 +186,7 @@
     "categoryTag": "GENEXPERT TECH"
   },
   {
-    "id": 18,
+    "id": 22,
     "type": "awardee",
     "title": "ALLEN GLENN B. SORIANO, RMT",
     "number": 18,
@@ -168,7 +194,7 @@
     "categoryTag": "GENEXPERT TECH"
   },
   {
-    "id": 19,
+    "id": 23,
     "type": "awardee",
     "title": "CHRISTINE DENNISE P. OLAYAN, RMT",
     "number": 19,
@@ -176,7 +202,7 @@
     "categoryTag": "GENEXPERT TECH"
   },
   {
-    "id": 20,
+    "id": 24,
     "type": "awardee",
     "title": "SHARON ROSE B. LACORDA, RMT",
     "number": 20,
@@ -184,7 +210,7 @@
     "categoryTag": "GENEXPERT TECH"
   },
   {
-    "id": 21,
+    "id": 25,
     "type": "awardee",
     "title": "ANNALOU O. OLANDRIA, RMT",
     "number": 21,
@@ -192,7 +218,7 @@
     "categoryTag": "GENEXPERT TECH"
   },
   {
-    "id": 22,
+    "id": 26,
     "type": "awardee",
     "title": "JENNIFER R. BRECIO, RMT",
     "number": 22,
@@ -200,7 +226,7 @@
     "categoryTag": "GENEXPERT TECH"
   },
   {
-    "id": 23,
+    "id": 27,
     "type": "closing",
     "title": "SALUTE TO THE DEDICATED DAVAO DEL NORTE TB WORKFORCE",
     "subtitle": "DAVNOR TB SUMMIT 2026",

@@ -31,10 +31,10 @@ def test_tb_summit_suite():
 
     # 3. Verify Decks
     expected_decks = [
-        ("00-program-flow", 31),
+        ("00-program-flow", 32),
         ("01-special-awards", 18),
         ("02-referring-facilities", 27),
-        ("03-individual-awards", 24),
+        ("03-individual-awards", 28),
         ("04-tb-providers", 11),
         ("05-top-health-centers", 16),
         ("06-top-bhw-10-4", 9),
@@ -42,7 +42,7 @@ def test_tb_summit_suite():
         ("08-consolation-tb-providers", 12),
         ("09-top-bhw-3-1", 9),
         ("10-top-barangay-3-1", 9),
-        ("11-top-tb-providers-3-1", 13)
+        ("11-top-tb-providers-3-1", 12)
     ]
 
     total_slides = 0
@@ -144,8 +144,8 @@ def test_tb_summit_suite():
         errors.append("Deck 05 missing updated Sawata 97% cure rate award")
     else:
         print("PASS: Deck 05 contains updated Sawata 97% cure rate award.")
-    if "3,389 Presumptive" not in d05_text or "DAVAO REGIONAL MEDICAL CENTER" not in d05_text:
-        errors.append("Deck 05 missing updated RTDL awards (3,389 Presumptive)")
+    if "3,369 Presumptive" not in d05_text or "DAVAO REGIONAL MEDICAL CENTER" not in d05_text:
+        errors.append("Deck 05 missing updated RTDL awards (3,369 Presumptive)")
     else:
         print("PASS: Deck 05 contains all RTDL awards matching cue guide.")
 

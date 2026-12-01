@@ -14,18 +14,18 @@
     "id": 1,
     "type": "awardee",
     "title": "DAVAO REGIONAL MEDICAL CENTER",
+    "singleLine": true,
     "number": 1,
     "category": "DOTS PROVIDING FACILITY",
-    "subtitle": "Tagum City",
     "categoryTag": "TB PROVIDING FACILITY"
   },
   {
     "id": 2,
     "type": "awardee",
     "title": "DAVAO REGIONAL MEDICAL CENTER — IDOTS",
+    "singleLine": true,
     "number": 2,
     "category": "DOTS PROVIDING FACILITY",
-    "subtitle": "Tagum City",
     "categoryTag": "TB PROVIDING FACILITY"
   },
   {
@@ -34,7 +34,6 @@
     "title": "DAVAO DEL NORTE HOSPITAL — SAMAL ZONE",
     "number": 3,
     "category": "DOTS PROVIDING FACILITY",
-    "subtitle": "Island Garden City of Samal",
     "categoryTag": "TB PROVIDING FACILITY"
   },
   {
@@ -43,7 +42,6 @@
     "title": "DAVAO PRISON AND PENAL FARM INFIRMARY",
     "number": 4,
     "category": "DOTS PROVIDING FACILITY",
-    "subtitle": "DAPECOL · B.E. Dujali / Panabo City",
     "image": "../assets/photos/jail_dapecol.jpg",
     "categoryTag": "TB PROVIDING FACILITY"
   },
@@ -51,9 +49,9 @@
     "id": 5,
     "type": "awardee",
     "title": "PHILIPPINE TUBERCULOSIS SOCIETY, INC. — TAGUM",
+    "biggerName": true,
     "number": 5,
     "category": "DOTS PROVIDING FACILITY",
-    "subtitle": "Tagum City",
     "image": "../assets/photos/ptsi_tagum.jpg",
     "categoryTag": "TB PROVIDING FACILITY"
   },
@@ -63,7 +61,6 @@
     "title": "TAGUM DOCTORS HOSPITAL, INC.",
     "number": 6,
     "category": "DOTS PROVIDING FACILITY",
-    "subtitle": "Tagum City",
     "categoryTag": "TB PROVIDING FACILITY"
   },
   {
@@ -72,7 +69,6 @@
     "title": "TAGUM MEDICAL CITY",
     "number": 7,
     "category": "DOTS PROVIDING FACILITY",
-    "subtitle": "Tagum City",
     "categoryTag": "TB PROVIDING FACILITY"
   },
   {
@@ -81,7 +77,6 @@
     "title": "RIVERA MEDICAL CENTER, INC.",
     "number": 8,
     "category": "DOTS PROVIDING FACILITY",
-    "subtitle": "Panabo City",
     "categoryTag": "TB PROVIDING FACILITY"
   },
   {
@@ -90,7 +85,6 @@
     "title": "PANABO POLYMEDIC HOSPITAL, INC.",
     "number": 9,
     "category": "DOTS PROVIDING FACILITY",
-    "subtitle": "Panabo City",
     "categoryTag": "TB PROVIDING FACILITY"
   },
   {

@@ -413,7 +413,7 @@
         '<div class="slide active">',
         '  <div class="award-card">',
         logosHtml,
-        '    <div class="title-event-header">' + escapeHtml(s.subEvent || 'Province of Davao del Norte') + '</div>',
+        (s.subEvent === '' || s.hideSubEvent) ? '' : '    <div class="title-event-header">' + escapeHtml(s.subEvent || 'Province of Davao del Norte') + '</div>',
         '    <h1 class="title-main-heading"><span>' + escapeHtml(s.title) + '</span></h1>',
         '    <div class="title-category-badge">' + escapeHtml(s.category) + '</div>',
         '    <div class="ceremonial-divider">',
@@ -822,11 +822,11 @@
       var isNestedDeck = (typeof window !== 'undefined' && window.location && typeof window.location.pathname === 'string' && (window.location.pathname.indexOf('/tb-summit-2026/') !== -1 || window.location.pathname.indexOf('/nutrition-congress-2026/') !== -1 || window.location.pathname.indexOf('/community-health-workers-2026/') !== -1));
       var depthPrefix = isNestedDeck ? '../../' : '../';
 
-      if (!displayImage && !s.video && !(s.slideshow && s.slideshow.length) && isLguOnly && logoInfo) {
+      if (!displayImage && !s.video && !(s.slideshow && s.slideshow.length) && isLguOnly && logoInfo && !s.noLogo) {
         displayImage = depthPrefix + 'shared/assets/lgu-logos/' + logoInfo.png;
       }
 
-      var isLogo = s.isLogo || (displayImage && (displayImage.indexOf('lgu-logos') !== -1 || displayImage.indexOf('LGU Logo') !== -1)) || (!s.image && isLguOnly && !s.video);
+      var isLogo = s.isLogo || (displayImage && (displayImage.indexOf('lgu-logos') !== -1 || displayImage.indexOf('LGU Logo') !== -1)) || (!s.image && isLguOnly && !s.video && !s.noLogo);
 
       var hasPills = hasExplicitCitations ? (citationsList.length > 0) : (citationsList.length >= 2);
       var isMany = citationsList.length >= 4;
@@ -838,9 +838,15 @@
                       (hasLargeVideo ? ' award-card--video' : '') +
                       (s.largeTitle ? ' award-card--hero-title' : '') +
                       (s.noPanel ? ' award-card--no-panel' : '') +
+                      (s.highlightAward ? ' award-card--highlight-award' : '') +
+                      (s.biggerName ? ' award-card--bigger-name' : '') +
                       (isMany ? ' award-card--multi-awards' : (hasPills ? ' award-card--few-awards' : ''));
       var gridClass = 'citations-grid ' + (isMany ? 'citations-grid--2col' : 'citations-grid--1col');
-      var categoryTag = s.category ? '<div class="awardee-category-tag">' + escapeHtml(s.category) + '</div>' : '';
+      var categoryTag = s.category
+        ? (s.highlightAward
+            ? '<div class="awardee-award-hero">' + escapeHtml(s.category) + '</div>'
+            : '<div class="awardee-category-tag">' + escapeHtml(s.category) + '</div>')
+        : '';
 
       var videoHtml = '';
       if (s.slideshow && s.slideshow.length > 0) {
@@ -902,6 +908,15 @@
       }
 
       var citationHtml = s.citation ? '<p class="title-citation" style="margin-top: clamp(0.6rem, 1.2vh, 1.2rem);">"' + escapeHtml(s.citation) + '"</p>' : '';
+      var repHtml = s.representedBy ? '<div class="awardee-represented">' + escapeHtml(s.representedBy) + '</div>' : '';
+
+      var nameCls = 'awardee-name' + (s.singleLine ? ' awardee-name--single-line' : '');
+      var titleInnerHtml = escapeHtml(s.title);
+      if (s.firstLineNoWrap && typeof s.title === 'string' && s.title.indexOf('\n') !== -1) {
+        var tParts = s.title.split('\n');
+        titleInnerHtml = '<span class="awardee-line-nowrap">' + escapeHtml(tParts[0]) + '</span>\n' + escapeHtml(tParts.slice(1).join('\n'));
+      }
+      var titleSubHtml = s.titleSub ? '<div class="awardee-title-sub">' + escapeHtml(s.titleSub) + '</div>' : '';
 
       var isSpeakerCard = displayImage && !isLogo;
       if (isSpeakerCard) {
@@ -912,11 +927,13 @@
           categoryTag,
           photoHtml,
           videoHtml,
-          '    <h1 class="awardee-name">' + escapeHtml(s.title) + '</h1>',
+          '    <h1 class="' + nameCls + '">' + titleInnerHtml + '</h1>',
+          titleSubHtml,
           '    <div class="ceremonial-divider">',
           '      <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>',
           '    </div>',
           subHtml,
+          repHtml,
           deptHtml,
           contentHtml,
           citationHtml,
@@ -929,13 +946,15 @@
           '  <div class="' + cardClass + '">',
           logosHtml,
           categoryTag,
-          '    <h1 class="awardee-name">' + escapeHtml(s.title) + '</h1>',
+          '    <h1 class="' + nameCls + '">' + titleInnerHtml + '</h1>',
+          titleSubHtml,
           '    <div class="ceremonial-divider">',
           '      <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>',
           '    </div>',
           photoHtml,
           videoHtml,
           subHtml,
+          repHtml,
           deptHtml,
           contentHtml,
           citationHtml,
@@ -946,6 +965,18 @@
     }
 
     viewport.innerHTML = html;
+
+    // Auto-shrink single-line names if they exceed 90% of the viewport width
+    var singleLineEls = viewport.querySelectorAll('.awardee-name--single-line, .awardee-line-nowrap');
+    for (var si = 0; si < singleLineEls.length; si++) {
+      var el = singleLineEls[si];
+      var maxW = window.innerWidth * 0.90;
+      var fs = parseFloat(window.getComputedStyle(el).fontSize);
+      while (el.scrollWidth > maxW && fs > 14) {
+        fs -= 1;
+        el.style.fontSize = fs + 'px';
+      }
+    }
 
     if (s.autoConfetti) {
       triggerConfetti();

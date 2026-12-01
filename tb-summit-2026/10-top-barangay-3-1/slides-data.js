@@ -7,7 +7,7 @@
     "event": "DAVNOR TB SUMMIT 2026",
     "subEvent": "Province of Davao del Norte · Provincial Health Office",
     "title": "TOP 3 OUTSTANDING BARANGAY HEALTH STATIONS",
-    "category": "GRAND PODIUM ANNOUNCEMENT",
+    "category": "DAVNOR TB SUMMIT 2026",
     "citation": "Honoring excellence in the Four TB Cascades of Care — Screening, Testing, Treatment, and Prevention — with steadfast political leadership"
   },
   {

@@ -56,11 +56,8 @@ html, body { background-color: #050506; color: var(--navy-text); }
 .award-card::before { border: 1px solid rgba(192, 196, 204, 0.35); }
 
 /* Borderless & transparent panel mode (toggleable via body.no-panel or .award-card--no-panel) */
-/* Deck 00 (program flow) centers vertically; Awarding decks (01-11) stay at the upper LED wall so stage awardees don't block text */
-body.no-panel.deck-center .slide {
-  align-items: center;
-  justify-content: center;
-}
+/* Keep logos at a constant top position across all slides (Decks 00-11) */
+body.no-panel.deck-center .slide,
 body.no-panel:not(.deck-center) .slide {
   align-items: flex-start;
   justify-content: center;
@@ -75,14 +72,19 @@ body.no-panel .award-card,
   flex-direction: column;
   align-items: center;
   text-align: center;
-  padding-top: clamp(1rem, 2vh, 2rem);
+  padding-top: clamp(1rem, 2.2vh, 2rem);
   padding-bottom: clamp(1rem, 2vh, 2rem);
 }
-body.no-panel.deck-center .award-card {
-  justify-content: center;
-}
+body.no-panel.deck-center .award-card,
 body.no-panel:not(.deck-center) .award-card {
   justify-content: flex-start;
+}
+/* Constant logo size and spacing at the top across every slide */
+body.no-panel .card-logos {
+  margin-bottom: clamp(0.45rem, 1vh, 0.9rem) !important;
+}
+body.no-panel .card-logos img {
+  height: clamp(46px, 6.2vh, 64px) !important;
 }
 body.no-panel .award-card::before,
 .award-card--no-panel::before {
@@ -248,7 +250,7 @@ body.no-panel .closing-sub {
   display: block;
 }
 
-/* Continuous photo slideshow for Pre-Program AVP Showcase */
+/* Continuous photo slideshow for Pre-Program AVP Showcase (borderless) */
 .awardee-slideshow-frame {
   position: relative;
   width: 100%;
@@ -257,9 +259,9 @@ body.no-panel .closing-sub {
   margin: clamp(0.3rem, 0.6vh, 0.6rem) auto 0;
   border-radius: 14px;
   overflow: hidden;
-  border: 1.5px solid rgba(212, 175, 55, 0.7);
-  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.7), 0 0 25px rgba(212, 175, 55, 0.2);
-  background: #05080f;
+  border: none;
+  box-shadow: none;
+  background: transparent;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -306,10 +308,14 @@ body.no-panel .closing-sub {
 }
 .awardee-photo-frame:not(.awardee-logo-frame) .awardee-photo-img {
   width: auto;
-  max-width: min(1020px, 82vw);
-  height: clamp(340px, 56vh, 620px);
+  max-width: min(980px, 80vw);
+  height: auto;
+  max-height: clamp(230px, 40vh, 410px);
   object-fit: contain;
-  background: #05080f;
+  background: transparent;
+}
+.award-card--bigger-name .awardee-name {
+  font-size: clamp(1.6rem, 2.7vw, 2.6rem);
 }
 
 /* Suspense Top 3 Podium Showcase Grid */
@@ -580,4 +586,58 @@ body.no-panel .closing-sub {
   font-size: clamp(0.75rem, 0.95vw, 0.9rem);
   color: #C0C4CC;
   text-align: center;
+}
+
+/* Revision utilities: multi-line text, single-line names, highlighted gold awards, sub-titles, represented-by */
+.awardee-name,
+.awardee-subtitle,
+.awardee-category-tag,
+.title-main-heading,
+.closing-heading {
+  white-space: pre-line;
+}
+.awardee-name--single-line {
+  white-space: nowrap !important;
+  font-size: clamp(1.1rem, 2.3vw, 2.5rem);
+  max-width: 92vw;
+}
+.awardee-line-nowrap {
+  display: inline-block;
+  white-space: nowrap;
+}
+.awardee-award-hero {
+  background: var(--tb-gold-grad);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-family: var(--font-heading, 'Cinzel', Georgia, serif);
+  font-size: clamp(1.7rem, 3.1vw, 3.1rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  white-space: pre-line;
+  max-width: min(1160px, 90vw);
+  margin: 0 auto clamp(0.45rem, 1vh, 0.85rem);
+  filter: drop-shadow(0 4px 18px rgba(0, 0, 0, 0.85));
+}
+.award-card--highlight-award .awardee-name {
+  font-size: clamp(1.3rem, 2.1vw, 2.1rem);
+}
+.awardee-title-sub {
+  font-size: clamp(1.05rem, 1.7vw, 1.65rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #E6C766;
+  margin-top: 0.15rem;
+  text-shadow: 0 2px 14px rgba(0, 0, 0, 0.85);
+}
+.awardee-represented {
+  margin-top: clamp(0.65rem, 1.3vh, 1.15rem);
+  font-size: clamp(0.95rem, 1.35vw, 1.25rem);
+  color: #F5F1E6;
+  font-weight: 500;
+  white-space: pre-line;
+  line-height: 1.45;
+  text-shadow: 0 2px 16px rgba(0, 0, 0, 0.9);
 }
