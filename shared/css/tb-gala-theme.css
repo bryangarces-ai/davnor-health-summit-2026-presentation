@@ -56,9 +56,10 @@ html, body { background-color: #050506; color: var(--navy-text); }
 .award-card::before { border: 1px solid rgba(192, 196, 204, 0.35); }
 
 /* Borderless & transparent panel mode (toggleable via body.no-panel or .award-card--no-panel) */
-/* Keep logos at a constant top position across all slides (Decks 00-11) */
-body.no-panel.deck-center .slide,
-body.no-panel:not(.deck-center) .slide {
+/* Keep logos at a constant top position across all slides (Decks 00-11).
+   Deck 00 (.deck-center) vertically centers its content below the top logos;
+   Awarding decks (01-11) stay in the upper LED wall so stage awardees don't block text. */
+body.no-panel .slide {
   align-items: flex-start;
   justify-content: center;
 }
@@ -75,13 +76,23 @@ body.no-panel .award-card,
   padding-top: clamp(1rem, 2.2vh, 2rem);
   padding-bottom: clamp(1rem, 2vh, 2rem);
 }
-body.no-panel.deck-center .award-card,
+body.no-panel.deck-center .award-card {
+  min-height: calc(100vh - 88px);
+  justify-content: flex-start;
+}
+body.no-panel.deck-center .award-card > .card-logos + * {
+  margin-top: auto;
+}
+body.no-panel.deck-center .award-card > :last-child {
+  margin-bottom: auto;
+}
 body.no-panel:not(.deck-center) .award-card {
   justify-content: flex-start;
 }
 /* Constant logo size and spacing at the top across every slide */
 body.no-panel .card-logos {
   margin-bottom: clamp(0.45rem, 1vh, 0.9rem) !important;
+  flex-shrink: 0;
 }
 body.no-panel .card-logos img {
   height: clamp(46px, 6.2vh, 64px) !important;
@@ -111,6 +122,13 @@ body.no-panel .closing-sub {
 .awardee-name {
   color: #F5F1E6;
   text-shadow: 0 2px 18px rgba(0, 0, 0, 0.6);
+  word-spacing: 0.14em;
+}
+body.no-panel.deck-center .awardee-name {
+  font-size: clamp(1.8rem, 3.2vw, 3.3rem);
+}
+body.no-panel.deck-center .awardee-subtitle {
+  font-size: clamp(1.1rem, 1.7vw, 1.65rem);
 }
 .awardee-category-tag,
 .section-badge {
