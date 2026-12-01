@@ -5,7 +5,7 @@
     "id": 0,
     "type": "title",
     "event": "DAVNOR TB SUMMIT 2026",
-    "subEvent": "Province of Davao del Norte · Provincial Health Office",
+    "subEvent": "",
     "title": "RECOGNITION OF SPECIAL AWARDS",
     "category": "DAVNOR TB SUMMIT 2026",
     "citation": "Honoring our partners, consultants, and champions in the fight to end Tuberculosis in Davao del Norte"
@@ -13,10 +13,9 @@
   {
     "id": 1,
     "type": "awardee",
-    "title": "DEPARTMENT OF HEALTH - DAVAO CENTER FOR HEALTH DEVELOPMENT",
+    "title": "DEPARTMENT OF HEALTH –\nDAVAO CENTER FOR HEALTH DEVELOPMENT",
     "number": 1,
     "category": "SPECIAL AWARD",
-    "subtitle": "RO XI",
     "categoryTag": "SPECIAL AWARD",
     "notes": "Regional Director Ellenieta HMV Gamolo — If the Reg'l. Director is not present, Ms. Evelyn U. Gelito will receive the award."
   },
@@ -24,9 +23,10 @@
     "id": 2,
     "type": "awardee",
     "title": "HANSEL V. AMOGUIS, MD, MPM",
+    "singleLine": true,
     "number": 2,
     "category": "SPECIAL AWARD",
-    "subtitle": "Head - Infectious Cluster · DOH-DCHD XI",
+    "subtitle": "Head - Infectious Cluster\nDOH-DCHD XI",
     "categoryTag": "SPECIAL AWARD",
     "notes": "Note: Cannot attend the event (per Emcee Program Guide)."
   },
@@ -34,18 +34,20 @@
     "id": 3,
     "type": "awardee",
     "title": "EVELYN UY-GELITO, RN, MPH",
+    "singleLine": true,
     "number": 3,
     "category": "SPECIAL AWARD",
-    "subtitle": "NTP Program Manager · DOH-DCHD XI",
+    "subtitle": "NTP Program Manager\nDOH-DCHD XI",
     "categoryTag": "SPECIAL AWARD"
   },
   {
     "id": 4,
     "type": "awardee",
     "title": "JORDAN V. KINTANAR, RMT",
+    "singleLine": true,
     "number": 4,
     "category": "SPECIAL AWARD",
-    "subtitle": "NTP Med Tech Coordinator · DOH-DCHD XI",
+    "subtitle": "NTP Med Tech Coordinator\nDOH-DCHD XI",
     "categoryTag": "SPECIAL AWARD"
   },
   {
@@ -69,81 +71,90 @@
     "id": 6,
     "type": "awardee",
     "title": "HON. LOU C. SUAYBAGUIO, REE, RN",
+    "singleLine": true,
     "number": 6,
     "category": "SPECIAL AWARD",
-    "subtitle": "Board Member District I · Chairperson - Committee on Health",
+    "subtitle": "Board Member District I\nChairperson - Committee on Health",
     "categoryTag": "SPECIAL AWARD"
   },
   {
     "id": 7,
     "type": "awardee",
     "title": "GLENN A. PONO, MD, FPCP, FPCCP",
+    "singleLine": true,
     "number": 7,
     "category": "SPECIAL AWARD",
-    "subtitle": "Internal Medicine / Pulmonologist · Davao del Norte TB Consultant",
+    "subtitle": "Internal Medicine / Pulmonologist\nDavao del Norte TB Consultant",
     "categoryTag": "SPECIAL AWARD"
   },
   {
     "id": 8,
     "type": "awardee",
     "title": "JANICE G. ESPARAGOZA, MD, FPCR, FUSP",
+    "singleLine": true,
     "number": 8,
     "category": "SPECIAL AWARD",
-    "subtitle": "Radiologist · Davao del Norte TB Consultant",
+    "subtitle": "Radiologist\nDavao del Norte TB Consultant",
     "categoryTag": "SPECIAL AWARD"
   },
   {
     "id": 9,
     "type": "awardee",
     "title": "MARIA VICTORIA L. LEGASPI, MD, FPCP, FPCCP, FCCP",
+    "singleLine": true,
     "number": 9,
     "category": "SPECIAL AWARD",
-    "subtitle": "Internal Medicine / Pulmonologist · Davao del Norte TB Consultant",
+    "subtitle": "Internal Medicine / Pulmonologist\nDavao del Norte TB Consultant",
     "categoryTag": "SPECIAL AWARD"
   },
   {
     "id": 10,
     "type": "awardee",
     "title": "JEORGIE ARVIN S. LEGASPI, DPCOM, FPSMS, MAHA",
+    "singleLine": true,
     "number": 10,
     "category": "SPECIAL AWARD",
-    "subtitle": "Internal Medicine / Occupational Medicine · Davao del Norte TB Consultant",
+    "subtitle": "Internal Medicine / Occupational Medicine\nDavao del Norte TB Consultant",
     "categoryTag": "SPECIAL AWARD"
   },
   {
     "id": 11,
     "type": "awardee",
     "title": "JOEBELLE MAY GALANG-DELA CRUZ, MD, MPM, FPAFP",
+    "singleLine": true,
     "number": 11,
     "category": "SPECIAL AWARD",
-    "subtitle": "Vice Chairperson · Davao del Norte TB Medical Advisory Committee · DRMC",
+    "subtitle": "Vice Chairperson\nDavao del Norte TB Medical Advisory Committee\nDRMC",
     "categoryTag": "SPECIAL AWARD"
   },
   {
     "id": 12,
     "type": "awardee",
     "title": "VIKKI DARL R. RODRIGUEZ, MD, FPCP, DPSMID",
+    "singleLine": true,
     "number": 12,
     "category": "SPECIAL AWARD",
-    "subtitle": "Member · Davao del Norte TB Medical Advisory Committee · DRMC",
+    "subtitle": "Member\nDavao del Norte TB Medical Advisory Committee\nDRMC",
     "categoryTag": "SPECIAL AWARD"
   },
   {
     "id": 13,
     "type": "awardee",
     "title": "LOUELYN H. EXALA, MD, DBCOM",
+    "singleLine": true,
     "number": 13,
     "category": "SPECIAL AWARD",
-    "subtitle": "Member · Davao del Norte TB Medical Advisory Committee · RHU Kapalong",
+    "subtitle": "Member\nDavao del Norte TB Medical Advisory Committee\nRHU Kapalong",
     "categoryTag": "SPECIAL AWARD"
   },
   {
     "id": 14,
     "type": "awardee",
     "title": "DEVELOPMENT MANAGEMENT OFFICERS (DMOS)",
+    "singleLine": true,
     "number": 14,
     "category": "SPECIAL AWARD",
-    "subtitle": "DOH Provincial Health Team · Province of Davao del Norte",
+    "subtitle": "DOH Provincial Health Team\nProvince of Davao del Norte",
     "citations": [
       "VERGEL JAY T. BAUTISTA, MD, MPM — DMO V / Provincial Health Team Leader",
       "ENGR. LORENA M. ORILLA, MPA — Development Management Officer",
@@ -156,19 +167,21 @@
   {
     "id": 15,
     "type": "awardee",
-    "title": "PROVINCIAL SOCIAL WELFARE DEVELOPMENT OFFICE",
+    "title": "PROVINCIAL SOCIAL WELFARE\nDEVELOPMENT OFFICE",
+    "firstLineNoWrap": true,
     "number": 15,
     "category": "SPECIAL AWARD",
-    "subtitle": "ROSALINDA O. RAPISTA, RSW, MPA · P. G. Dept. Head",
+    "subtitle": "ROSALINDA O. RAPISTA, RSW, MPA\nP. G. Dept. Head",
     "categoryTag": "SPECIAL AWARD"
   },
   {
     "id": 16,
     "type": "awardee",
-    "title": "PROVINCIAL ECONOMIC ENTERPRISE DEVELOPMENT OFFICE",
+    "title": "PROVINCIAL ECONOMIC ENTERPRISE\nDEVELOPMENT OFFICE",
+    "firstLineNoWrap": true,
     "number": 16,
     "category": "SPECIAL AWARD",
-    "subtitle": "DOMINIC R. BASALO, MD, MPM · P. G. Dept. Head",
+    "subtitle": "DOMINIC R. BASALO, MD, MPM\nP. G. Dept. Head",
     "categoryTag": "SPECIAL AWARD"
   },
   {

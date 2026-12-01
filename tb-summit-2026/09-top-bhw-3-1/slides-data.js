@@ -7,7 +7,7 @@
     "event": "DAVNOR TB SUMMIT 2026",
     "subEvent": "Province of Davao del Norte · Provincial Health Office",
     "title": "TOP 3 OUTSTANDING BARANGAY HEALTH WORKERS",
-    "category": "GRAND PODIUM ANNOUNCEMENT",
+    "category": "DAVNOR TB SUMMIT 2026",
     "citation": "Celebrating the highest achievers in frontline TB case finding, community mobilization, and patient adherence across Davao del Norte"
   },
   {
@@ -67,7 +67,7 @@
     "title": "LUZVIMINDA C. MELLEJOR",
     "number": 3,
     "category": "TOP 3 OUTSTANDING BARANGAY HEALTH WORKER",
-    "subtitle": "Barangay Ising · Municipality of Carmen · Overall Score: 73/100",
+    "subtitle": "Barangay Ising · Municipality of Carmen · Overall Score: 75/100",
     "image": "../assets/photos/bhw_top3_mellejor.jpg",
     "autoConfetti": true,
     "categoryTag": "🥉 3RD PLACE"
@@ -108,7 +108,7 @@
     "title": "EVELYN M. ECHALAS",
     "number": 5,
     "category": "TOP 2 OUTSTANDING BARANGAY HEALTH WORKER",
-    "subtitle": "Barangay Cambanogoy · Municipality of Asuncion · Overall Score: 74/100",
+    "subtitle": "Barangay Cambanogoy · Municipality of Asuncion · Overall Score: 76/100",
     "image": "../assets/photos/bhw_top2_echalas.jpg",
     "autoConfetti": true,
     "categoryTag": "🥈 2ND PLACE"
@@ -158,7 +158,7 @@
   {
     "id": 8,
     "type": "closing",
-    "title": "MABUHAY ANG ATING MGA BARANGAY HEALTH WORKERS!",
+    "title": "CONGRATULATIONS TO OUR CHAMPION BARANGAY HEALTH WORKERS",
     "subtitle": "DAVNOR TB SUMMIT 2026",
     "citation": "In grateful recognition of your outstanding dedication, compassion, and exemplary service in achieving a TB-free Davao del Norte."
   }

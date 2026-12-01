@@ -15,8 +15,10 @@
     "type": "awardee",
     "title": "PHILIPPINE TUBERCULOSIS SOCIETY, INC. — TAGUM BRANCH",
     "number": 1,
+    "highlightAward": true,
+    "noLogo": true,
     "category": "HIGHEST NUMBER OF ENROLLED TB CASES — ALL FORMS",
-    "subtitle": "567 Cases Enrolled in 2025 · High-Impact Treatment Network",
+    "subtitle": "567 Cases Enrolled in 2025",
     "categoryTag": "INDICATOR AWARD 01"
   },
   {
@@ -24,8 +26,10 @@
     "type": "awardee",
     "title": "MUNICIPAL HEALTH OFFICE OF KAPALONG",
     "number": 2,
+    "highlightAward": true,
+    "noLogo": true,
     "category": "HIGHEST TB CASE NOTIFICATION RATE",
-    "subtitle": "580 per 100,000 Population in 2025 · Intensive Surveillance",
+    "subtitle": "580 per 100,000 Population in 2025",
     "categoryTag": "INDICATOR AWARD 02"
   },
   {
@@ -33,8 +37,10 @@
     "type": "awardee",
     "title": "MUNICIPAL HEALTH OFFICE OF KAPALONG",
     "number": 3,
+    "highlightAward": true,
+    "noLogo": true,
     "category": "HIGHEST TB TREATMENT COVERAGE RATE",
-    "subtitle": "90.28% in 2025 · Benchmark Performance",
+    "subtitle": "90.28% in 2025",
     "categoryTag": "INDICATOR AWARD 03"
   },
   {
@@ -42,8 +48,10 @@
     "type": "awardee",
     "title": "CITY HEALTH OFFICE OF TAGUM",
     "number": 4,
+    "highlightAward": true,
+    "noLogo": true,
     "category": "HIGHEST NUMBER OF ENROLLED AND TREATED TB IN CHILDREN CASES",
-    "subtitle": "48 Cases in 2025 · Pediatric TB Protection & Early Care",
+    "subtitle": "45 Cases in 2025",
     "categoryTag": "INDICATOR AWARD 04"
   },
   {
@@ -51,8 +59,10 @@
     "type": "awardee",
     "title": "CITY HEALTH OFFICE OF PANABO",
     "number": 5,
+    "highlightAward": true,
+    "noLogo": true,
     "category": "HIGHEST NUMBER OF CURED DS-TB CASES",
-    "subtitle": "242 Cured Cases in 2025 (Cohort 2024) · Dedicated Patient Adherence",
+    "subtitle": "242 Cases in 2025 (Cohort 2024)",
     "categoryTag": "INDICATOR AWARD 05"
   },
   {
@@ -60,6 +70,8 @@
     "type": "awardee",
     "title": "PHILIPPINE TUBERCULOSIS SOCIETY, INC. — TAGUM BRANCH",
     "number": 6,
+    "highlightAward": true,
+    "noLogo": true,
     "category": "HIGHEST NUMBER OF SUCCESSFULLY TREATED DS-TB CASES",
     "subtitle": "518 Successfully Treated Cases in 2025 (Cohort 2024)",
     "categoryTag": "INDICATOR AWARD 06"
@@ -69,8 +81,10 @@
     "type": "awardee",
     "title": "MUNICIPAL HEALTH OFFICE OF SAWATA",
     "number": 7,
+    "highlightAward": true,
+    "noLogo": true,
     "category": "HIGHEST DS-TB CURE RATE",
-    "subtitle": "97% in 2025 (Cohort 2024) · High Cure Rate Performance",
+    "subtitle": "97% in 2025 (Cohort 2024)",
     "categoryTag": "INDICATOR AWARD 07"
   },
   {
@@ -78,17 +92,21 @@
     "type": "awardee",
     "title": "MUNICIPAL HEALTH OFFICE OF SAWATA",
     "number": 8,
+    "highlightAward": true,
+    "noLogo": true,
     "category": "HIGHEST DS-TB TREATMENT SUCCESS RATE",
-    "subtitle": "100% DS-TB Treatment Success Rate in 2025 (Cohort 2024) · Flawless Retention",
+    "subtitle": "100% in 2025 (Cohort 2024)",
     "categoryTag": "INDICATOR AWARD 08"
   },
   {
     "id": 9,
     "type": "awardee",
-    "title": "MUNICIPAL HEALTH OFFICE OF KAPALONG",
+    "title": "MUNICIPAL HEALTH OFFICE OF CARMEN",
     "number": 9,
+    "highlightAward": true,
+    "noLogo": true,
     "category": "HIGHEST NUMBER OF CLOSE CONTACTS PROVIDED WITH TB PREVENTIVE TREATMENT",
-    "subtitle": "255 Close Contacts Provided with TB Preventive Treatment (TPT) in 2025",
+    "subtitle": "255 Cases in 2025",
     "categoryTag": "INDICATOR AWARD 09"
   },
   {
@@ -96,8 +114,10 @@
     "type": "awardee",
     "title": "MUNICIPAL HEALTH OFFICE OF KAPALONG",
     "number": 10,
-    "category": "100% PICT COVERAGE RATE WITH HIGHEST TB PATIENTS TESTED FOR HIV",
-    "subtitle": "435 Cases in 2025 · 100% Provider-Initiated Counseling & Testing",
+    "highlightAward": true,
+    "noLogo": true,
+    "category": "100% PICT COVERAGE RATE WITH THE HIGHEST NUMBER OF TB PATIENTS TESTED FOR HIV",
+    "subtitle": "435 Cases in 2025",
     "categoryTag": "INDICATOR AWARD 10"
   },
   {
@@ -105,8 +125,10 @@
     "type": "awardee",
     "title": "PHILIPPINE TUBERCULOSIS SOCIETY, INC. — TAGUM BRANCH",
     "number": 11,
+    "highlightAward": true,
+    "noLogo": true,
     "category": "HIGHEST NUMBER OF ELIGIBLE TB PATIENTS TESTED FOR DIABETES",
-    "subtitle": "555 Eligible Patients Tested for Diabetes in 2025 · Comprehensive Screening",
+    "subtitle": "555 Cases in 2025",
     "categoryTag": "INDICATOR AWARD 11"
   },
   {
@@ -114,8 +136,10 @@
     "type": "awardee",
     "title": "CITY HEALTH OFFICE OF PANABO",
     "number": 12,
+    "highlightAward": true,
+    "noLogo": true,
     "category": "HIGHEST NUMBER OF SPUTUM-SMEARED TESTED",
-    "subtitle": "864 Sputum Smear Tests Completed in 2025 · Relentless Surveillance",
+    "subtitle": "864 Cases in 2025",
     "categoryTag": "INDICATOR AWARD 12"
   },
   {
@@ -123,17 +147,21 @@
     "type": "awardee",
     "title": "CITY HEALTH OFFICE OF TAGUM",
     "number": 13,
+    "highlightAward": true,
+    "noLogo": true,
     "category": "TOP PERFORMING RAPID TB DIAGNOSTIC LABORATORY (RTDL) IN DAVAO DEL NORTE",
-    "subtitle": "3,389 Presumptive TB Patients Tested in 2025 · High-Volume Diagnostic Hub",
+    "subtitle": "3,369 Presumptive TB Patients Tested in 2025",
     "categoryTag": "INDICATOR AWARD 13"
   },
   {
     "id": 14,
     "type": "awardee",
     "title": "DAVAO REGIONAL MEDICAL CENTER",
+    "singleLine": true,
     "number": 14,
-    "category": "OUTSTANDING RAPID TB DIAGNOSTIC LABORATORY (RTDL) SERVICE AWARD",
-    "subtitle": "Exemplary Diagnostic Excellence · Referral & Molecular Hub of Davao del Norte",
+    "highlightAward": true,
+    "noLogo": true,
+    "category": "SPECIAL COMMENDATION AWARD\nOUTSTANDING RAPID TB DIAGNOSTIC LABORATORY (RTDL) SERVICE AWARD",
     "categoryTag": "SPECIAL COMMENDATION"
   },
   {

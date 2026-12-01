@@ -5,8 +5,8 @@
     "id": 0,
     "type": "title",
     "event": "DAVNOR TB SUMMIT 2026",
-    "subEvent": "Province of Davao del Norte · Provincial Health Office",
-    "title": "SPECIAL AWARDS — REFERRING FACILITIES",
+    "subEvent": "",
+    "title": "SPECIAL AWARDS\nREFERRING FACILITIES",
     "category": "DAVNOR TB SUMMIT 2026",
     "citation": "Recognizing dedicated hospitals, private medical centers, and detention facilities in presumptive TB identification and referral"
   },
@@ -16,7 +16,6 @@
     "title": "DAVAO DEL NORTE HOSPITAL — CARMEN ZONE",
     "number": 1,
     "category": "REFERRING HOSPITAL",
-    "subtitle": "Carmen, Davao del Norte",
     "categoryTag": "REFERRING FACILITY"
   },
   {
@@ -178,7 +177,6 @@
     "title": "DAVAO DEL NORTE PROVINCIAL REHABILITATION CENTER",
     "number": 19,
     "category": "DETENTION FACILITY",
-    "subtitle": "PS Tristan C. Agag, RN · Provincial Rehabilitation Center",
     "image": "../assets/photos/jail_davnor_prc.jpg",
     "categoryTag": "JAILS & CORRECTIONS"
   },
@@ -188,7 +186,6 @@
     "title": "TAGUM CITY DISTRICT JAIL — MALE DORMITORY",
     "number": 20,
     "category": "DETENTION FACILITY",
-    "subtitle": "SJO4 Jonathan D. Almonares, RN · Bureau of Jail Management and Penology",
     "image": "../assets/photos/jail_tagum.jpg",
     "categoryTag": "JAILS & CORRECTIONS"
   },
@@ -198,7 +195,6 @@
     "title": "TAGUM CITY DISTRICT JAIL — FEMALE DORMITORY",
     "number": 21,
     "category": "DETENTION FACILITY",
-    "subtitle": "JO2 Jenny Ann C. Melendrez, RN · Bureau of Jail Management and Penology",
     "image": "../assets/photos/jail_tagum.jpg",
     "categoryTag": "JAILS & CORRECTIONS"
   },
@@ -208,7 +204,6 @@
     "title": "PANABO CITY DISTRICT JAIL",
     "number": 22,
     "category": "DETENTION FACILITY",
-    "subtitle": "SJO4 Henry Aguisando, RN · Bureau of Jail Management and Penology",
     "image": "../assets/photos/jail_panabo.jpg",
     "categoryTag": "JAILS & CORRECTIONS"
   },
@@ -218,7 +213,6 @@
     "title": "SAMAL CITY JAIL",
     "number": 23,
     "category": "DETENTION FACILITY",
-    "subtitle": "JO2 Karland Dale C. Balon, RN · Bureau of Jail Management and Penology",
     "image": "../assets/photos/jail_samal.jpg",
     "categoryTag": "JAILS & CORRECTIONS"
   },

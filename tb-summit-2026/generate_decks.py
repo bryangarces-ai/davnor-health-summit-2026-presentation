@@ -46,10 +46,11 @@ DECKS_CONFIG = [
             {
                 "id": 2,
                 "type": "awardee",
-                "title": "MS. RAYCHELLE M. ABUDA, RN, MAN",
+                "title": "RAYCHELLE M. ABUDA, RN, MAN",
+                "singleLine": True,
                 "number": 2,
-                "category": "ECUMENICAL INVOCATION & PRAYER",
-                "subtitle": "NTP Nurse Coordinator · Municipality of Sto. Tomas, Davao del Norte",
+                "category": "INVOCATION",
+                "subtitle": "NTP Nurse Coordinator\nMunicipality of Sto. Tomas, Davao del Norte",
                 "categoryTag": "INVOCATION"
             },
             {
@@ -192,67 +193,82 @@ DECKS_CONFIG = [
                 "title": "DR. ALFREDO A. LACERONA",
                 "number": 17,
                 "category": "WELCOME REMARKS",
-                "subtitle": "Provincial Health Officer II · Province of Davao del Norte",
+                "subtitle": "Provincial Health Officer II",
                 "categoryTag": "WELCOME ADDRESS"
             },
             {
                 "id": 18,
                 "type": "awardee",
-                "title": "HON. EDWIN I. JUBAHIB & HON. CLARICE T. JUBAHIB",
+                "title": "HON. EDWIN I. JUBAHIB, MMPA",
+                "singleLine": True,
                 "number": 18,
                 "category": "INSPIRATIONAL MESSAGE",
-                "subtitle": "Provincial Governor & Provincial Vice-Governor · Province of Davao del Norte",
+                "subtitle": "Provincial Governor",
                 "categoryTag": "PROVINCIAL LEADERSHIP"
             },
             {
                 "id": 19,
                 "type": "awardee",
-                "title": "DR. JOSEPHINE THERESE P. PARREÑAS",
+                "title": "HON. CLARICE T. JUBAHIB",
+                "singleLine": True,
                 "number": 19,
-                "category": "RATIONALE OF THE SUMMIT",
-                "categoryTag": "RATIONALE"
+                "category": "INSPIRATIONAL MESSAGE",
+                "subtitle": "Provincial Vice-Governor",
+                "categoryTag": "PROVINCIAL LEADERSHIP"
             },
             {
                 "id": 20,
                 "type": "awardee",
-                "title": "HON. LOU C. SUAYBAGUIO, REE, RN",
+                "title": "DR. JOSEPHINE THERESE P. PARREÑAS",
+                "singleLine": True,
                 "number": 20,
-                "category": "MESSAGE OF SUPPORT",
-                "subtitle": "Board Member District 1 · Chairperson – Committee on Health, Davao del Norte",
-                "categoryTag": "MESSAGE OF SUPPORT"
+                "category": "RATIONALE OF THE SUMMIT",
+                "subtitle": "Provincial Health Officer I",
+                "categoryTag": "RATIONALE"
             },
             {
                 "id": 21,
                 "type": "awardee",
-                "title": "PHOENIXES DANCE CREW",
+                "title": "HON. LOU C. SUAYBAGUIO, REE, RN",
+                "singleLine": True,
                 "number": 21,
-                "category": "INTERMISSION NUMBER",
-                "categoryTag": "INTERMISSION NUMBER"
+                "category": "MESSAGE OF SUPPORT",
+                "subtitle": "Board Member District 1\nChairperson – Committee on Health",
+                "categoryTag": "MESSAGE OF SUPPORT"
             },
             {
                 "id": 22,
                 "type": "awardee",
-                "title": "DIR. ELLENIETA HMV N. GAMOLO, MD, MPH, CESO IV",
+                "title": "PHOENIXES DANCE CREW",
                 "number": 22,
-                "category": "KEYNOTE MESSAGE",
-                "subtitle": "OIC-Regional Director · DOH Davao Center for Health Development (DCHD XI)",
-                "categoryTag": "KEYNOTE SPEAKER",
-                "citation": "TB Investment for END TB Strategy Roadmap"
+                "category": "INTERMISSION NUMBER",
+                "categoryTag": "INTERMISSION NUMBER"
             },
             {
                 "id": 23,
                 "type": "awardee",
-                "title": "COMMITMENT TOWARDS A TB-FREE DAVAO DEL NORTE",
+                "title": "DIR. ELLENIETA HMV N. GAMOLO, MD, MPH, CESO IV",
+                "singleLine": True,
                 "number": 23,
-                "category": "COMMITMENT CEREMONY",
-                "subtitle": "Ms. Glomerlina A. Laag, RN · Provincial NTP Nurse Coordinator",
-                "categoryTag": "CALL TO ACTION"
+                "category": "KEYNOTE MESSAGE",
+                "subtitle": "OIC-Regional Director\nDOH Davao Center for Health Development (DCHD XI)",
+                "representedBy": "Represented by Vergel Jay T. Bautista, MD, MPM\nProvincial Health Team Leader",
+                "categoryTag": "KEYNOTE SPEAKER"
             },
             {
                 "id": 24,
+                "type": "awardee",
+                "title": "COMMITMENT TOWARDS A\nTB-FREE DAVAO DEL NORTE",
+                "number": 24,
+                "category": "COMMITMENT CEREMONY",
+                "subtitle": "Glomerlina A. Laag, RN\nProvincial NTP Nurse Coordinator",
+                "categoryTag": "CALL TO ACTION"
+            },
+            {
+                "id": 25,
                 "type": "pledge",
                 "title": "PLEDGE OF COMMITMENT",
-                "number": 24,
+                "number": 25,
                 "category": "CEREMONIAL SIGNING & RECITATION",
                 "subtitle": "Towards a TB-Free Davao del Norte and a TB-Free Philippines",
                 "categoryTag": "ONE PROVINCE. ONE MISSION. ONE COMMITMENT: END TB.",
@@ -273,18 +289,9 @@ DECKS_CONFIG = [
                 ]
             },
             {
-                "id": 25,
-                "type": "awardee",
-                "title": "HEAD TURNER OF THE NIGHT",
-                "number": 25,
-                "category": "STYLE SPOTLIGHT AWARDS",
-                "largeTitle": True,
-                "categoryTag": "STYLE SPOTLIGHT"
-            },
-            {
                 "id": 26,
                 "type": "awardee",
-                "title": "RED CARPET ROYALTY OF THE NIGHT",
+                "title": "HEAD TURNER OF THE NIGHT",
                 "number": 26,
                 "category": "STYLE SPOTLIGHT AWARDS",
                 "largeTitle": True,
@@ -293,7 +300,7 @@ DECKS_CONFIG = [
             {
                 "id": 27,
                 "type": "awardee",
-                "title": "STAR OF THE NIGHT",
+                "title": "RED CARPET ROYALTY OF THE NIGHT",
                 "number": 27,
                 "category": "STYLE SPOTLIGHT AWARDS",
                 "largeTitle": True,
@@ -302,23 +309,32 @@ DECKS_CONFIG = [
             {
                 "id": 28,
                 "type": "awardee",
-                "title": "RUBY D. ROSAL, RMT",
+                "title": "STAR OF THE NIGHT",
                 "number": 28,
-                "category": "CLOSING REMARKS",
-                "subtitle": "Medical Technologist II · Provincial NTP Med Tech Coordinator",
-                "categoryTag": "CLOSING REMARKS"
+                "category": "STYLE SPOTLIGHT AWARDS",
+                "largeTitle": True,
+                "categoryTag": "STYLE SPOTLIGHT"
             },
             {
                 "id": 29,
                 "type": "awardee",
-                "title": "OFFICIAL CLOSING PHOTO OPPORTUNITY",
+                "title": "RUBY D. ROSAL, RMT",
                 "number": 29,
-                "category": "PHOTO OPPORTUNITY",
-                "subtitle": "Davao del Norte END TB Summit 2026 · All Delegates and Partners",
-                "categoryTag": "COMMEMORATIVE PHOTO"
+                "category": "CLOSING REMARKS",
+                "subtitle": "Medical Technologist II\nProvincial NTP Med Tech Coordinator",
+                "categoryTag": "CLOSING REMARKS"
             },
             {
                 "id": 30,
+                "type": "awardee",
+                "title": "OFFICIAL CLOSING PHOTO OPPORTUNITY",
+                "number": 30,
+                "category": "PHOTO OPPORTUNITY",
+                "subtitle": "Davao del Norte END TB Summit 2026\nAll Delegates and Partners",
+                "categoryTag": "COMMEMORATIVE PHOTO"
+            },
+            {
+                "id": 31,
                 "type": "closing",
                 "title": "TOGETHER, WE CAN END TB!",
                 "subtitle": "ONE PROVINCE. ONE MISSION. ONE COMMITMENT: END TB."
@@ -340,7 +356,7 @@ DECKS_CONFIG = [
                 "id": 0,
                 "type": "title",
                 "event": "DAVNOR TB SUMMIT 2026",
-                "subEvent": "Province of Davao del Norte · Provincial Health Office",
+                "subEvent": "",
                 "title": "RECOGNITION OF SPECIAL AWARDS",
                 "category": "DAVNOR TB SUMMIT 2026",
                 "citation": "Honoring our partners, consultants, and champions in the fight to end Tuberculosis in Davao del Norte"
@@ -348,10 +364,9 @@ DECKS_CONFIG = [
             {
                 "id": 1,
                 "type": "awardee",
-                "title": "DEPARTMENT OF HEALTH - DAVAO CENTER FOR HEALTH DEVELOPMENT",
+                "title": "DEPARTMENT OF HEALTH –\nDAVAO CENTER FOR HEALTH DEVELOPMENT",
                 "number": 1,
                 "category": "SPECIAL AWARD",
-                "subtitle": "RO XI",
                 "categoryTag": "SPECIAL AWARD",
                 "notes": "Regional Director Ellenieta HMV Gamolo — If the Reg'l. Director is not present, Ms. Evelyn U. Gelito will receive the award."
             },
@@ -359,9 +374,10 @@ DECKS_CONFIG = [
                 "id": 2,
                 "type": "awardee",
                 "title": "HANSEL V. AMOGUIS, MD, MPM",
+                "singleLine": True,
                 "number": 2,
                 "category": "SPECIAL AWARD",
-                "subtitle": "Head - Infectious Cluster · DOH-DCHD XI",
+                "subtitle": "Head - Infectious Cluster\nDOH-DCHD XI",
                 "categoryTag": "SPECIAL AWARD",
                 "notes": "Note: Cannot attend the event (per Emcee Program Guide)."
             },
@@ -369,18 +385,20 @@ DECKS_CONFIG = [
                 "id": 3,
                 "type": "awardee",
                 "title": "EVELYN UY-GELITO, RN, MPH",
+                "singleLine": True,
                 "number": 3,
                 "category": "SPECIAL AWARD",
-                "subtitle": "NTP Program Manager · DOH-DCHD XI",
+                "subtitle": "NTP Program Manager\nDOH-DCHD XI",
                 "categoryTag": "SPECIAL AWARD"
             },
             {
                 "id": 4,
                 "type": "awardee",
                 "title": "JORDAN V. KINTANAR, RMT",
+                "singleLine": True,
                 "number": 4,
                 "category": "SPECIAL AWARD",
-                "subtitle": "NTP Med Tech Coordinator · DOH-DCHD XI",
+                "subtitle": "NTP Med Tech Coordinator\nDOH-DCHD XI",
                 "categoryTag": "SPECIAL AWARD"
             },
             {
@@ -404,81 +422,90 @@ DECKS_CONFIG = [
                 "id": 6,
                 "type": "awardee",
                 "title": "HON. LOU C. SUAYBAGUIO, REE, RN",
+                "singleLine": True,
                 "number": 6,
                 "category": "SPECIAL AWARD",
-                "subtitle": "Board Member District I · Chairperson - Committee on Health",
+                "subtitle": "Board Member District I\nChairperson - Committee on Health",
                 "categoryTag": "SPECIAL AWARD"
             },
             {
                 "id": 7,
                 "type": "awardee",
                 "title": "GLENN A. PONO, MD, FPCP, FPCCP",
+                "singleLine": True,
                 "number": 7,
                 "category": "SPECIAL AWARD",
-                "subtitle": "Internal Medicine / Pulmonologist · Davao del Norte TB Consultant",
+                "subtitle": "Internal Medicine / Pulmonologist\nDavao del Norte TB Consultant",
                 "categoryTag": "SPECIAL AWARD"
             },
             {
                 "id": 8,
                 "type": "awardee",
                 "title": "JANICE G. ESPARAGOZA, MD, FPCR, FUSP",
+                "singleLine": True,
                 "number": 8,
                 "category": "SPECIAL AWARD",
-                "subtitle": "Radiologist · Davao del Norte TB Consultant",
+                "subtitle": "Radiologist\nDavao del Norte TB Consultant",
                 "categoryTag": "SPECIAL AWARD"
             },
             {
                 "id": 9,
                 "type": "awardee",
                 "title": "MARIA VICTORIA L. LEGASPI, MD, FPCP, FPCCP, FCCP",
+                "singleLine": True,
                 "number": 9,
                 "category": "SPECIAL AWARD",
-                "subtitle": "Internal Medicine / Pulmonologist · Davao del Norte TB Consultant",
+                "subtitle": "Internal Medicine / Pulmonologist\nDavao del Norte TB Consultant",
                 "categoryTag": "SPECIAL AWARD"
             },
             {
                 "id": 10,
                 "type": "awardee",
                 "title": "JEORGIE ARVIN S. LEGASPI, DPCOM, FPSMS, MAHA",
+                "singleLine": True,
                 "number": 10,
                 "category": "SPECIAL AWARD",
-                "subtitle": "Internal Medicine / Occupational Medicine · Davao del Norte TB Consultant",
+                "subtitle": "Internal Medicine / Occupational Medicine\nDavao del Norte TB Consultant",
                 "categoryTag": "SPECIAL AWARD"
             },
             {
                 "id": 11,
                 "type": "awardee",
                 "title": "JOEBELLE MAY GALANG-DELA CRUZ, MD, MPM, FPAFP",
+                "singleLine": True,
                 "number": 11,
                 "category": "SPECIAL AWARD",
-                "subtitle": "Vice Chairperson · Davao del Norte TB Medical Advisory Committee · DRMC",
+                "subtitle": "Vice Chairperson\nDavao del Norte TB Medical Advisory Committee\nDRMC",
                 "categoryTag": "SPECIAL AWARD"
             },
             {
                 "id": 12,
                 "type": "awardee",
                 "title": "VIKKI DARL R. RODRIGUEZ, MD, FPCP, DPSMID",
+                "singleLine": True,
                 "number": 12,
                 "category": "SPECIAL AWARD",
-                "subtitle": "Member · Davao del Norte TB Medical Advisory Committee · DRMC",
+                "subtitle": "Member\nDavao del Norte TB Medical Advisory Committee\nDRMC",
                 "categoryTag": "SPECIAL AWARD"
             },
             {
                 "id": 13,
                 "type": "awardee",
                 "title": "LOUELYN H. EXALA, MD, DBCOM",
+                "singleLine": True,
                 "number": 13,
                 "category": "SPECIAL AWARD",
-                "subtitle": "Member · Davao del Norte TB Medical Advisory Committee · RHU Kapalong",
+                "subtitle": "Member\nDavao del Norte TB Medical Advisory Committee\nRHU Kapalong",
                 "categoryTag": "SPECIAL AWARD"
             },
             {
                 "id": 14,
                 "type": "awardee",
                 "title": "DEVELOPMENT MANAGEMENT OFFICERS (DMOS)",
+                "singleLine": True,
                 "number": 14,
                 "category": "SPECIAL AWARD",
-                "subtitle": "DOH Provincial Health Team · Province of Davao del Norte",
+                "subtitle": "DOH Provincial Health Team\nProvince of Davao del Norte",
                 "citations": [
                     "VERGEL JAY T. BAUTISTA, MD, MPM — DMO V / Provincial Health Team Leader",
                     "ENGR. LORENA M. ORILLA, MPA — Development Management Officer",
@@ -491,19 +518,21 @@ DECKS_CONFIG = [
             {
                 "id": 15,
                 "type": "awardee",
-                "title": "PROVINCIAL SOCIAL WELFARE DEVELOPMENT OFFICE",
+                "title": "PROVINCIAL SOCIAL WELFARE\nDEVELOPMENT OFFICE",
+                "firstLineNoWrap": True,
                 "number": 15,
                 "category": "SPECIAL AWARD",
-                "subtitle": "ROSALINDA O. RAPISTA, RSW, MPA · P. G. Dept. Head",
+                "subtitle": "ROSALINDA O. RAPISTA, RSW, MPA\nP. G. Dept. Head",
                 "categoryTag": "SPECIAL AWARD"
             },
             {
                 "id": 16,
                 "type": "awardee",
-                "title": "PROVINCIAL ECONOMIC ENTERPRISE DEVELOPMENT OFFICE",
+                "title": "PROVINCIAL ECONOMIC ENTERPRISE\nDEVELOPMENT OFFICE",
+                "firstLineNoWrap": True,
                 "number": 16,
                 "category": "SPECIAL AWARD",
-                "subtitle": "DOMINIC R. BASALO, MD, MPM · P. G. Dept. Head",
+                "subtitle": "DOMINIC R. BASALO, MD, MPM\nP. G. Dept. Head",
                 "categoryTag": "SPECIAL AWARD"
             },
             {
@@ -530,8 +559,8 @@ DECKS_CONFIG = [
                 "id": 0,
                 "type": "title",
                 "event": "DAVNOR TB SUMMIT 2026",
-                "subEvent": "Province of Davao del Norte · Provincial Health Office",
-                "title": "SPECIAL AWARDS — REFERRING FACILITIES",
+                "subEvent": "",
+                "title": "SPECIAL AWARDS\nREFERRING FACILITIES",
                 "category": "DAVNOR TB SUMMIT 2026",
                 "citation": "Recognizing dedicated hospitals, private medical centers, and detention facilities in presumptive TB identification and referral"
             },
@@ -541,7 +570,6 @@ DECKS_CONFIG = [
                 "title": "DAVAO DEL NORTE HOSPITAL — CARMEN ZONE",
                 "number": 1,
                 "category": "REFERRING HOSPITAL",
-                "subtitle": "Carmen, Davao del Norte",
                 "categoryTag": "REFERRING FACILITY"
             },
             {
@@ -703,7 +731,6 @@ DECKS_CONFIG = [
                 "title": "DAVAO DEL NORTE PROVINCIAL REHABILITATION CENTER",
                 "number": 19,
                 "category": "DETENTION FACILITY",
-                "subtitle": "PS Tristan C. Agag, RN · Provincial Rehabilitation Center",
                 "image": "../assets/photos/jail_davnor_prc.jpg",
                 "categoryTag": "JAILS & CORRECTIONS"
             },
@@ -713,7 +740,6 @@ DECKS_CONFIG = [
                 "title": "TAGUM CITY DISTRICT JAIL — MALE DORMITORY",
                 "number": 20,
                 "category": "DETENTION FACILITY",
-                "subtitle": "SJO4 Jonathan D. Almonares, RN · Bureau of Jail Management and Penology",
                 "image": "../assets/photos/jail_tagum.jpg",
                 "categoryTag": "JAILS & CORRECTIONS"
             },
@@ -723,7 +749,6 @@ DECKS_CONFIG = [
                 "title": "TAGUM CITY DISTRICT JAIL — FEMALE DORMITORY",
                 "number": 21,
                 "category": "DETENTION FACILITY",
-                "subtitle": "JO2 Jenny Ann C. Melendrez, RN · Bureau of Jail Management and Penology",
                 "image": "../assets/photos/jail_tagum.jpg",
                 "categoryTag": "JAILS & CORRECTIONS"
             },
@@ -733,7 +758,6 @@ DECKS_CONFIG = [
                 "title": "PANABO CITY DISTRICT JAIL",
                 "number": 22,
                 "category": "DETENTION FACILITY",
-                "subtitle": "SJO4 Henry Aguisando, RN · Bureau of Jail Management and Penology",
                 "image": "../assets/photos/jail_panabo.jpg",
                 "categoryTag": "JAILS & CORRECTIONS"
             },
@@ -743,7 +767,6 @@ DECKS_CONFIG = [
                 "title": "SAMAL CITY JAIL",
                 "number": 23,
                 "category": "DETENTION FACILITY",
-                "subtitle": "JO2 Karland Dale C. Balon, RN · Bureau of Jail Management and Penology",
                 "image": "../assets/photos/jail_samal.jpg",
                 "categoryTag": "JAILS & CORRECTIONS"
             },
@@ -790,12 +813,19 @@ DECKS_CONFIG = [
                 "type": "title",
                 "event": "DAVNOR TB SUMMIT 2026",
                 "subEvent": "Province of Davao del Norte · Provincial Health Office",
-                "title": "SPECIAL AWARDS — TB HEALTH WORKFORCE",
+                "title": "SPECIAL AWARDS\nTB HEALTH WORKFORCE",
                 "category": "DAVNOR TB SUMMIT 2026",
                 "citation": "Honoring the dedication, courage, and frontline service of our community volunteers, riders, and laboratory personnel"
             },
             {
                 "id": 1,
+                "type": "section",
+                "title": "TB COMMUNITY VOLUNTEERS",
+                "noPanel": True,
+                "categoryTag": "TB HEALTH WORKFORCE"
+            },
+            {
+                "id": 2,
                 "type": "awardee",
                 "title": "MIGUELITA C. AQUINO",
                 "number": 1,
@@ -804,7 +834,7 @@ DECKS_CONFIG = [
                 "categoryTag": "COMMUNITY VOLUNTEER"
             },
             {
-                "id": 2,
+                "id": 3,
                 "type": "awardee",
                 "title": "EVELYN J. RAZONABLE",
                 "number": 2,
@@ -813,7 +843,7 @@ DECKS_CONFIG = [
                 "categoryTag": "COMMUNITY VOLUNTEER"
             },
             {
-                "id": 3,
+                "id": 4,
                 "type": "awardee",
                 "title": "MA. LUNA G. AMBITO",
                 "number": 3,
@@ -822,7 +852,7 @@ DECKS_CONFIG = [
                 "categoryTag": "COMMUNITY VOLUNTEER"
             },
             {
-                "id": 4,
+                "id": 5,
                 "type": "awardee",
                 "title": "EVELYN M. ECHALAS",
                 "number": 4,
@@ -831,7 +861,7 @@ DECKS_CONFIG = [
                 "categoryTag": "COMMUNITY VOLUNTEER"
             },
             {
-                "id": 5,
+                "id": 6,
                 "type": "awardee",
                 "title": "TITING D. PAYNAG",
                 "number": 5,
@@ -840,7 +870,14 @@ DECKS_CONFIG = [
                 "categoryTag": "COMMUNITY VOLUNTEER"
             },
             {
-                "id": 6,
+                "id": 7,
+                "type": "section",
+                "title": "SPECIMEN TRANSPORT RIDERS",
+                "noPanel": True,
+                "categoryTag": "TB HEALTH WORKFORCE"
+            },
+            {
+                "id": 8,
                 "type": "awardee",
                 "title": "REYNALDO M. CELIS",
                 "number": 6,
@@ -849,7 +886,7 @@ DECKS_CONFIG = [
                 "categoryTag": "STRIDERS"
             },
             {
-                "id": 7,
+                "id": 9,
                 "type": "awardee",
                 "title": "EDWIN S. SALANG",
                 "number": 7,
@@ -858,7 +895,7 @@ DECKS_CONFIG = [
                 "categoryTag": "STRIDERS"
             },
             {
-                "id": 8,
+                "id": 10,
                 "type": "awardee",
                 "title": "GLADYS P. BANTILAN",
                 "number": 8,
@@ -867,25 +904,30 @@ DECKS_CONFIG = [
                 "categoryTag": "STRIDERS"
             },
             {
-                "id": 9,
+                "id": 11,
+                "type": "section",
+                "title": "PSENOS ITIS PA & DRMC-PRTB NURSES",
+                "noPanel": True,
+                "categoryTag": "TB HEALTH WORKFORCE"
+            },
+            {
+                "id": 12,
                 "type": "awardee",
                 "title": "JEANIZE YARI B. TURQUEZA",
                 "number": 9,
                 "category": "PRIVATE SECTOR ENGAGEMENT OFFICER",
-                "subtitle": "Davao del Norte PSENOS",
                 "categoryTag": "PSENOS"
             },
             {
-                "id": 10,
+                "id": 13,
                 "type": "awardee",
                 "title": "ALTHEA A. GONZALES, RMT",
                 "number": 10,
                 "category": "PRIVATE SECTOR ENGAGEMENT OFFICER",
-                "subtitle": "Davao del Norte PSENOS",
                 "categoryTag": "PSENOS"
             },
             {
-                "id": 11,
+                "id": 14,
                 "type": "awardee",
                 "title": "KRISTINE MARIE E. PANSOY",
                 "number": 11,
@@ -894,7 +936,7 @@ DECKS_CONFIG = [
                 "categoryTag": "ITIS ASSOCIATE"
             },
             {
-                "id": 12,
+                "id": 15,
                 "type": "awardee",
                 "title": "MANASIS M. DIAMANTE, RN",
                 "number": 12,
@@ -903,7 +945,7 @@ DECKS_CONFIG = [
                 "categoryTag": "DR-TB NURSE"
             },
             {
-                "id": 13,
+                "id": 16,
                 "type": "awardee",
                 "title": "ELLEN G. GERMAN, RN",
                 "number": 13,
@@ -912,7 +954,14 @@ DECKS_CONFIG = [
                 "categoryTag": "DR-TB NURSE"
             },
             {
-                "id": 14,
+                "id": 17,
+                "type": "section",
+                "title": "GENEXPERT TECHNICIANS",
+                "noPanel": True,
+                "categoryTag": "TB HEALTH WORKFORCE"
+            },
+            {
+                "id": 18,
                 "type": "awardee",
                 "title": "JENRY KEN VINCENT I. MIBATO, RMT, MSMT, MLS(ASCPI)cm",
                 "number": 14,
@@ -920,7 +969,7 @@ DECKS_CONFIG = [
                 "categoryTag": "GENEXPERT TECH"
             },
             {
-                "id": 15,
+                "id": 19,
                 "type": "awardee",
                 "title": "CRISTINA TIARA A. FERNANDEZ, RMT",
                 "number": 15,
@@ -928,7 +977,7 @@ DECKS_CONFIG = [
                 "categoryTag": "GENEXPERT TECH"
             },
             {
-                "id": 16,
+                "id": 20,
                 "type": "awardee",
                 "title": "LEONA S. OLILA, RMT",
                 "number": 16,
@@ -936,7 +985,7 @@ DECKS_CONFIG = [
                 "categoryTag": "GENEXPERT TECH"
             },
             {
-                "id": 17,
+                "id": 21,
                 "type": "awardee",
                 "title": "NADINE GEMMA S. EUSTAQUIO, RMT",
                 "number": 17,
@@ -944,7 +993,7 @@ DECKS_CONFIG = [
                 "categoryTag": "GENEXPERT TECH"
             },
             {
-                "id": 18,
+                "id": 22,
                 "type": "awardee",
                 "title": "ALLEN GLENN B. SORIANO, RMT",
                 "number": 18,
@@ -952,7 +1001,7 @@ DECKS_CONFIG = [
                 "categoryTag": "GENEXPERT TECH"
             },
             {
-                "id": 19,
+                "id": 23,
                 "type": "awardee",
                 "title": "CHRISTINE DENNISE P. OLAYAN, RMT",
                 "number": 19,
@@ -960,7 +1009,7 @@ DECKS_CONFIG = [
                 "categoryTag": "GENEXPERT TECH"
             },
             {
-                "id": 20,
+                "id": 24,
                 "type": "awardee",
                 "title": "SHARON ROSE B. LACORDA, RMT",
                 "number": 20,
@@ -968,7 +1017,7 @@ DECKS_CONFIG = [
                 "categoryTag": "GENEXPERT TECH"
             },
             {
-                "id": 21,
+                "id": 25,
                 "type": "awardee",
                 "title": "ANNALOU O. OLANDRIA, RMT",
                 "number": 21,
@@ -976,7 +1025,7 @@ DECKS_CONFIG = [
                 "categoryTag": "GENEXPERT TECH"
             },
             {
-                "id": 22,
+                "id": 26,
                 "type": "awardee",
                 "title": "JENNIFER R. BRECIO, RMT",
                 "number": 22,
@@ -984,7 +1033,7 @@ DECKS_CONFIG = [
                 "categoryTag": "GENEXPERT TECH"
             },
             {
-                "id": 23,
+                "id": 27,
                 "type": "closing",
                 "title": "SALUTE TO THE DEDICATED DAVAO DEL NORTE TB WORKFORCE",
                 "subtitle": "DAVNOR TB SUMMIT 2026",
@@ -1016,18 +1065,18 @@ DECKS_CONFIG = [
                 "id": 1,
                 "type": "awardee",
                 "title": "DAVAO REGIONAL MEDICAL CENTER",
+                "singleLine": True,
                 "number": 1,
                 "category": "DOTS PROVIDING FACILITY",
-                "subtitle": "Tagum City",
                 "categoryTag": "TB PROVIDING FACILITY"
             },
             {
                 "id": 2,
                 "type": "awardee",
                 "title": "DAVAO REGIONAL MEDICAL CENTER — IDOTS",
+                "singleLine": True,
                 "number": 2,
                 "category": "DOTS PROVIDING FACILITY",
-                "subtitle": "Tagum City",
                 "categoryTag": "TB PROVIDING FACILITY"
             },
             {
@@ -1036,7 +1085,6 @@ DECKS_CONFIG = [
                 "title": "DAVAO DEL NORTE HOSPITAL — SAMAL ZONE",
                 "number": 3,
                 "category": "DOTS PROVIDING FACILITY",
-                "subtitle": "Island Garden City of Samal",
                 "categoryTag": "TB PROVIDING FACILITY"
             },
             {
@@ -1045,7 +1093,6 @@ DECKS_CONFIG = [
                 "title": "DAVAO PRISON AND PENAL FARM INFIRMARY",
                 "number": 4,
                 "category": "DOTS PROVIDING FACILITY",
-                "subtitle": "DAPECOL · B.E. Dujali / Panabo City",
                 "image": "../assets/photos/jail_dapecol.jpg",
                 "categoryTag": "TB PROVIDING FACILITY"
             },
@@ -1053,9 +1100,9 @@ DECKS_CONFIG = [
                 "id": 5,
                 "type": "awardee",
                 "title": "PHILIPPINE TUBERCULOSIS SOCIETY, INC. — TAGUM",
+                "biggerName": True,
                 "number": 5,
                 "category": "DOTS PROVIDING FACILITY",
-                "subtitle": "Tagum City",
                 "image": "../assets/photos/ptsi_tagum.jpg",
                 "categoryTag": "TB PROVIDING FACILITY"
             },
@@ -1065,7 +1112,6 @@ DECKS_CONFIG = [
                 "title": "TAGUM DOCTORS HOSPITAL, INC.",
                 "number": 6,
                 "category": "DOTS PROVIDING FACILITY",
-                "subtitle": "Tagum City",
                 "categoryTag": "TB PROVIDING FACILITY"
             },
             {
@@ -1074,7 +1120,6 @@ DECKS_CONFIG = [
                 "title": "TAGUM MEDICAL CITY",
                 "number": 7,
                 "category": "DOTS PROVIDING FACILITY",
-                "subtitle": "Tagum City",
                 "categoryTag": "TB PROVIDING FACILITY"
             },
             {
@@ -1083,7 +1128,6 @@ DECKS_CONFIG = [
                 "title": "RIVERA MEDICAL CENTER, INC.",
                 "number": 8,
                 "category": "DOTS PROVIDING FACILITY",
-                "subtitle": "Panabo City",
                 "categoryTag": "TB PROVIDING FACILITY"
             },
             {
@@ -1092,7 +1136,6 @@ DECKS_CONFIG = [
                 "title": "PANABO POLYMEDIC HOSPITAL, INC.",
                 "number": 9,
                 "category": "DOTS PROVIDING FACILITY",
-                "subtitle": "Panabo City",
                 "categoryTag": "TB PROVIDING FACILITY"
             },
             {
@@ -1129,8 +1172,10 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "PHILIPPINE TUBERCULOSIS SOCIETY, INC. — TAGUM BRANCH",
                 "number": 1,
+                "highlightAward": True,
+                "noLogo": True,
                 "category": "HIGHEST NUMBER OF ENROLLED TB CASES — ALL FORMS",
-                "subtitle": "567 Cases Enrolled in 2025 · High-Impact Treatment Network",
+                "subtitle": "567 Cases Enrolled in 2025",
                 "categoryTag": "INDICATOR AWARD 01"
             },
             {
@@ -1138,8 +1183,10 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "MUNICIPAL HEALTH OFFICE OF KAPALONG",
                 "number": 2,
+                "highlightAward": True,
+                "noLogo": True,
                 "category": "HIGHEST TB CASE NOTIFICATION RATE",
-                "subtitle": "580 per 100,000 Population in 2025 · Intensive Surveillance",
+                "subtitle": "580 per 100,000 Population in 2025",
                 "categoryTag": "INDICATOR AWARD 02"
             },
             {
@@ -1147,8 +1194,10 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "MUNICIPAL HEALTH OFFICE OF KAPALONG",
                 "number": 3,
+                "highlightAward": True,
+                "noLogo": True,
                 "category": "HIGHEST TB TREATMENT COVERAGE RATE",
-                "subtitle": "90.28% in 2025 · Benchmark Performance",
+                "subtitle": "90.28% in 2025",
                 "categoryTag": "INDICATOR AWARD 03"
             },
             {
@@ -1156,8 +1205,10 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "CITY HEALTH OFFICE OF TAGUM",
                 "number": 4,
+                "highlightAward": True,
+                "noLogo": True,
                 "category": "HIGHEST NUMBER OF ENROLLED AND TREATED TB IN CHILDREN CASES",
-                "subtitle": "48 Cases in 2025 · Pediatric TB Protection & Early Care",
+                "subtitle": "45 Cases in 2025",
                 "categoryTag": "INDICATOR AWARD 04"
             },
             {
@@ -1165,8 +1216,10 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "CITY HEALTH OFFICE OF PANABO",
                 "number": 5,
+                "highlightAward": True,
+                "noLogo": True,
                 "category": "HIGHEST NUMBER OF CURED DS-TB CASES",
-                "subtitle": "242 Cured Cases in 2025 (Cohort 2024) · Dedicated Patient Adherence",
+                "subtitle": "242 Cases in 2025 (Cohort 2024)",
                 "categoryTag": "INDICATOR AWARD 05"
             },
             {
@@ -1174,6 +1227,8 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "PHILIPPINE TUBERCULOSIS SOCIETY, INC. — TAGUM BRANCH",
                 "number": 6,
+                "highlightAward": True,
+                "noLogo": True,
                 "category": "HIGHEST NUMBER OF SUCCESSFULLY TREATED DS-TB CASES",
                 "subtitle": "518 Successfully Treated Cases in 2025 (Cohort 2024)",
                 "categoryTag": "INDICATOR AWARD 06"
@@ -1183,8 +1238,10 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "MUNICIPAL HEALTH OFFICE OF SAWATA",
                 "number": 7,
+                "highlightAward": True,
+                "noLogo": True,
                 "category": "HIGHEST DS-TB CURE RATE",
-                "subtitle": "97% in 2025 (Cohort 2024) · High Cure Rate Performance",
+                "subtitle": "97% in 2025 (Cohort 2024)",
                 "categoryTag": "INDICATOR AWARD 07"
             },
             {
@@ -1192,17 +1249,21 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "MUNICIPAL HEALTH OFFICE OF SAWATA",
                 "number": 8,
+                "highlightAward": True,
+                "noLogo": True,
                 "category": "HIGHEST DS-TB TREATMENT SUCCESS RATE",
-                "subtitle": "100% DS-TB Treatment Success Rate in 2025 (Cohort 2024) · Flawless Retention",
+                "subtitle": "100% in 2025 (Cohort 2024)",
                 "categoryTag": "INDICATOR AWARD 08"
             },
             {
                 "id": 9,
                 "type": "awardee",
-                "title": "MUNICIPAL HEALTH OFFICE OF KAPALONG",
+                "title": "MUNICIPAL HEALTH OFFICE OF CARMEN",
                 "number": 9,
+                "highlightAward": True,
+                "noLogo": True,
                 "category": "HIGHEST NUMBER OF CLOSE CONTACTS PROVIDED WITH TB PREVENTIVE TREATMENT",
-                "subtitle": "255 Close Contacts Provided with TB Preventive Treatment (TPT) in 2025",
+                "subtitle": "255 Cases in 2025",
                 "categoryTag": "INDICATOR AWARD 09"
             },
             {
@@ -1210,8 +1271,10 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "MUNICIPAL HEALTH OFFICE OF KAPALONG",
                 "number": 10,
-                "category": "100% PICT COVERAGE RATE WITH HIGHEST TB PATIENTS TESTED FOR HIV",
-                "subtitle": "435 Cases in 2025 · 100% Provider-Initiated Counseling & Testing",
+                "highlightAward": True,
+                "noLogo": True,
+                "category": "100% PICT COVERAGE RATE WITH THE HIGHEST NUMBER OF TB PATIENTS TESTED FOR HIV",
+                "subtitle": "435 Cases in 2025",
                 "categoryTag": "INDICATOR AWARD 10"
             },
             {
@@ -1219,8 +1282,10 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "PHILIPPINE TUBERCULOSIS SOCIETY, INC. — TAGUM BRANCH",
                 "number": 11,
+                "highlightAward": True,
+                "noLogo": True,
                 "category": "HIGHEST NUMBER OF ELIGIBLE TB PATIENTS TESTED FOR DIABETES",
-                "subtitle": "555 Eligible Patients Tested for Diabetes in 2025 · Comprehensive Screening",
+                "subtitle": "555 Cases in 2025",
                 "categoryTag": "INDICATOR AWARD 11"
             },
             {
@@ -1228,8 +1293,10 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "CITY HEALTH OFFICE OF PANABO",
                 "number": 12,
+                "highlightAward": True,
+                "noLogo": True,
                 "category": "HIGHEST NUMBER OF SPUTUM-SMEARED TESTED",
-                "subtitle": "864 Sputum Smear Tests Completed in 2025 · Relentless Surveillance",
+                "subtitle": "864 Cases in 2025",
                 "categoryTag": "INDICATOR AWARD 12"
             },
             {
@@ -1237,17 +1304,21 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "CITY HEALTH OFFICE OF TAGUM",
                 "number": 13,
+                "highlightAward": True,
+                "noLogo": True,
                 "category": "TOP PERFORMING RAPID TB DIAGNOSTIC LABORATORY (RTDL) IN DAVAO DEL NORTE",
-                "subtitle": "3,389 Presumptive TB Patients Tested in 2025 · High-Volume Diagnostic Hub",
+                "subtitle": "3,369 Presumptive TB Patients Tested in 2025",
                 "categoryTag": "INDICATOR AWARD 13"
             },
             {
                 "id": 14,
                 "type": "awardee",
                 "title": "DAVAO REGIONAL MEDICAL CENTER",
+                "singleLine": True,
                 "number": 14,
-                "category": "OUTSTANDING RAPID TB DIAGNOSTIC LABORATORY (RTDL) SERVICE AWARD",
-                "subtitle": "Exemplary Diagnostic Excellence · Referral & Molecular Hub of Davao del Norte",
+                "highlightAward": True,
+                "noLogo": True,
+                "category": "SPECIAL COMMENDATION AWARD\nOUTSTANDING RAPID TB DIAGNOSTIC LABORATORY (RTDL) SERVICE AWARD",
                 "categoryTag": "SPECIAL COMMENDATION"
             },
             {
@@ -1275,7 +1346,7 @@ DECKS_CONFIG = [
                 "type": "title",
                 "event": "DAVNOR TB SUMMIT 2026",
                 "subEvent": "Province of Davao del Norte · Provincial Health Office",
-                "title": "TOP 10 BARANGAY HEALTH WORKERS (RANK 10–4)",
+                "title": "TOP PERFORMING BARANGAY HEALTH WORKERS",
                 "category": "DISTINCTION AWARDS",
                 "citation": "In grateful recognition of your commendable performance and valuable contribution to the implementation of the TB Prevention and Control Program"
             },
@@ -1285,7 +1356,7 @@ DECKS_CONFIG = [
                 "title": "MELROSE S. MEDIDA",
                 "number": 1,
                 "category": "RANK 10 · DISTINCTION AWARD",
-                "subtitle": "Barangay Macgum · Municipality of New Corella",
+                "subtitle": "Barangay Macgum\nMunicipality of New Corella",
                 "categoryTag": "10TH PLACE"
             },
             {
@@ -1294,7 +1365,7 @@ DECKS_CONFIG = [
                 "title": "JENNIFE C. ROVIRA",
                 "number": 2,
                 "category": "RANK 9 · DISTINCTION AWARD",
-                "subtitle": "Barangay San Jose · Municipality of Sto. Tomas",
+                "subtitle": "Barangay San Jose\nMunicipality of Sto. Tomas",
                 "categoryTag": "9TH PLACE"
             },
             {
@@ -1303,7 +1374,7 @@ DECKS_CONFIG = [
                 "title": "MARY JANE B. CARGO",
                 "number": 3,
                 "category": "RANK 8 · DISTINCTION AWARD",
-                "subtitle": "Barangay New Casay · Municipality of Braulio E. Dujali",
+                "subtitle": "Barangay New Casay\nMunicipality of Braulio E. Dujali",
                 "categoryTag": "8TH PLACE"
             },
             {
@@ -1312,7 +1383,7 @@ DECKS_CONFIG = [
                 "title": "LORENA G. RUZ",
                 "number": 4,
                 "category": "RANK 7 · DISTINCTION AWARD",
-                "subtitle": "Barangay New Visayas · City of Panabo",
+                "subtitle": "Barangay New Visayas\nCity of Panabo",
                 "categoryTag": "7TH PLACE"
             },
             {
@@ -1321,7 +1392,7 @@ DECKS_CONFIG = [
                 "title": "HELEN B. FERNANDEZ",
                 "number": 5,
                 "category": "RANK 6 · DISTINCTION AWARD",
-                "subtitle": "Barangay Mamangan · Municipality of Sawata",
+                "subtitle": "Barangay Mamangan\nMunicipality of Sawata",
                 "categoryTag": "6TH PLACE"
             },
             {
@@ -1330,7 +1401,7 @@ DECKS_CONFIG = [
                 "title": "ESABETH SAMPAG",
                 "number": 6,
                 "category": "RANK 5 · DISTINCTION AWARD",
-                "subtitle": "Barangay Gupitan · Municipality of Kapalong",
+                "subtitle": "Barangay Gupitan\nMunicipality of Kapalong",
                 "categoryTag": "5TH PLACE"
             },
             {
@@ -1339,7 +1410,7 @@ DECKS_CONFIG = [
                 "title": "AZENITH M. PAYBANO",
                 "number": 7,
                 "category": "RANK 4 · DISTINCTION AWARD",
-                "subtitle": "Barangay San Miguel · City of Tagum",
+                "subtitle": "Barangay San Miguel\nCity of Tagum",
                 "categoryTag": "4TH PLACE"
             },
             {
@@ -1367,71 +1438,78 @@ DECKS_CONFIG = [
                 "type": "title",
                 "event": "DAVNOR TB SUMMIT 2026",
                 "subEvent": "Province of Davao del Norte · Provincial Health Office",
-                "title": "TOP 10 BARANGAY HEALTH STATIONS (RANK 10–4)",
+                "title": "TOP PERFORMING BARANGAY HEALTH STATIONS",
                 "category": "DISTINCTION AWARDS",
                 "citation": "Recognizing commendable performance in the Four TB Cascades of Care — Screening, Testing, Treatment, and Prevention — with strong local leadership"
             },
             {
                 "id": 1,
                 "type": "awardee",
-                "title": "BHS — SINDATON, PANABO CITY",
+                "title": "BHS - SINDATON",
+                "titleSub": "PANABO CITY",
                 "number": 1,
                 "category": "RANK 10 · DISTINCTION AWARD",
-                "subtitle": "Punong Barangay: Hon. Eduardo O. Bernaldez · City of Panabo",
+                "subtitle": "Hon. Eduardo O. Bernaldez\nBarangay Captain",
                 "categoryTag": "10TH PLACE"
             },
             {
                 "id": 2,
                 "type": "awardee",
-                "title": "BHS — SAN MIGUEL, TAGUM CITY",
+                "title": "BHS - SAN MIGUEL",
+                "titleSub": "TAGUM CITY",
                 "number": 2,
                 "category": "RANK 9 · DISTINCTION AWARD",
-                "subtitle": "Punong Barangay: Hon. Maximo D. Suico · City of Tagum",
+                "subtitle": "Hon. Maximo D. Suico\nBarangay Captain",
                 "categoryTag": "9TH PLACE"
             },
             {
                 "id": 3,
                 "type": "awardee",
-                "title": "BHS — CEBULANO, CARMEN",
+                "title": "BHS - CEBULANO",
+                "titleSub": "CARMEN",
                 "number": 3,
                 "category": "RANK 8 · DISTINCTION AWARD",
-                "subtitle": "Punong Barangay: Hon. Jerson R. Tacmoy · Municipality of Carmen",
+                "subtitle": "Hon. Jerson R. Tacmoy\nBarangay Captain",
                 "categoryTag": "8TH PLACE"
             },
             {
                 "id": 4,
                 "type": "awardee",
-                "title": "BHS — MAMANGAN, SAWATA",
+                "title": "BHS - MAMANGAN",
+                "titleSub": "SAWATA",
                 "number": 4,
                 "category": "RANK 7 · DISTINCTION AWARD",
-                "subtitle": "Punong Barangay: Hon. Joel F. Hernandez · Municipality of Sawata",
+                "subtitle": "Hon. Joel F. Hernandez\nBarangay Captain",
                 "categoryTag": "7TH PLACE"
             },
             {
                 "id": 5,
                 "type": "awardee",
-                "title": "BHS — MAGDUM, TAGUM CITY",
+                "title": "BHS - MAGDUM",
+                "titleSub": "TAGUM CITY",
                 "number": 5,
                 "category": "RANK 6 · DISTINCTION AWARD",
-                "subtitle": "Punong Barangay: Hon. Clarita B. Rey · City of Tagum",
+                "subtitle": "Hon. Clarita B. Rey\nBarangay Captain",
                 "categoryTag": "6TH PLACE"
             },
             {
                 "id": 6,
                 "type": "awardee",
-                "title": "BHS — LIMBAAN, NEW CORELLA",
+                "title": "BHS - LIMBAAN",
+                "titleSub": "NEW CORELLA",
                 "number": 6,
                 "category": "RANK 5 · DISTINCTION AWARD",
-                "subtitle": "Punong Barangay: Hon. Orbestondo P. Palen · Municipality of New Corella",
+                "subtitle": "Hon. Orbestondo P. Palen\nBarangay Captain",
                 "categoryTag": "5TH PLACE"
             },
             {
                 "id": 7,
                 "type": "awardee",
-                "title": "BHS — PAG-ASA, KAPALONG",
+                "title": "BHS - PAG-ASA",
+                "titleSub": "KAPALONG",
                 "number": 7,
                 "category": "RANK 4 · DISTINCTION AWARD",
-                "subtitle": "Punong Barangay: Hon. Ricardo B. Maymay · Municipality of Kapalong",
+                "subtitle": "Hon. Ricardo B. Maymay\nBarangay Captain",
                 "categoryTag": "4TH PLACE"
             },
             {
@@ -1458,9 +1536,9 @@ DECKS_CONFIG = [
                 "id": 0,
                 "type": "title",
                 "event": "DAVNOR TB SUMMIT 2026",
-                "subEvent": "Province of Davao del Norte · Provincial Health Office",
-                "title": "TOP TB PROVIDING HEALTH CENTER FACILITIES",
-                "category": "DISTINCTION AWARDS (RANK 13–4)",
+                "subEvent": "",
+                "title": "DISTINCTION AWARDS\nTB PROVIDING HEALTH CENTER FACILITIES",
+                "category": "DAVNOR TB SUMMIT 2026",
                 "citation": "In grateful recognition of commendable performance and dedicated service in the implementation of the Davao del Norte TB Prevention and Control Program"
             },
             {
@@ -1468,16 +1546,10 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "MUNICIPAL HEALTH OFFICE OF TALAINGOD",
                 "number": 1,
-                "category": "RANK 13 · DISTINCTION AWARD",
-                "subtitle": "Municipality of Talaingod · Overall Score: 29.48%",
-                "citations": [
-                    "DR. RICAR P. APAS, MD — Tb Medical Coordinator",
-                    "MARIA LIZA R. MONTERO, RN — Tb Nurse Coordinator",
-                    "CHRISTINE DENNISE P. OLAYAN, RMT — Tb Med Tech Coordinator",
-                    "JOSEPHINE S. BANTAO, RM — HEPO",
-                    "JESSA B. VILLANUEVA — Tb Community Health Worker (CHW)",
-                    "MARILYN D. ASI-AN · SONIA B. COLE — Community Health Workers"
-                ],
+                "highlightAward": True,
+                "noLogo": True,
+                "category": "DISTINCTION AWARD",
+                "subtitle": "Overall Score: 29.48%",
                 "categoryTag": "13TH PLACE"
             },
             {
@@ -1485,17 +1557,10 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "DISTRICT HEALTH OFFICE OF KAPUTIAN",
                 "number": 2,
-                "category": "RANK 12 · DISTINCTION AWARD",
-                "subtitle": "Island Garden City of Samal · Overall Score: 32.69%",
-                "citations": [
-                    "DR. DENNIS CARLOS D. FLORES — City Health Officer",
-                    "DR. FRITZ GERARD M. LLANOS — Tb Medical Coordinator",
-                    "SWEET DAFFODIL N. ROBLE, RN, MAN — Tb Nurse Coordinator",
-                    "ELIAZAR L. GUALDAJARA JR., RMT — Medical Technologist",
-                    "ALJON B. OLIVEROS — ITIS Encoder",
-                    "ANA MARIE E. MACABENTA, RN — HEPO · TELY GRACE P. LUCERO, RN MAN — Admin Officer",
-                    "JELYN S. PAGALAN · JENNY B. MONTEJO · MARIBEL M. CORTEZ — CHWs"
-                ],
+                "highlightAward": True,
+                "noLogo": True,
+                "category": "DISTINCTION AWARD",
+                "subtitle": "Overall Score: 32.69%",
                 "categoryTag": "12TH PLACE"
             },
             {
@@ -1503,16 +1568,10 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "DISTRICT HEALTH OFFICE OF BABAK",
                 "number": 3,
-                "category": "RANK 11 · DISTINCTION AWARD",
-                "subtitle": "Island Garden City of Samal · Overall Score: 34.77%",
-                "citations": [
-                    "DR. JOSE BERNARD D. YAP — Tb Medical Coordinator",
-                    "TEODORO C. MEJIAS JR., RN — Public Health Nurse",
-                    "AIZA MATAS, RMT — Medical Technologist",
-                    "ZENITH JANE T. SAMBILAD — ITIS Encoder",
-                    "MARITESS F. SUSAS — Tb Community Health Worker (CHW)",
-                    "MEREJINE B. SUAREZ · RUDITH V. JOVEN — Community Health Workers"
-                ],
+                "highlightAward": True,
+                "noLogo": True,
+                "category": "DISTINCTION AWARD",
+                "subtitle": "Overall Score: 34.77%",
                 "categoryTag": "11TH PLACE"
             },
             {
@@ -1520,16 +1579,10 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "MUNICIPAL HEALTH OFFICE OF BRAULIO E. DUJALI",
                 "number": 4,
-                "category": "RANK 10 · DISTINCTION AWARD",
-                "subtitle": "Municipality of Braulio E. Dujali · Overall Score: 37.96%",
-                "citations": [
-                    "DR. CHERRY T. DEMAALA — Tb Medical Coordinator",
-                    "JOVELYN A. DUMALUAN, RN — Tb Nurse Coordinator",
-                    "BETTY L. CALAMAY, RM — Tb Focal Person",
-                    "SHARON ROSE B. LACORDA, RMT — Tb Med Tech Coordinator",
-                    "FRENALIE D. BESAGAS — Laboratory Aide",
-                    "CHERYL R. GENTALLAN · NENA C. PLAGA · NOIME A. FLORES — CHWs"
-                ],
+                "highlightAward": True,
+                "noLogo": True,
+                "category": "DISTINCTION AWARD",
+                "subtitle": "Overall Score: 37.96%",
                 "categoryTag": "10TH PLACE"
             },
             {
@@ -1537,16 +1590,10 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "MUNICIPAL HEALTH OFFICE OF ASUNCION",
                 "number": 5,
-                "category": "RANK 9 · DISTINCTION AWARD",
-                "subtitle": "Municipality of Asuncion · Overall Score: 41.66%",
-                "citations": [
-                    "DR. JOHN C. BATACAN — Municipal Health Officer",
-                    "DR. JUSTIN LOUIE RYAN S. YUMANG — Medical Officer IV",
-                    "RUEBEN L. IMBANG, RN — Tb Nurse Coordinator",
-                    "KRIZZIA MAE A. SABUDAN, RMT — Tb Med Tech Coordinator",
-                    "JENNIE F. AVENIDO · DAISY L. ESCALA · WENDY S. TAUNGAAN — CHWs",
-                    "EVELYN M. ECHALAS — CHW / Community Volunteer"
-                ],
+                "highlightAward": True,
+                "noLogo": True,
+                "category": "DISTINCTION AWARD",
+                "subtitle": "Overall Score: 41.66%",
                 "categoryTag": "9TH PLACE"
             },
             {
@@ -1554,15 +1601,10 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "DISTRICT HEALTH OFFICE OF SAMAL",
                 "number": 6,
-                "category": "RANK 8 · DISTINCTION AWARD",
-                "subtitle": "Island Garden City of Samal · Overall Score: 41.79%",
-                "citations": [
-                    "DR. STEPHANIE ALVAR R. PARREÑO — Tb Medical Coordinator",
-                    "WENFREDO L. LAVADOR, RN — Public Health Nurse",
-                    "CLARICE FAYE C. CAMANZO, RMT — Medical Technologist",
-                    "DEN MARK V. ROMO — ITIS Encoder",
-                    "JO-ANN L. TANGINAN · JACKYLOU C. SERRANO · MARY GRACE L. VILLAHERMOSA — CHWs"
-                ],
+                "highlightAward": True,
+                "noLogo": True,
+                "category": "DISTINCTION AWARD",
+                "subtitle": "Overall Score: 41.79%",
                 "categoryTag": "8TH PLACE"
             },
             {
@@ -1570,16 +1612,10 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "MUNICIPAL HEALTH OFFICE OF NEW CORELLA",
                 "number": 7,
-                "category": "RANK 7 · DISTINCTION AWARD",
-                "subtitle": "Municipality of New Corella · Overall Score: 47.74%",
-                "citations": [
-                    "DR. NANCY CACAYORIN — Tb Medical Coordinator",
-                    "DR. JULIUS CLOYDE A. JALA — Assistant Municipal Health Officer",
-                    "MARITES M. BELLOSA, RM, BSM — Tb Coordinator",
-                    "INGRID J. CUÑADO, RMT — Tb Med Tech Coordinator",
-                    "LIZA C. MANUBAG, RN — HEPO",
-                    "JOY E. OMBILAYAN · JEANNIFER C. HANGAD · RECEL S. BALILI — CHWs"
-                ],
+                "highlightAward": True,
+                "noLogo": True,
+                "category": "DISTINCTION AWARD",
+                "subtitle": "Overall Score: 47.74%",
                 "categoryTag": "7TH PLACE"
             },
             {
@@ -1587,16 +1623,10 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "MUNICIPAL HEALTH OFFICE OF SAWATA",
                 "number": 8,
-                "category": "RANK 6 · DISTINCTION AWARD",
-                "subtitle": "Municipality of Sawata · Overall Score: 50.43%",
-                "citations": [
-                    "DR. MERCY ASUNCION U. MACASERO, MD — Tb Medical Coordinator",
-                    "DR. KESSEL T. DOMINGUEZ, MD — DTTB",
-                    "JAY RYAN G. VALIAO, RN — Tb Nurse Coordinator",
-                    "JOHN RUMEL N. JADRAQUE, RMT — Tb Med Tech Coordinator",
-                    "JAY M. CARMELOTES — ITIS Encoder",
-                    "JOELITA B. TUYOR · ELSEVITA P. FERNANDEZ · EVA GRACE J. MANILA — CHWs"
-                ],
+                "highlightAward": True,
+                "noLogo": True,
+                "category": "DISTINCTION AWARD",
+                "subtitle": "Overall Score: 50.43%",
                 "categoryTag": "6TH PLACE"
             },
             {
@@ -1604,16 +1634,10 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "CITY HEALTH OFFICE OF PANABO",
                 "number": 9,
-                "category": "RANK 5 · DISTINCTION AWARD",
-                "subtitle": "City of Panabo · Overall Score: 57.33%",
-                "citations": [
-                    "DR. ALGAE ROSE S. HECHANOVA — City Health Officer",
-                    "DR. RAYAN JAE A. DEOCAMPO — Tb Medical Coordinator",
-                    "MARY DIVINE GRACE T. HOFILEÑA, RN — Tb Nurse Coordinator",
-                    "NADINE GEMMA S. EUSTAQUIO, RMT — Tb Med Tech Coordinator",
-                    "CHERI S. LENDIO, RN — HEPO II · LEONIDA D. BASOBAS — Lab Aide",
-                    "JENEFER N. ANTON · NERISSA B. GORRE · SHAA B. MAMAD · MARDEL S. LUMAAD — CHWs"
-                ],
+                "highlightAward": True,
+                "noLogo": True,
+                "category": "DISTINCTION AWARD",
+                "subtitle": "Overall Score: 57.33%",
                 "categoryTag": "5TH PLACE"
             },
             {
@@ -1621,22 +1645,16 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "MUNICIPAL HEALTH OFFICE OF CARMEN",
                 "number": 10,
-                "category": "RANK 4 · DISTINCTION AWARD",
-                "subtitle": "Municipality of Carmen · Overall Score: 60.92%",
-                "citations": [
-                    "DR. HANNAH KATRINA P. SEVILLA, DBPA, FPSA, FPSMSG — Municipal Health Officer",
-                    "DR. THOMPSON C. UY — Tb Consultant",
-                    "JANE S. APUACA, RM, BSM — Tb Coordinator",
-                    "CHERISH MADEL B. ELLECO, RMT — Tb Med Tech Coordinator",
-                    "ROY P. SANTILLAN, RN — HEPO",
-                    "FEMER B. DABALOS · ANNALOU A. BASOT · GEMMA L. BAJAO · ELSIE S. VERGARA — CHWs"
-                ],
+                "highlightAward": True,
+                "noLogo": True,
+                "category": "DISTINCTION AWARD",
+                "subtitle": "Overall Score: 60.92%",
                 "categoryTag": "4TH PLACE"
             },
             {
                 "id": 11,
                 "type": "closing",
-                "title": "SALUTE TO ALL DISTINCTION TB PROVIDING FACILITIES",
+                "title": "SALUTE TO ALL TB PROVIDING\nHEALTH CENTER FACILITIES",
                 "subtitle": "DAVNOR TB SUMMIT 2026",
                 "citation": "Your steadfast dedication, community mobilization, and resilient healthcare delivery inspire the entire Province of Davao del Norte."
             }
@@ -1659,7 +1677,7 @@ DECKS_CONFIG = [
                 "event": "DAVNOR TB SUMMIT 2026",
                 "subEvent": "Province of Davao del Norte · Provincial Health Office",
                 "title": "TOP 3 OUTSTANDING BARANGAY HEALTH WORKERS",
-                "category": "GRAND PODIUM ANNOUNCEMENT",
+                "category": "DAVNOR TB SUMMIT 2026",
                 "citation": "Celebrating the highest achievers in frontline TB case finding, community mobilization, and patient adherence across Davao del Norte"
             },
             {
@@ -1719,7 +1737,7 @@ DECKS_CONFIG = [
                 "title": "LUZVIMINDA C. MELLEJOR",
                 "number": 3,
                 "category": "TOP 3 OUTSTANDING BARANGAY HEALTH WORKER",
-                "subtitle": "Barangay Ising · Municipality of Carmen · Overall Score: 73/100",
+                "subtitle": "Barangay Ising · Municipality of Carmen · Overall Score: 75/100",
                 "image": "../assets/photos/bhw_top3_mellejor.jpg",
                 "autoConfetti": True,
                 "categoryTag": "🥉 3RD PLACE"
@@ -1760,7 +1778,7 @@ DECKS_CONFIG = [
                 "title": "EVELYN M. ECHALAS",
                 "number": 5,
                 "category": "TOP 2 OUTSTANDING BARANGAY HEALTH WORKER",
-                "subtitle": "Barangay Cambanogoy · Municipality of Asuncion · Overall Score: 74/100",
+                "subtitle": "Barangay Cambanogoy · Municipality of Asuncion · Overall Score: 76/100",
                 "image": "../assets/photos/bhw_top2_echalas.jpg",
                 "autoConfetti": True,
                 "categoryTag": "🥈 2ND PLACE"
@@ -1810,7 +1828,7 @@ DECKS_CONFIG = [
             {
                 "id": 8,
                 "type": "closing",
-                "title": "MABUHAY ANG ATING MGA BARANGAY HEALTH WORKERS!",
+                "title": "CONGRATULATIONS TO OUR CHAMPION BARANGAY HEALTH WORKERS",
                 "subtitle": "DAVNOR TB SUMMIT 2026",
                 "citation": "In grateful recognition of your outstanding dedication, compassion, and exemplary service in achieving a TB-free Davao del Norte."
             }
@@ -1833,7 +1851,7 @@ DECKS_CONFIG = [
                 "event": "DAVNOR TB SUMMIT 2026",
                 "subEvent": "Province of Davao del Norte · Provincial Health Office",
                 "title": "TOP 3 OUTSTANDING BARANGAY HEALTH STATIONS",
-                "category": "GRAND PODIUM ANNOUNCEMENT",
+                "category": "DAVNOR TB SUMMIT 2026",
                 "citation": "Honoring excellence in the Four TB Cascades of Care — Screening, Testing, Treatment, and Prevention — with steadfast political leadership"
             },
             {
@@ -2006,8 +2024,8 @@ DECKS_CONFIG = [
                 "type": "title",
                 "event": "DAVNOR TB SUMMIT 2026",
                 "subEvent": "Province of Davao del Norte · Provincial Health Office",
-                "title": "TOP 3–1 PERFORMING TB PROVIDING FACILITIES",
-                "category": "GRAND PODIUM CEREMONY",
+                "title": "TOP 3 PERFORMING TB PROVIDING\nHEALTH CENTER FACILITIES",
+                "category": "DAVNOR TB SUMMIT 2026",
                 "citation": "Grand celebration of the Bronze, Silver, and Champion Municipal and City Health Offices leading the elimination of TB in Davao del Norte"
             },
             {
@@ -2066,8 +2084,9 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "MUNICIPAL HEALTH OFFICE OF STO. TOMAS",
                 "number": 3,
-                "category": "3RD PLACE — TOP TB PROVIDING HEALTH CENTER FACILITY",
-                "subtitle": "Municipality of Sto. Tomas · Overall Score: 63.00%",
+                "highlightAward": True,
+                "category": "3RD PLACE",
+                "subtitle": "Overall Score: 63.00%",
                 "image": "../assets/photos/provider_top3_sto_tomas.jpg",
                 "autoConfetti": True,
                 "categoryTag": "🥉 3RD PLACE · BRONZE"
@@ -2075,19 +2094,12 @@ DECKS_CONFIG = [
             {
                 "id": 4,
                 "type": "awardee",
-                "title": "MHO STO. TOMAS — HEALTHCARE TEAM & VOLUNTEERS",
+                "title": "MUNICIPAL HEALTH OFFICE OF STO. TOMAS",
                 "number": 4,
-                "category": "HEALTHCARE TEAM RECOGNITION",
-                "subtitle": "Municipality of Sto. Tomas · Bronze Podium Finalist",
-                "citations": [
-                    "DR. JUNE P. LIM, RMT, MD, MPM — Tb Medical Coordinator",
-                    "RAYCHELE M. ABUDA, RN — Tb Nurse Coordinator",
-                    "ANNALOU O. OLANDRIA, RMT — Tb Med Tech Coordinator",
-                    "GEMMA M. DURAN — HEPO",
-                    "MARIBEL A. OBEAL — Tb Community Health Worker (CHW)",
-                    "JANETTE B. MEDINA · ROSIE S. SIBAY · HELEN P. VELARDE — Community Health Workers"
-                ],
-                "categoryTag": "3RD PLACE TEAM"
+                "highlightAward": True,
+                "noLogo": True,
+                "category": "3RD PLACE\nTOP PERFORMING TB PROVIDING HEALTH CENTER FACILITY",
+                "categoryTag": "🥉 3RD PLACE · PHOTO OP"
             },
             {
                 "id": 5,
@@ -2124,8 +2136,9 @@ DECKS_CONFIG = [
                 "type": "awardee",
                 "title": "CITY HEALTH OFFICE OF TAGUM",
                 "number": 6,
-                "category": "2ND PLACE — TOP TB PROVIDING HEALTH CENTER FACILITY",
-                "subtitle": "City of Tagum · Overall Score: 66.28%",
+                "highlightAward": True,
+                "category": "2ND PLACE",
+                "subtitle": "Overall Score: 66.28%",
                 "image": "../assets/photos/provider_top2_tagum.jpg",
                 "autoConfetti": True,
                 "categoryTag": "🥈 2ND PLACE · SILVER"
@@ -2133,43 +2146,15 @@ DECKS_CONFIG = [
             {
                 "id": 7,
                 "type": "awardee",
-                "title": "CHO TAGUM — HEALTHCARE LEADERSHIP & TECHNICAL TEAM",
+                "title": "CITY HEALTH OFFICE OF TAGUM",
                 "number": 7,
-                "category": "LEADERSHIP & TECHNICAL TEAM",
-                "subtitle": "City of Tagum · Silver Podium Finalist",
-                "citations": [
-                    "DR. MUHAMMAD HISHAM B. MACKNO, MD — Tb Medical Coordinator",
-                    "JOHAN CALVIN P. CHIENG, RN — Tb Nurse Coordinator",
-                    "CRISTINA A. FERNANDEZ, RMT — Tb Med Tech Coordinator",
-                    "JOSEPH JASON SOLIS — ITIS Encoder",
-                    "EVALY FAITH V. EUGENIO, RMT — Supervising Health Officer IV",
-                    "RAE KATHERINE APURA, RN — HEPO III",
-                    "LORENA S. PEÑAS — Laboratory Aide"
-                ],
-                "categoryTag": "2ND PLACE LEADERSHIP"
+                "highlightAward": True,
+                "noLogo": True,
+                "category": "2ND PLACE\nTOP PERFORMING TB PROVIDING HEALTH CENTER FACILITY",
+                "categoryTag": "🥈 2ND PLACE · PHOTO OP"
             },
             {
                 "id": 8,
-                "type": "awardee",
-                "title": "CHO TAGUM — COMMUNITY HEALTH WORKERS & VOLUNTEERS",
-                "number": 8,
-                "category": "FRONTLINE WORKFORCE RECOGNITION",
-                "subtitle": "City of Tagum · Frontline Community Health Workers",
-                "citations": [
-                    "MIGUELITA C. AQUINO · EVELYN J. RAZONABLE · MA. LUNA G. AMBITO — CHW / Community Volunteers",
-                    "ALMERA R. ABELLANA · MARIANITA A. ABUCAY · MARITESS B. ANACAYA · JOAN L. ARAÑO — CHWs",
-                    "JOSELYN L. BAYA · RUBY L. BITANGCOL · CRISTINE JOY P. BUAYA · DATCHES B. BUNAYAN — CHWs",
-                    "AMELIA A. CATUBIG · HAYDELISA C. CONCON · LORIEBETH D. DAYAG · MARIA CEILO D. DEOCARES — CHWs",
-                    "CARMELITA C. FAMILAR · TERESITA S. FERNANDEZ · NICANORA M. FUNESTO · GRACE A. GAUM — CHWs",
-                    "MILAGROSA C. HINAY · FE L. MACIAS · MILDRED C. MAGDADARO · KARENA B. MAYOR — CHWs",
-                    "EDNA C. MOMONGAN · MARIA ELITA Q. ONONG · BABYLYN C. PANGONA · AZENITH M. PAYBANO — CHWs",
-                    "ROSALIA PUNO · JINA Q. RABE · SHEILA C. ROLLO · VIRGENIA G. SAREÑANA — CHWs",
-                    "GEMIMA A. VELA · MARYJEAN C. BUSTAMANTE · AILYN O. NATURAL — CHWs"
-                ],
-                "categoryTag": "2ND PLACE CHWS"
-            },
-            {
-                "id": 9,
                 "type": "podium_showcase",
                 "title": "AND OUR GRAND CHAMPION IS...",
                 "category": "FINAL REVEAL",
@@ -2200,38 +2185,30 @@ DECKS_CONFIG = [
                 ]
             },
             {
-                "id": 10,
+                "id": 9,
                 "type": "awardee",
                 "title": "MUNICIPAL HEALTH OFFICE OF KAPALONG",
-                "number": 10,
-                "category": "1ST PLACE — TOP TB PROVIDING HEALTH CENTER FACILITY",
-                "subtitle": "Municipality of Kapalong · Overall Score: 80.19%",
+                "number": 9,
+                "highlightAward": True,
+                "category": "1ST PLACE",
+                "subtitle": "Overall Score: 80.19%",
                 "image": "../assets/photos/provider_top1_kapalong.png",
                 "autoConfetti": "grand",
                 "categoryTag": "🥇 1ST PLACE · GRAND CHAMPION"
             },
             {
-                "id": 11,
+                "id": 10,
                 "type": "awardee",
-                "title": "MHO KAPALONG — CHAMPION HEALTHCARE & FRONTLINE TEAM",
-                "number": 11,
-                "category": "CHAMPION HEALTHCARE TEAM",
-                "subtitle": "Municipality of Kapalong · Grand Champion Team",
-                "citations": [
-                    "DR. LOUELYN H. EXALA, MD, DBCOM — TB Medical Coordinator",
-                    "IRWIN JOSEPH B. BATIBUT, RN — Tb Nurse Coordinator",
-                    "RENATO C. NAVARRO JR., RMT — Tb Med Tech Coordinator",
-                    "AL BARRAY T. PERALTA — ITIS Encoder",
-                    "RIZALYN C. RAMIREZ — Tb Admin Support",
-                    "SHAIRA FAITH G. LIGANSO, RM, BSM — HEPO",
-                    "TITING D. PAYNAG — Community Volunteer",
-                    "DELIA S. OBENIETA · MARIEL M. OYDA · MARY S. LALUMA — CHWs",
-                    "LIEZEL C. MASALOON · BABIE M. DAGANSINA · JOLLY ANN M. MANGUAN — CHWs"
-                ],
-                "categoryTag": "1ST PLACE TEAM"
+                "title": "MUNICIPAL HEALTH OFFICE OF KAPALONG",
+                "number": 10,
+                "highlightAward": True,
+                "noLogo": True,
+                "category": "1ST PLACE\nTOP PERFORMING TB PROVIDING HEALTH CENTER FACILITY",
+                "subtitle": "Overall Score: 80.19%",
+                "categoryTag": "🥇 1ST PLACE · PHOTO OP"
             },
             {
-                "id": 12,
+                "id": 11,
                 "type": "closing",
                 "title": "CONGRATULATIONS TO OUR PODIUM CHAMPIONS!",
                 "subtitle": "DAVNOR TB SUMMIT 2026",

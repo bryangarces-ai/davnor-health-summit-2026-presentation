@@ -127,10 +127,11 @@
   {
     "id": 2,
     "type": "awardee",
-    "title": "MS. RAYCHELLE M. ABUDA, RN, MAN",
+    "title": "RAYCHELLE M. ABUDA, RN, MAN",
+    "singleLine": true,
     "number": 2,
-    "category": "ECUMENICAL INVOCATION & PRAYER",
-    "subtitle": "NTP Nurse Coordinator · Municipality of Sto. Tomas, Davao del Norte",
+    "category": "INVOCATION",
+    "subtitle": "NTP Nurse Coordinator\nMunicipality of Sto. Tomas, Davao del Norte",
     "categoryTag": "INVOCATION"
   },
   {
@@ -273,67 +274,82 @@
     "title": "DR. ALFREDO A. LACERONA",
     "number": 17,
     "category": "WELCOME REMARKS",
-    "subtitle": "Provincial Health Officer II · Province of Davao del Norte",
+    "subtitle": "Provincial Health Officer II",
     "categoryTag": "WELCOME ADDRESS"
   },
   {
     "id": 18,
     "type": "awardee",
-    "title": "HON. EDWIN I. JUBAHIB & HON. CLARICE T. JUBAHIB",
+    "title": "HON. EDWIN I. JUBAHIB, MMPA",
+    "singleLine": true,
     "number": 18,
     "category": "INSPIRATIONAL MESSAGE",
-    "subtitle": "Provincial Governor & Provincial Vice-Governor · Province of Davao del Norte",
+    "subtitle": "Provincial Governor",
     "categoryTag": "PROVINCIAL LEADERSHIP"
   },
   {
     "id": 19,
     "type": "awardee",
-    "title": "DR. JOSEPHINE THERESE P. PARREÑAS",
+    "title": "HON. CLARICE T. JUBAHIB",
+    "singleLine": true,
     "number": 19,
-    "category": "RATIONALE OF THE SUMMIT",
-    "categoryTag": "RATIONALE"
+    "category": "INSPIRATIONAL MESSAGE",
+    "subtitle": "Provincial Vice-Governor",
+    "categoryTag": "PROVINCIAL LEADERSHIP"
   },
   {
     "id": 20,
     "type": "awardee",
-    "title": "HON. LOU C. SUAYBAGUIO, REE, RN",
+    "title": "DR. JOSEPHINE THERESE P. PARREÑAS",
+    "singleLine": true,
     "number": 20,
-    "category": "MESSAGE OF SUPPORT",
-    "subtitle": "Board Member District 1 · Chairperson – Committee on Health, Davao del Norte",
-    "categoryTag": "MESSAGE OF SUPPORT"
+    "category": "RATIONALE OF THE SUMMIT",
+    "subtitle": "Provincial Health Officer I",
+    "categoryTag": "RATIONALE"
   },
   {
     "id": 21,
     "type": "awardee",
-    "title": "PHOENIXES DANCE CREW",
+    "title": "HON. LOU C. SUAYBAGUIO, REE, RN",
+    "singleLine": true,
     "number": 21,
-    "category": "INTERMISSION NUMBER",
-    "categoryTag": "INTERMISSION NUMBER"
+    "category": "MESSAGE OF SUPPORT",
+    "subtitle": "Board Member District 1\nChairperson – Committee on Health",
+    "categoryTag": "MESSAGE OF SUPPORT"
   },
   {
     "id": 22,
     "type": "awardee",
-    "title": "DIR. ELLENIETA HMV N. GAMOLO, MD, MPH, CESO IV",
+    "title": "PHOENIXES DANCE CREW",
     "number": 22,
-    "category": "KEYNOTE MESSAGE",
-    "subtitle": "OIC-Regional Director · DOH Davao Center for Health Development (DCHD XI)",
-    "categoryTag": "KEYNOTE SPEAKER",
-    "citation": "TB Investment for END TB Strategy Roadmap"
+    "category": "INTERMISSION NUMBER",
+    "categoryTag": "INTERMISSION NUMBER"
   },
   {
     "id": 23,
     "type": "awardee",
-    "title": "COMMITMENT TOWARDS A TB-FREE DAVAO DEL NORTE",
+    "title": "DIR. ELLENIETA HMV N. GAMOLO, MD, MPH, CESO IV",
+    "singleLine": true,
     "number": 23,
-    "category": "COMMITMENT CEREMONY",
-    "subtitle": "Ms. Glomerlina A. Laag, RN · Provincial NTP Nurse Coordinator",
-    "categoryTag": "CALL TO ACTION"
+    "category": "KEYNOTE MESSAGE",
+    "subtitle": "OIC-Regional Director\nDOH Davao Center for Health Development (DCHD XI)",
+    "representedBy": "Represented by Vergel Jay T. Bautista, MD, MPM\nProvincial Health Team Leader",
+    "categoryTag": "KEYNOTE SPEAKER"
   },
   {
     "id": 24,
+    "type": "awardee",
+    "title": "COMMITMENT TOWARDS A\nTB-FREE DAVAO DEL NORTE",
+    "number": 24,
+    "category": "COMMITMENT CEREMONY",
+    "subtitle": "Glomerlina A. Laag, RN\nProvincial NTP Nurse Coordinator",
+    "categoryTag": "CALL TO ACTION"
+  },
+  {
+    "id": 25,
     "type": "pledge",
     "title": "PLEDGE OF COMMITMENT",
-    "number": 24,
+    "number": 25,
     "category": "CEREMONIAL SIGNING & RECITATION",
     "subtitle": "Towards a TB-Free Davao del Norte and a TB-Free Philippines",
     "categoryTag": "ONE PROVINCE. ONE MISSION. ONE COMMITMENT: END TB.",
@@ -354,18 +370,9 @@
     ]
   },
   {
-    "id": 25,
-    "type": "awardee",
-    "title": "HEAD TURNER OF THE NIGHT",
-    "number": 25,
-    "category": "STYLE SPOTLIGHT AWARDS",
-    "largeTitle": true,
-    "categoryTag": "STYLE SPOTLIGHT"
-  },
-  {
     "id": 26,
     "type": "awardee",
-    "title": "RED CARPET ROYALTY OF THE NIGHT",
+    "title": "HEAD TURNER OF THE NIGHT",
     "number": 26,
     "category": "STYLE SPOTLIGHT AWARDS",
     "largeTitle": true,
@@ -374,7 +381,7 @@
   {
     "id": 27,
     "type": "awardee",
-    "title": "STAR OF THE NIGHT",
+    "title": "RED CARPET ROYALTY OF THE NIGHT",
     "number": 27,
     "category": "STYLE SPOTLIGHT AWARDS",
     "largeTitle": true,
@@ -383,23 +390,32 @@
   {
     "id": 28,
     "type": "awardee",
-    "title": "RUBY D. ROSAL, RMT",
+    "title": "STAR OF THE NIGHT",
     "number": 28,
-    "category": "CLOSING REMARKS",
-    "subtitle": "Medical Technologist II · Provincial NTP Med Tech Coordinator",
-    "categoryTag": "CLOSING REMARKS"
+    "category": "STYLE SPOTLIGHT AWARDS",
+    "largeTitle": true,
+    "categoryTag": "STYLE SPOTLIGHT"
   },
   {
     "id": 29,
     "type": "awardee",
-    "title": "OFFICIAL CLOSING PHOTO OPPORTUNITY",
+    "title": "RUBY D. ROSAL, RMT",
     "number": 29,
-    "category": "PHOTO OPPORTUNITY",
-    "subtitle": "Davao del Norte END TB Summit 2026 · All Delegates and Partners",
-    "categoryTag": "COMMEMORATIVE PHOTO"
+    "category": "CLOSING REMARKS",
+    "subtitle": "Medical Technologist II\nProvincial NTP Med Tech Coordinator",
+    "categoryTag": "CLOSING REMARKS"
   },
   {
     "id": 30,
+    "type": "awardee",
+    "title": "OFFICIAL CLOSING PHOTO OPPORTUNITY",
+    "number": 30,
+    "category": "PHOTO OPPORTUNITY",
+    "subtitle": "Davao del Norte END TB Summit 2026\nAll Delegates and Partners",
+    "categoryTag": "COMMEMORATIVE PHOTO"
+  },
+  {
+    "id": 31,
     "type": "closing",
     "title": "TOGETHER, WE CAN END TB!",
     "subtitle": "ONE PROVINCE. ONE MISSION. ONE COMMITMENT: END TB."
