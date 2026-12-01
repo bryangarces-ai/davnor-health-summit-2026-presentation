@@ -315,7 +315,7 @@ body.no-panel.deck-center .awardee-subtitle {
   height: clamp(36px, 5vh, 52px);
 }
 .award-card--with-photo:not(.award-card--with-logo) .awardee-name {
-  font-size: clamp(1.3rem, 2.1vw, 2.1rem);
+  font-size: clamp(1.65rem, 2.7vw, 2.8rem);
   margin-bottom: 0.2rem;
 }
 .awardee-photo-frame:not(.awardee-logo-frame) {
@@ -333,7 +333,7 @@ body.no-panel.deck-center .awardee-subtitle {
   background: transparent;
 }
 .award-card--bigger-name .awardee-name {
-  font-size: clamp(1.6rem, 2.7vw, 2.6rem);
+  font-size: clamp(1.9rem, 3.1vw, 3.2rem);
 }
 
 /* Suspense Top 3 Podium Showcase Grid */
@@ -616,7 +616,7 @@ body.no-panel.deck-center .awardee-subtitle {
 }
 .awardee-name--single-line {
   white-space: nowrap !important;
-  font-size: clamp(1.1rem, 2.3vw, 2.5rem);
+  font-size: clamp(2.0rem, 3.6vw, 4.0rem);
   max-width: 92vw;
 }
 .awardee-line-nowrap {
@@ -629,7 +629,7 @@ body.no-panel.deck-center .awardee-subtitle {
   background-clip: text;
   -webkit-text-fill-color: transparent;
   font-family: var(--font-heading, 'Cinzel', Georgia, serif);
-  font-size: clamp(1.7rem, 3.1vw, 3.1rem);
+  font-size: clamp(2.0rem, 3.4vw, 3.6rem);
   font-weight: 800;
   line-height: 1.15;
   letter-spacing: 0.03em;
@@ -640,7 +640,7 @@ body.no-panel.deck-center .awardee-subtitle {
   filter: drop-shadow(0 4px 18px rgba(0, 0, 0, 0.85));
 }
 .award-card--highlight-award .awardee-name {
-  font-size: clamp(1.3rem, 2.1vw, 2.1rem);
+  font-size: clamp(1.6rem, 2.6vw, 2.8rem);
 }
 .awardee-title-sub {
   font-size: clamp(1.05rem, 1.7vw, 1.65rem);
