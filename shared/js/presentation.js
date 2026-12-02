@@ -953,6 +953,28 @@
           '</div>'
         ].join('');
       } else {
+        var useTwoCol = Boolean(s.photoAfterTitle && displayImage && !isLogo && (subHtml || repHtml || deptHtml || contentHtml || citationHtml));
+        var twoColSubHtml = subHtml;
+        if (useTwoCol && s.subtitle) {
+          var subLines = String(s.subtitle).split(/\n|\s+·\s+/).map(function (t) { return t.trim(); }).filter(Boolean);
+          if (subLines.length > 0) {
+            twoColSubHtml = '<div class="awardee-two-col-details">' + subLines.map(function (line, idx) {
+              var isScore = line.toLowerCase().indexOf('overall score') !== -1 || line.toLowerCase().indexOf('score:') !== -1;
+              var cls = isScore
+                ? 'awardee-two-col-score'
+                : ('awardee-two-col-line' + (idx === 0 ? ' awardee-two-col-line--primary' : ''));
+              return '<div class="' + cls + '">' + escapeHtml(line) + '</div>';
+            }).join('') + '</div>';
+          }
+        }
+        var bodyBlock = useTwoCol
+          ? [
+              '    <div class="awardee-two-col">',
+              '      <div class="awardee-two-col-media">' + photoHtml + videoHtml + '</div>',
+              '      <div class="awardee-two-col-info">' + twoColSubHtml + repHtml + deptHtml + contentHtml + citationHtml + '</div>',
+              '    </div>'
+            ].join('')
+          : [photoHtml, videoHtml, subHtml, repHtml, deptHtml, contentHtml, citationHtml].join('');
         html = [
           '<div class="slide active">',
           '  <div class="' + cardClass + '">',
@@ -963,13 +985,7 @@
           '    <div class="ceremonial-divider">',
           '      <svg viewBox="0 0 24 24"><path d="M12 2L15.09 8.26L22 9.27L17 14.14L18.18 21.02L12 17.77L5.82 21.02L7 14.14L2 9.27L8.91 8.26L12 2Z"/></svg>',
           '    </div>',
-          photoHtml,
-          videoHtml,
-          subHtml,
-          repHtml,
-          deptHtml,
-          contentHtml,
-          citationHtml,
+          bodyBlock,
           '  </div>',
           '</div>'
         ].join('');
@@ -978,18 +994,27 @@
 
     viewport.innerHTML = html;
 
-    // Auto-shrink single-line names so they fit cleanly inside the card & between the curtains without clipping
-    var singleLineEls = viewport.querySelectorAll('.awardee-name--single-line, .awardee-line-nowrap');
-    for (var si = 0; si < singleLineEls.length; si++) {
-      var el = singleLineEls[si];
-      var cardEl = el.closest ? el.closest('.award-card') : el.parentElement;
-      var cardInnerW = cardEl ? (cardEl.clientWidth - 48) : (window.innerWidth * 0.68);
-      var maxW = Math.min(cardInnerW, window.innerWidth * 0.68);
-      var fs = parseFloat(window.getComputedStyle(el).fontSize);
-      while (el.scrollWidth > maxW && fs > 14) {
-        fs -= 1;
-        el.style.fontSize = fs + 'px';
+    // Auto-shrink single-line names so they fit cleanly inside the card's padded content box & between the curtains
+    function fitSingleLineNames() {
+      var singleLineEls = viewport.querySelectorAll('.awardee-name--single-line, .awardee-line-nowrap');
+      for (var si = 0; si < singleLineEls.length; si++) {
+        var el = singleLineEls[si];
+        el.style.removeProperty('font-size');
+        var cardEl = el.closest ? el.closest('.award-card') : el.parentElement;
+        var csCard = cardEl ? window.getComputedStyle(cardEl) : null;
+        var padH = csCard ? (parseFloat(csCard.paddingLeft || 0) + parseFloat(csCard.paddingRight || 0)) : 0;
+        var cardInnerW = cardEl ? (cardEl.clientWidth - padH - 12) : (window.innerWidth * 0.64);
+        var maxW = Math.max(200, Math.min(cardInnerW, window.innerWidth * 0.66));
+        var fs = parseFloat(window.getComputedStyle(el).fontSize);
+        while (el.scrollWidth > maxW && fs > 12) {
+          fs -= 1;
+          el.style.setProperty('font-size', fs + 'px', 'important');
+        }
       }
+    }
+    fitSingleLineNames();
+    if (document.fonts && document.fonts.ready) {
+      document.fonts.ready.then(fitSingleLineNames);
     }
 
     if (s.autoConfetti) {

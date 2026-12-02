@@ -872,8 +872,8 @@ DECKS_CONFIG = [
                 "title": "REYNALDO M. CELIS",
                 "number": 6,
                 "category": "SPECIMEN TRANSPORT RIDER",
-                "subtitle": "Davao del Norte STRIDERS",
-                "categoryTag": "STRIDERS"
+                "subtitle": "Davao del Norte STRider",
+                "categoryTag": "STRider"
             },
             {
                 "id": 9,
@@ -881,8 +881,8 @@ DECKS_CONFIG = [
                 "title": "EDWIN S. SALANG",
                 "number": 7,
                 "category": "SPECIMEN TRANSPORT RIDER",
-                "subtitle": "Davao del Norte STRIDERS",
-                "categoryTag": "STRIDERS"
+                "subtitle": "Davao del Norte STRider",
+                "categoryTag": "STRider"
             },
             {
                 "id": 10,
@@ -890,8 +890,8 @@ DECKS_CONFIG = [
                 "title": "GLADYS P. BANTILAN",
                 "number": 8,
                 "category": "SPECIMEN TRANSPORT RIDER",
-                "subtitle": "Davao del Norte STRIDERS",
-                "categoryTag": "STRIDERS"
+                "subtitle": "Davao del Norte STRider",
+                "categoryTag": "STRider"
             },
             {
                 "id": 11,
@@ -950,8 +950,7 @@ DECKS_CONFIG = [
             {
                 "id": 18,
                 "type": "awardee",
-                "title": "JENRY KEN VINCENT I. MIBATO, RMT, MSMT, MLS(ASCPI)cm",
-                "singleLine": True,
+                "title": "JENRY KEN VINCENT I. MIBATO,\nRMT, MSMT, MLS(ASCPI)cm",
                 "number": 14,
                 "category": "GENEXPERT TECHNICIAN",
                 "categoryTag": "GENEXPERT TECH"
@@ -995,7 +994,7 @@ DECKS_CONFIG = [
             {
                 "id": 23,
                 "type": "awardee",
-                "title": "CHRISTINE DENNISE P. OLAYAN, RMT",
+                "title": "JENNIFER R. BRECIO, RMT",
                 "singleLine": True,
                 "number": 19,
                 "category": "GENEXPERT TECHNICIAN",
@@ -1004,7 +1003,7 @@ DECKS_CONFIG = [
             {
                 "id": 24,
                 "type": "awardee",
-                "title": "SHARON ROSE B. LACORDA, RMT",
+                "title": "CHRISTINE DENNISE P. OLAYAN, RMT",
                 "singleLine": True,
                 "number": 20,
                 "category": "GENEXPERT TECHNICIAN",
@@ -1013,7 +1012,7 @@ DECKS_CONFIG = [
             {
                 "id": 25,
                 "type": "awardee",
-                "title": "ANNALOU O. OLANDRIA, RMT",
+                "title": "SHARON ROSE B. LACORDA, RMT",
                 "singleLine": True,
                 "number": 21,
                 "category": "GENEXPERT TECHNICIAN",
@@ -1022,7 +1021,7 @@ DECKS_CONFIG = [
             {
                 "id": 26,
                 "type": "awardee",
-                "title": "JENNIFER R. BRECIO, RMT",
+                "title": "ANNALOU O. OLANDRIA, RMT",
                 "singleLine": True,
                 "number": 22,
                 "category": "GENEXPERT TECHNICIAN",
@@ -1728,6 +1727,7 @@ DECKS_CONFIG = [
                 "category": "TOP 3 OUTSTANDING BARANGAY HEALTH WORKER",
                 "subtitle": "Barangay Ising · Municipality of Carmen · Overall Score: 75/100",
                 "image": "../assets/photos/bhw_top3_mellejor.jpg",
+                "photoAfterTitle": True,
                 "autoConfetti": True,
                 "categoryTag": "🥉 3RD PLACE"
             },
@@ -1769,6 +1769,7 @@ DECKS_CONFIG = [
                 "category": "TOP 2 OUTSTANDING BARANGAY HEALTH WORKER",
                 "subtitle": "Barangay Cambanogoy · Municipality of Asuncion · Overall Score: 76/100",
                 "image": "../assets/photos/bhw_top2_echalas.jpg",
+                "photoAfterTitle": True,
                 "autoConfetti": True,
                 "categoryTag": "🥈 2ND PLACE"
             },
@@ -1811,6 +1812,7 @@ DECKS_CONFIG = [
                 "category": "TOP 1 OUTSTANDING BARANGAY HEALTH WORKER",
                 "subtitle": "Barangay Madaum · City of Tagum · Overall Score: 78/100",
                 "image": "../assets/photos/bhw_top1_aquino.jpg",
+                "photoAfterTitle": True,
                 "autoConfetti": "grand",
                 "categoryTag": "🥇 GRAND CHAMPION"
             },
@@ -1900,8 +1902,9 @@ DECKS_CONFIG = [
                 "title": "BHS — MADAUM 1, TAGUM CITY",
                 "number": 3,
                 "category": "TOP 3 OUTSTANDING BARANGAY HEALTH STATION",
-                "subtitle": "Punong Barangay: Hon. Leo C. Uy · Overall Score: 74/100",
+                "subtitle": "Hon. Leo C. Uy\nBarangay Captain\nOverall Score: 74/100",
                 "image": "../assets/photos/bhs_top3_madaum_tagum.jpg",
+                "photoAfterTitle": True,
                 "autoConfetti": True,
                 "categoryTag": "🥉 3RD PLACE"
             },
@@ -1941,8 +1944,9 @@ DECKS_CONFIG = [
                 "title": "BHS — CAPUNGAGAN, KAPALONG",
                 "number": 5,
                 "category": "TOP 2 OUTSTANDING BARANGAY HEALTH STATION",
-                "subtitle": "Punong Barangay: Hon. Sergio A. Acquiatan · Overall Score: 76/100",
+                "subtitle": "Hon. Sergio A. Acquiatan\nBarangay Captain\nOverall Score: 76/100",
                 "image": "../assets/photos/bhs_top2_capungagan_kapalong.jpg",
+                "photoAfterTitle": True,
                 "autoConfetti": True,
                 "categoryTag": "🥈 2ND PLACE"
             },
@@ -1983,8 +1987,9 @@ DECKS_CONFIG = [
                 "title": "BHS — GUPITAN, KAPALONG",
                 "number": 7,
                 "category": "TOP 1 OUTSTANDING BARANGAY HEALTH STATION",
-                "subtitle": "Punong Barangay: Hon. Marco Antonio O. Pupa · Overall Score: 79/100",
+                "subtitle": "Hon. Marco Antonio O. Pupa\nBarangay Captain\nOverall Score: 79/100",
                 "image": "../assets/photos/bhs_top1_gupitan_kapalong.jpg",
+                "photoAfterTitle": True,
                 "autoConfetti": "grand",
                 "categoryTag": "🥇 GRAND CHAMPION"
             },
@@ -2204,7 +2209,7 @@ DECKS_CONFIG = [
             {
                 "id": 11,
                 "type": "closing",
-                "title": "CONGRATULATIONS TO OUR AWARDEES!",
+                "title": "CONGRATULATIONS TO ALL AWARDEES!",
                 "subtitle": "DAVNOR TB SUMMIT 2026"
             }
         ]
@@ -2220,7 +2225,7 @@ def make_index_html(cfg):
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>DAVNOR TB Summit 2026 — {cfg['title']}</title>
   <link rel="stylesheet" href="../../shared/css/floral-theme.css">
-  <link rel="stylesheet" href="../../shared/css/tb-gala-theme.css?v=20261202k">
+  <link rel="stylesheet" href="../../shared/css/tb-gala-theme.css?v=20261202t">
 </head>
 <body>
 
@@ -2328,9 +2333,9 @@ def make_index_html(cfg):
     window.THEME_CONFETTI = ['#D4AF37', '#F7E7A1', '#B8912A', '#C0C4CC', '#F2F3F5', '#7D828C'];
     window.DEFAULT_NO_PANEL = {'true' if TB_DEFAULT_NO_PANEL else 'false'};
   </script>
-  <script src="slides-data.js"></script>
+  <script src="slides-data.js?v=20261202m"></script>
   <script src="../../shared/js/cloud-sync.js"></script>
-  <script src="../../shared/js/presentation.js?v=20261202l"></script>
+  <script src="../../shared/js/presentation.js?v=20261202s"></script>
 </body>
 </html>
 """
@@ -2454,7 +2459,7 @@ def make_presenter_html(cfg):
   <script>
     window.DECK_KEY = '{cfg["key"]}';
   </script>
-  <script src="slides-data.js"></script>
+  <script src="slides-data.js?v=20261202m"></script>
   <script src="../../shared/js/cloud-sync.js"></script>
   <script src="../../shared/js/presenter-console.js"></script>
 </body>

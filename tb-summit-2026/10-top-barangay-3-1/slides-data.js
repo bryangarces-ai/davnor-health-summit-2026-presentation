@@ -67,8 +67,9 @@
     "title": "BHS — MADAUM 1, TAGUM CITY",
     "number": 3,
     "category": "TOP 3 OUTSTANDING BARANGAY HEALTH STATION",
-    "subtitle": "Punong Barangay: Hon. Leo C. Uy · Overall Score: 74/100",
+    "subtitle": "Hon. Leo C. Uy\nBarangay Captain\nOverall Score: 74/100",
     "image": "../assets/photos/bhs_top3_madaum_tagum.jpg",
+    "photoAfterTitle": true,
     "autoConfetti": true,
     "categoryTag": "🥉 3RD PLACE"
   },
@@ -108,8 +109,9 @@
     "title": "BHS — CAPUNGAGAN, KAPALONG",
     "number": 5,
     "category": "TOP 2 OUTSTANDING BARANGAY HEALTH STATION",
-    "subtitle": "Punong Barangay: Hon. Sergio A. Acquiatan · Overall Score: 76/100",
+    "subtitle": "Hon. Sergio A. Acquiatan\nBarangay Captain\nOverall Score: 76/100",
     "image": "../assets/photos/bhs_top2_capungagan_kapalong.jpg",
+    "photoAfterTitle": true,
     "autoConfetti": true,
     "categoryTag": "🥈 2ND PLACE"
   },
@@ -150,8 +152,9 @@
     "title": "BHS — GUPITAN, KAPALONG",
     "number": 7,
     "category": "TOP 1 OUTSTANDING BARANGAY HEALTH STATION",
-    "subtitle": "Punong Barangay: Hon. Marco Antonio O. Pupa · Overall Score: 79/100",
+    "subtitle": "Hon. Marco Antonio O. Pupa\nBarangay Captain\nOverall Score: 79/100",
     "image": "../assets/photos/bhs_top1_gupitan_kapalong.jpg",
+    "photoAfterTitle": true,
     "autoConfetti": "grand",
     "categoryTag": "🥇 GRAND CHAMPION"
   },

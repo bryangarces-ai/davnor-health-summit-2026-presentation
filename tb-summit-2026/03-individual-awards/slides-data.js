@@ -75,8 +75,8 @@
     "title": "REYNALDO M. CELIS",
     "number": 6,
     "category": "SPECIMEN TRANSPORT RIDER",
-    "subtitle": "Davao del Norte STRIDERS",
-    "categoryTag": "STRIDERS"
+    "subtitle": "Davao del Norte STRider",
+    "categoryTag": "STRider"
   },
   {
     "id": 9,
@@ -84,8 +84,8 @@
     "title": "EDWIN S. SALANG",
     "number": 7,
     "category": "SPECIMEN TRANSPORT RIDER",
-    "subtitle": "Davao del Norte STRIDERS",
-    "categoryTag": "STRIDERS"
+    "subtitle": "Davao del Norte STRider",
+    "categoryTag": "STRider"
   },
   {
     "id": 10,
@@ -93,8 +93,8 @@
     "title": "GLADYS P. BANTILAN",
     "number": 8,
     "category": "SPECIMEN TRANSPORT RIDER",
-    "subtitle": "Davao del Norte STRIDERS",
-    "categoryTag": "STRIDERS"
+    "subtitle": "Davao del Norte STRider",
+    "categoryTag": "STRider"
   },
   {
     "id": 11,
@@ -153,8 +153,7 @@
   {
     "id": 18,
     "type": "awardee",
-    "title": "JENRY KEN VINCENT I. MIBATO, RMT, MSMT, MLS(ASCPI)cm",
-    "singleLine": true,
+    "title": "JENRY KEN VINCENT I. MIBATO,\nRMT, MSMT, MLS(ASCPI)cm",
     "number": 14,
     "category": "GENEXPERT TECHNICIAN",
     "categoryTag": "GENEXPERT TECH"
@@ -198,7 +197,7 @@
   {
     "id": 23,
     "type": "awardee",
-    "title": "CHRISTINE DENNISE P. OLAYAN, RMT",
+    "title": "JENNIFER R. BRECIO, RMT",
     "singleLine": true,
     "number": 19,
     "category": "GENEXPERT TECHNICIAN",
@@ -207,7 +206,7 @@
   {
     "id": 24,
     "type": "awardee",
-    "title": "SHARON ROSE B. LACORDA, RMT",
+    "title": "CHRISTINE DENNISE P. OLAYAN, RMT",
     "singleLine": true,
     "number": 20,
     "category": "GENEXPERT TECHNICIAN",
@@ -216,7 +215,7 @@
   {
     "id": 25,
     "type": "awardee",
-    "title": "ANNALOU O. OLANDRIA, RMT",
+    "title": "SHARON ROSE B. LACORDA, RMT",
     "singleLine": true,
     "number": 21,
     "category": "GENEXPERT TECHNICIAN",
@@ -225,7 +224,7 @@
   {
     "id": 26,
     "type": "awardee",
-    "title": "JENNIFER R. BRECIO, RMT",
+    "title": "ANNALOU O. OLANDRIA, RMT",
     "singleLine": true,
     "number": 22,
     "category": "GENEXPERT TECHNICIAN",

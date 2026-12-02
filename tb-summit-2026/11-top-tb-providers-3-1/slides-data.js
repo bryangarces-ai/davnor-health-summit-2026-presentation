@@ -197,7 +197,7 @@
   {
     "id": 11,
     "type": "closing",
-    "title": "CONGRATULATIONS TO OUR AWARDEES!",
+    "title": "CONGRATULATIONS TO ALL AWARDEES!",
     "subtitle": "DAVNOR TB SUMMIT 2026"
   }
 ];

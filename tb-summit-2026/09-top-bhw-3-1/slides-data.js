@@ -69,6 +69,7 @@
     "category": "TOP 3 OUTSTANDING BARANGAY HEALTH WORKER",
     "subtitle": "Barangay Ising · Municipality of Carmen · Overall Score: 75/100",
     "image": "../assets/photos/bhw_top3_mellejor.jpg",
+    "photoAfterTitle": true,
     "autoConfetti": true,
     "categoryTag": "🥉 3RD PLACE"
   },
@@ -110,6 +111,7 @@
     "category": "TOP 2 OUTSTANDING BARANGAY HEALTH WORKER",
     "subtitle": "Barangay Cambanogoy · Municipality of Asuncion · Overall Score: 76/100",
     "image": "../assets/photos/bhw_top2_echalas.jpg",
+    "photoAfterTitle": true,
     "autoConfetti": true,
     "categoryTag": "🥈 2ND PLACE"
   },
@@ -152,6 +154,7 @@
     "category": "TOP 1 OUTSTANDING BARANGAY HEALTH WORKER",
     "subtitle": "Barangay Madaum · City of Tagum · Overall Score: 78/100",
     "image": "../assets/photos/bhw_top1_aquino.jpg",
+    "photoAfterTitle": true,
     "autoConfetti": "grand",
     "categoryTag": "🥇 GRAND CHAMPION"
   },
